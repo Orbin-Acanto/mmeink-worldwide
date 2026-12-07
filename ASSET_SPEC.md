@@ -72,8 +72,8 @@ Two components read these:
 
 ## Where the real photography lives
 
-1122 files in `public/` are real assets (541.3 MB).
-214 are placeholders (32.2 MB) waiting on the design team.
+1134 files in `public/` are real assets (585.7 MB).
+158 are placeholders (30.9 MB) waiting on the design team.
 
 Real photography and video that no page displays is preserved outside
 `public/` in `asset-archive/`, at the path it used to occupy. See the README
@@ -100,8 +100,8 @@ in that folder.
 | `/about/intro/` | 1 | n/a | real, 1 file(s) |
 | `/about/locations/` | 6 | n/a | real, 6 file(s) |
 | `/about/process/` | 7 | n/a | real, 7 file(s) |
-| `/about/sizzle-reel/hero/` | 1 | 1920 x 1080 (16:9) | **1 placeholder(s) needed** |
-| `/about/sizzle-reel/reel/` | 1 | 1920 x 1080 (16:9) | **1 placeholder(s) needed** |
+| `/about/sizzle-reel/hero/` | 2 | n/a | real, 2 file(s) |
+| `/about/sizzle-reel/reel/` | 2 | n/a | real, 2 file(s) |
 | `/about/team/` | 14 | n/a | real, 14 file(s) |
 
 ### public/contact
@@ -114,22 +114,14 @@ in that folder.
 
 | Folder | Files | Delivery size | Status |
 | --- | --- | --- | --- |
-| `/events/award-dinners/case-study/` | 5 | 1600 x 900 (16:9) | **5 placeholder(s) needed** |
-| `/events/award-dinners/gallery/` | 12 | 1200 x 900 (4:3) | **12 placeholder(s) needed** |
-| `/events/award-dinners/hero/` | 1 | 1920 x 1080 (16:9) | **1 placeholder(s) needed** |
-| `/events/award-dinners/what-we-do/` | 4 | 1200 x 900 (4:3) | **4 placeholder(s) needed** |
 | `/events/brand-activations/case-study/` | 9 | n/a | real, 9 file(s) |
 | `/events/brand-activations/gallery/` | 50 | n/a | real, 50 file(s) |
 | `/events/brand-activations/hero/` | 1 | n/a | real, 1 file(s) |
 | `/events/brand-activations/what-we-do/` | 4 | n/a | real, 4 file(s) |
-| `/events/conferences-meetings/case-study/` | 5 | n/a | real, 5 file(s) |
-| `/events/conferences-meetings/gallery/` | 30 | n/a | real, 30 file(s) |
-| `/events/conferences-meetings/hero/` | 1 | n/a | real, 1 file(s) |
-| `/events/conferences-meetings/what-we-do/` | 4 | n/a | real, 4 file(s) |
-| `/events/corporate-events/case-study/` | 5 | 1600 x 900 (16:9) | **5 placeholder(s) needed** |
-| `/events/corporate-events/gallery/` | 12 | 1200 x 900 (4:3) | **12 placeholder(s) needed** |
-| `/events/corporate-events/hero/` | 1 | 1920 x 1080 (16:9) | **1 placeholder(s) needed** |
-| `/events/corporate-events/what-we-do/` | 4 | 1200 x 900 (4:3) | **4 placeholder(s) needed** |
+| `/events/corporate-events/case-study/` | 5 | n/a | real, 5 file(s) |
+| `/events/corporate-events/gallery/` | 30 | n/a | real, 30 file(s) |
+| `/events/corporate-events/hero/` | 1 | n/a | real, 1 file(s) |
+| `/events/corporate-events/what-we-do/` | 4 | n/a | real, 4 file(s) |
 | `/events/exhibits-trade-shows/case-study/` | 9 | n/a | real, 9 file(s) |
 | `/events/exhibits-trade-shows/gallery/` | 33 | n/a | real, 33 file(s) |
 | `/events/exhibits-trade-shows/hero/` | 1 | n/a | real, 1 file(s) |
@@ -139,7 +131,7 @@ in that folder.
 | `/events/galas/hero/` | 1 | n/a | real, 1 file(s) |
 | `/events/galas/what-we-do/` | 4 | n/a | real, 4 file(s) |
 | `/events/hero/` | 2 | n/a | real, 2 file(s) |
-| `/events/index/cards/` | 10 | 1200 x 1200 (1:1) | 6 real, **4 needed** |
+| `/events/index/cards/` | 8 | 1200 x 1200 (1:1) | 6 real, **2 needed** |
 | `/events/intro/` | 3 | n/a | real, 3 file(s) |
 | `/events/product-launches/case-study/` | 6 | n/a | real, 6 file(s) |
 | `/events/product-launches/gallery/` | 27 | n/a | real, 27 file(s) |
@@ -208,7 +200,7 @@ in that folder.
 | `/services/entertainment/what-we-offer/videos/` | 8 | n/a | real, 8 file(s) |
 | `/services/featured-projects/` | 12 | n/a | real, 12 file(s) |
 | `/services/hero/` | 2 | n/a | real, 2 file(s) |
-| `/services/index/cards/` | 13 | 1200 x 1200 (1:1) | 5 real, **8 needed** |
+| `/services/index/cards/` | 13 | n/a | real, 13 file(s) |
 | `/services/lighting/case-study/` | 5 | 1600 x 900 (16:9) | **5 placeholder(s) needed** |
 | `/services/lighting/featured/` | 6 | n/a | real, 6 file(s) |
 | `/services/lighting/gallery/` | 12 | 1200 x 900 (4:3) | **12 placeholder(s) needed** |

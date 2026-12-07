@@ -13,6 +13,12 @@ const nextConfig: NextConfig = {
     qualities: [70, 75, 80, 90],
   },
   allowedDevOrigins: ["172.31.160.1", "http://localhost:3000"],
+  async redirects() {
+    return [
+      { source: "/events/conferences-meetings", destination: "/events/corporate-events", permanent: true },
+      { source: "/events/award-dinners", destination: "/events/galas", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

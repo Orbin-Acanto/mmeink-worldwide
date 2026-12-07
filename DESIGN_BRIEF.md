@@ -42,21 +42,20 @@ to update one line, so flag it rather than renaming silently.
 
 | | Count |
 | --- | --- |
-| Still photographs required | 206 |
+| Still photographs required | 151 |
 | Animated loops required | 0 |
-| Films required | 8 |
-| Pages affected | 19 |
-| Photographs already supplied and in use | 1122 |
+| Films required | 7 |
+| Pages affected | 15 |
+| Photographs already supplied and in use | 1134 |
 
 ## Priority one, film
 
-There are 2 films outstanding, and they carry real weight because
+There is 1 film outstanding, and it carries real weight because
 each one is the first thing a visitor sees on its page.
 
 | Deliver as | Size | Length | Where it plays |
 | --- | --- | --- | --- |
 | `public/work/project-details/hero/hero-video.mp4` | 1920 x 1080, 16:9 | 20 to 40 seconds, seamless loop | Full screen behind the headline on [Project Detail Template](https://mmeink-worldwide-production.up.railway.app/work/work-details) |
-| `public/about/sizzle-reel/reel/sizzle-reel.mp4` | 1920 x 1080, 16:9 | 2 to 3 minutes | The whole point of the [Sizzle Reel page](https://mmeink-worldwide-production.up.railway.app/about/sizzle-reel). A Vimeo or YouTube link works here too |
 
 Notes on all of them:
 
@@ -97,11 +96,8 @@ worth shooting first.
 
 | Page | Photographs needed |
 | --- | --- |
-| [Sizzle Reel](https://mmeink-worldwide-production.up.railway.app/about/sizzle-reel) | 1 |
 | [Project Detail Template](https://mmeink-worldwide-production.up.railway.app/work/work-details) | 8 |
 | [Let Us Connect](https://mmeink-worldwide-production.up.railway.app/contact) | 1 |
-| [Award Dinners](https://mmeink-worldwide-production.up.railway.app/events/award-dinners) | 22 |
-| [Corporate Events](https://mmeink-worldwide-production.up.railway.app/events/corporate-events) | 22 |
 | [Themed Events](https://mmeink-worldwide-production.up.railway.app/events/themed-events) | 22 |
 | [Seasonal Events](https://mmeink-worldwide-production.up.railway.app/events/seasonal-events) | 22 |
 
@@ -114,9 +110,10 @@ the second column, that many pictures are in place and stay as they are.
 | --- | --- | --- |
 | [Home](https://mmeink-worldwide-production.up.railway.app/) | 52 | 4 |
 | [About Us](https://mmeink-worldwide-production.up.railway.app/about) | 55 | nothing |
+| [Sizzle Reel](https://mmeink-worldwide-production.up.railway.app/about/sizzle-reel) | 2 | nothing |
 | [Digital Brochure](https://mmeink-worldwide-production.up.railway.app/about/brochure) | 16 | 1 |
 | [Our Work](https://mmeink-worldwide-production.up.railway.app/work) | 13 | nothing |
-| [Services Overview](https://mmeink-worldwide-production.up.railway.app/services) | 18 | 8 |
+| [Services Overview](https://mmeink-worldwide-production.up.railway.app/services) | 26 | nothing |
 | [Custom Fabrication](https://mmeink-worldwide-production.up.railway.app/services/custom-fabrication) | 55 | nothing |
 | [Printing](https://mmeink-worldwide-production.up.railway.app/services/printing) | 37 | 6 |
 | [Audio Visual](https://mmeink-worldwide-production.up.railway.app/services/audio-visual) | 38 | nothing |
@@ -130,12 +127,12 @@ the second column, that many pictures are in place and stay as they are.
 | [Entertainment](https://mmeink-worldwide-production.up.railway.app/services/entertainment) | 80 | 5 |
 | [Specialty Entertainment](https://mmeink-worldwide-production.up.railway.app/services/specialty-entertainment) | 126 | nothing |
 | [Logistics](https://mmeink-worldwide-production.up.railway.app/services/logistics) | 23 | 8 |
-| [Events Overview](https://mmeink-worldwide-production.up.railway.app/events) | 22 | 4 |
+| [Events Overview](https://mmeink-worldwide-production.up.railway.app/events) | 22 | 2 |
 | [Brand Activations](https://mmeink-worldwide-production.up.railway.app/events/brand-activations) | 64 | nothing |
 | [Product Launches](https://mmeink-worldwide-production.up.railway.app/events/product-launches) | 38 | nothing |
 | [Exhibitions & Trade Shows](https://mmeink-worldwide-production.up.railway.app/events/exhibits-trade-shows) | 47 | nothing |
-| [Conferences and Meetings](https://mmeink-worldwide-production.up.railway.app/events/conferences-meetings) | 40 | nothing |
 | [Galas](https://mmeink-worldwide-production.up.railway.app/events/galas) | 46 | nothing |
+| [Corporate Events](https://mmeink-worldwide-production.up.railway.app/events/corporate-events) | 40 | nothing |
 | [Virtual and Hybrid Events](https://mmeink-worldwide-production.up.railway.app/events/virtual-hybrid-events) | 48 | nothing |
 
 Also complete and needing nothing:
@@ -173,24 +170,6 @@ Already supplied: 52 photographs. Still needed: 4.
 | `work-02.png` | 900 x 1200 | 3:4 | Holiday Celebration |
 | `work-03.png` | 900 x 1200 | 3:4 | Winter Wonderland |
 | `work-04.png` | 900 x 1200 | 3:4 | Michelob Ultra |
-
-### Sizzle Reel
-
-Live page: https://mmeink-worldwide-production.up.railway.app/about/sizzle-reel
-
-Already supplied: 0 photographs. Still needed: 2.
-
-**`public/about/sizzle-reel/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero.png` | 1920 x 1080 | 16:9 | Full screen hero |
-
-**`public/about/sizzle-reel/reel/`**  Background film for the hero at the top of the page. Silent, no captions, no burnt in text.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `sizzle-reel-poster.png` | 1920 x 1080 | 16:9 | Sizzle reel |
 
 ### Digital Brochure
 
@@ -245,25 +224,6 @@ Already supplied: 0 photographs. Still needed: 1.
 | File | Size | Ratio | The frame |
 | --- | --- | --- | --- |
 | `testimonial.png` | 1200 x 900 | 4:3 | Testimonial |
-
-### Services Overview
-
-Live page: https://mmeink-worldwide-production.up.railway.app/services
-
-Already supplied: 19 photographs. Still needed: 8.
-
-**`public/services/index/cards/`**  Square card on the overview grid.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `card-02.png` | 1200 x 1200 | 1:1 | Printing |
-| `card-04.png` | 1200 x 1200 | 1:1 | Lighting |
-| `card-05.png` | 1200 x 1200 | 1:1 | Staging |
-| `card-07.png` | 1200 x 1200 | 1:1 | Themes |
-| `card-08.png` | 1200 x 1200 | 1:1 | Props |
-| `card-10.png` | 1200 x 1200 | 1:1 | Musical Entertainment |
-| `card-11.png` | 1200 x 1200 | 1:1 | Entertainment |
-| `card-12.png` | 1200 x 1200 | 1:1 | Specialty Entertainment |
 
 ### Printing
 
@@ -514,112 +474,14 @@ Already supplied: 29 photographs. Still needed: 8.
 
 Live page: https://mmeink-worldwide-production.up.railway.app/events
 
-Already supplied: 23 photographs. Still needed: 4.
+Already supplied: 23 photographs. Still needed: 2.
 
 **`public/events/index/cards/`**  Square card on the overview grid.
 
 | File | Size | Ratio | The frame |
 | --- | --- | --- | --- |
-| `card-05.png` | 1200 x 1200 | 1:1 | Award Dinners |
-| `card-07.png` | 1200 x 1200 | 1:1 | Corporate Events |
 | `card-08.png` | 1200 x 1200 | 1:1 | Themed Events |
 | `card-09.png` | 1200 x 1200 | 1:1 | Seasonal Events |
-
-### Award Dinners
-
-Live page: https://mmeink-worldwide-production.up.railway.app/events/award-dinners
-
-Already supplied: 0 photographs. Still needed: 22.
-
-**`public/events/award-dinners/what-we-do/`**  Tile in the What We Do grid.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `offering-01.png` | 1200 x 900 | 4:3 | Awards Ceremonies |
-| `offering-02.png` | 1200 x 900 | 4:3 | Show Production & Run of Show |
-| `offering-03.png` | 1200 x 900 | 4:3 | Honouree & VIP Experience |
-| `offering-04.png` | 1200 x 900 | 4:3 | Sponsor & Brand Visibility |
-
-**`public/events/award-dinners/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `case-study-01.png` | 1600 x 900 | 16:9 | Case study number 01 |
-| `case-study-02.png` | 1600 x 900 | 16:9 | Case study number 02 |
-| `case-study-03.png` | 1600 x 900 | 16:9 | Case study number 03 |
-| `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
-| `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
-
-**`public/events/award-dinners/gallery/`**  Gallery frame.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `gallery-01.png` | 1200 x 900 | 4:3 | Awards ceremony stage set with lectern and presentation screen |
-| `gallery-02.png` | 1200 x 900 | 4:3 | Honoree receiving an award under stage lighting |
-| `gallery-03.png` | 1200 x 900 | 4:3 | Presentation graphics running on screen behind an awards stage |
-| `gallery-04.png` | 1200 x 900 | 4:3 | Round tables set for an awards dinner in a ballroom |
-| `gallery-05.png` | 1200 x 900 | 4:3 | Trophy table styled at an awards reception |
-| `gallery-06.png` | 1200 x 900 | 4:3 | Show caller running the awards programme from front of house |
-| `gallery-07.png` | 1200 x 900 | 4:3 | Guests applauding during an award presentation |
-| `gallery-08.png` | 1200 x 900 | 4:3 | Step and repeat backdrop set for awards arrivals |
-| `gallery-09.png` | 1200 x 900 | 4:3 | Honoree video playing to a seated audience |
-| `gallery-10.png` | 1200 x 900 | 4:3 | Seating plan and place cards at an awards dinner |
-| `gallery-11.png` | 1200 x 900 | 4:3 | Awards stage seen from the back of a full room |
-| `gallery-12.png` | 1200 x 900 | 4:3 | Reception drinks before an awards ceremony |
-
-**`public/events/award-dinners/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero.png` | 1920 x 1080 | 16:9 | Page hero |
-
-### Corporate Events
-
-Live page: https://mmeink-worldwide-production.up.railway.app/events/corporate-events
-
-Already supplied: 0 photographs. Still needed: 22.
-
-**`public/events/corporate-events/what-we-do/`**  Tile in the What We Do grid.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `offering-01.png` | 1200 x 900 | 4:3 | Town Halls & All Hands |
-| `offering-02.png` | 1200 x 900 | 4:3 | Client & Partner Events |
-| `offering-03.png` | 1200 x 900 | 4:3 | Holiday & Milestone Celebrations |
-| `offering-04.png` | 1200 x 900 | 4:3 | Sales Kickoffs & Incentives |
-
-**`public/events/corporate-events/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `case-study-01.png` | 1600 x 900 | 16:9 | Case study number 01 |
-| `case-study-02.png` | 1600 x 900 | 16:9 | Case study number 02 |
-| `case-study-03.png` | 1600 x 900 | 16:9 | Case study number 03 |
-| `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
-| `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
-
-**`public/events/corporate-events/gallery/`**  Gallery frame.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `gallery-01.png` | 1200 x 900 | 4:3 | All hands meeting staged for a company wide audience |
-| `gallery-02.png` | 1200 x 900 | 4:3 | Registration desk and branded signage at a corporate event |
-| `gallery-03.png` | 1200 x 900 | 4:3 | Executive presenting from a branded main stage |
-| `gallery-04.png` | 1200 x 900 | 4:3 | Break out room set for a workshop session |
-| `gallery-05.png` | 1200 x 900 | 4:3 | Networking reception in a corporate event space |
-| `gallery-06.png` | 1200 x 900 | 4:3 | Panel discussion staged with lounge seating |
-| `gallery-07.png` | 1200 x 900 | 4:3 | Branded coffee and catering station at a corporate meeting |
-| `gallery-08.png` | 1200 x 900 | 4:3 | Town hall staging with live camera and screen relay |
-| `gallery-09.png` | 1200 x 900 | 4:3 | Company celebration dinner set in a ballroom |
-| `gallery-10.png` | 1200 x 900 | 4:3 | Delegates moving between sessions at a corporate conference |
-| `gallery-11.png` | 1200 x 900 | 4:3 | Corporate awards moment on a main stage |
-| `gallery-12.png` | 1200 x 900 | 4:3 | Wide view of a corporate event space at capacity |
-
-**`public/events/corporate-events/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero.png` | 1920 x 1080 | 16:9 | Page hero |
 
 ### Themed Events
 
@@ -721,13 +583,13 @@ Already supplied: 0 photographs. Still needed: 22.
 
 | Size | Ratio | Files at this size | Used for |
 | --- | --- | --- | --- |
-| 1200 x 900 | 4:3 | 105 | related project card, photo gallery, What We Do tile, testimonial photograph |
-| 1600 x 900 | 16:9 | 60 | case study carousel |
-| 1920 x 1080 | 16:9 | 15 | page hero film, page hero |
-| 1200 x 1200 | 1:1 | 12 | overview grid card |
+| 1200 x 900 | 4:3 | 73 | related project card, photo gallery, What We Do tile, testimonial photograph |
+| 1600 x 900 | 16:9 | 50 | case study carousel |
 | 1200 x 800 | 3:2 | 12 | What We Offer card |
+| 1920 x 1080 | 16:9 | 11 | page hero film, page hero |
 | 1200 x 1500 | 4:5 | 5 | project showcase slide |
 | 900 x 1200 | 3:4 | 4 | featured work card |
+| 1200 x 1200 | 1:1 | 2 | overview grid card |
 | 1000 x 1000 | 1:1 | 1 | collage, square frame |
 
 ## Optional extras

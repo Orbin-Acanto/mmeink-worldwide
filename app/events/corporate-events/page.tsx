@@ -7,10 +7,10 @@ import WhatWeDoSection from "@/components/events/WhatWeDoSection";
 import FAQ from "@/components/FAQ";
 
 import {
-  CorporateEventsCaseStudiesData,
-  CorporateEventsEventTypeOfferings,
-  CorporateEventsFAQ,
-  CorporateEventsImageGallery,
+  ConferenceCaseStudiesData,
+  ConferenceEventFAQ,
+  ConferenceEventTypeOfferings,
+  ConferenceImageGallery,
 } from "@/data";
 import HomeCTA from "@/sections/HomeCTA";
 
@@ -18,29 +18,28 @@ export default function EventCorporateEventsPage() {
   return (
     <div className="min-h-screen bg-white">
       <EventTypeHero
-        image="/events/corporate-events/hero/hero.png"
+        image="/events/corporate-events/hero/hero.jpg"
         title="Corporate Events"
-        subtitle="Company wide moments, produced end to end"
+        subtitle="From conferences to team building, we create impactful experiences"
       />
-      <WhatWeDoSection offerings={CorporateEventsEventTypeOfferings} />
-      <CaseStudiesSection caseStudies={CorporateEventsCaseStudiesData} />
+      <WhatWeDoSection offerings={ConferenceEventTypeOfferings} />
+      <CaseStudiesSection caseStudies={ConferenceCaseStudiesData} />
       <ImageGallerySection
         title="Corporate Events"
-        subtitle="Corporate events, town halls, and company celebrations produced across the tri state area and beyond."
-        images={CorporateEventsImageGallery}
+        subtitle="Explore our most memorable corporate events and conferences"
+        images={ConferenceImageGallery}
       />
       <HomeCTA
         backgroundImage="/shared/backgrounds/cta-background.jpg"
-        title="Corporate, Not Corporate Feeling."
-        subtitle="Full Service Corporate Events"
-        description="Town halls, celebrations, and kickoffs produced with the same care we bring to our largest galas."
+        title="Corporate Events Done Right"
+        subtitle="Expert Planning & Production"
+        description="From executive meetings and conferences to company celebrations, we deliver seamless planning, production, and technical execution."
         primaryButton={{
-          text: "Start Planning",
+          text: "Plan Your Event",
           href: "/contact",
         }}
       />
-
-      <FAQ faqs={CorporateEventsFAQ} />
+      <FAQ faqs={ConferenceEventFAQ} />
     </div>
   );
 }

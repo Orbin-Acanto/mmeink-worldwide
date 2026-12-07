@@ -22,6 +22,16 @@ export default function SizzleReelPage() {
           sizes="100vw"
           className="object-cover"
         />
+        <video
+          src={sizzleReel.heroVideo}
+          poster={sizzleReel.heroImage}
+          autoPlay
+          muted
+          loop
+          playsInline
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
         <div className="absolute inset-0 bg-black/55" />
         <div className="absolute inset-0 bg-linear-to-b from-black/50 via-transparent to-black/80" />
         <div className="absolute inset-0 bg-linear-to-r from-purple/25 via-transparent to-cyan/20" />

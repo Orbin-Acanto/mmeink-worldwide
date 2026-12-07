@@ -1,24 +1,9 @@
-"use client";
-
-import WorkFilter from "@/components/work/WorkFilter";
+import { Suspense } from "react";
 import WorkHero from "@/components/work/WorkHero";
-import ProjectsGrid from "@/components/work/ProjectsGrid";
-import { useState } from "react";
-import { projects } from "@/data";
+import WorkGallery from "@/components/work/WorkGallery";
 import HomeCTA from "@/sections/HomeCTA";
 
 export default function WorkPage() {
-  const [activeFilter, setActiveFilter] = useState("all");
-
-  const handleFilterChange = (filter: string) => {
-    setActiveFilter(filter);
-  };
-
-  const filteredProjects =
-    activeFilter === "all"
-      ? projects
-      : projects.filter((project) => project.category === activeFilter);
-
   return (
     <div className="min-h-screen bg-white">
       <WorkHero
@@ -28,11 +13,10 @@ export default function WorkPage() {
         highlightedWord="Work"
         subtitle="Three decades of unforgettable events, exceptional experiences, and lasting impressions"
       />
-      <WorkFilter
-        activeFilter={activeFilter}
-        onFilterChange={handleFilterChange}
-      />
-      <ProjectsGrid projects={filteredProjects} />
+      {/* The gallery reads its tab from the URL, which needs a Suspense boundary to prerender. */}
+      <Suspense fallback={<div className="min-h-screen" />}>
+        <WorkGallery />
+      </Suspense>
       <HomeCTA
         backgroundImage="/shared/backgrounds/cta-background.jpg"
         title="Ready to Create Magic?"

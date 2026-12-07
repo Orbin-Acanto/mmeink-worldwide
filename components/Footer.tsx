@@ -25,10 +25,8 @@ export default function Footer() {
     { name: "Brand Activations", href: "/events/brand-activations" },
     { name: "Product Launches", href: "/events/product-launches" },
     { name: "Exhibitions", href: "/events/exhibits-trade-shows" },
-    { name: "Conferences & Meetings", href: "/events/conferences-meetings" },
-    { name: "Award Dinners", href: "/events/award-dinners" },
-    { name: "Galas", href: "/events/galas" },
     { name: "Corporate Events", href: "/events/corporate-events" },
+    { name: "Galas", href: "/events/galas" },
     { name: "Themed Events", href: "/events/themed-events" },
     { name: "Seasonal Events", href: "/events/seasonal-events" },
   ];

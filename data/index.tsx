@@ -85,10 +85,8 @@ export const navItems = [
         name: "Exhibitions & Trade Shows",
         href: "/events/exhibits-trade-shows",
       },
-      { name: "Conferences & Meetings", href: "/events/conferences-meetings" },
-      { name: "Award Dinners", href: "/events/award-dinners" },
-      { name: "Galas", href: "/events/galas" },
       { name: "Corporate Events", href: "/events/corporate-events" },
+      { name: "Galas", href: "/events/galas" },
       { name: "Themed Events", href: "/events/themed-events" },
       { name: "Seasonal Events", href: "/events/seasonal-events" },
       {
@@ -166,10 +164,10 @@ export const servicesEventsHome = [
     href: "/events/exhibits-trade-shows",
   },
   {
-    id: "conferences-meetings",
-    name: "Conferences & Meetings",
+    id: "corporate-events",
+    name: "Corporate Events",
     image: "/home/services-grid/card-03.jpg",
-    href: "/events/conferences-meetings",
+    href: "/events/corporate-events",
   },
   {
     id: "custom-fabrication",
@@ -211,28 +209,16 @@ export const events = [
     href: "/events/exhibits-trade-shows",
   },
   {
-    id: "conferences-meetings",
-    name: "Conferences & Meetings",
+    id: "corporate-events",
+    name: "Corporate Events",
     image: "/events/index/cards/card-04.jpg",
-    href: "/events/conferences-meetings",
-  },
-  {
-    id: "award-dinners",
-    name: "Award Dinners",
-    image: "/events/index/cards/card-05.png",
-    href: "/events/award-dinners",
+    href: "/events/corporate-events",
   },
   {
     id: "galas",
     name: "Galas",
     image: "/events/index/cards/card-06.jpg",
     href: "/events/galas",
-  },
-  {
-    id: "corporate-events",
-    name: "Corporate Events",
-    image: "/events/index/cards/card-07.png",
-    href: "/events/corporate-events",
   },
   {
     id: "themed-events",
@@ -263,7 +249,7 @@ export const services = [
   {
     id: "printing",
     name: "Printing",
-    image: "/services/index/cards/card-02.png",
+    image: "/services/index/cards/card-02.jpg",
     href: "/services/printing",
   },
   {
@@ -275,13 +261,13 @@ export const services = [
   {
     id: "lighting",
     name: "Lighting",
-    image: "/services/index/cards/card-04.png",
+    image: "/services/index/cards/card-04.jpg",
     href: "/services/lighting",
   },
   {
     id: "staging",
     name: "Staging",
-    image: "/services/index/cards/card-05.png",
+    image: "/services/index/cards/card-05.jpg",
     href: "/services/staging",
   },
   {
@@ -293,13 +279,13 @@ export const services = [
   {
     id: "themes",
     name: "Themes",
-    image: "/services/index/cards/card-07.png",
+    image: "/services/index/cards/card-07.jpg",
     href: "/services/themes",
   },
   {
     id: "props",
     name: "Props",
-    image: "/services/index/cards/card-08.png",
+    image: "/services/index/cards/card-08.jpg",
     href: "/services/props",
   },
   {
@@ -311,19 +297,19 @@ export const services = [
   {
     id: "musical-entertainment",
     name: "Musical Entertainment",
-    image: "/services/index/cards/card-10.png",
+    image: "/services/index/cards/card-10.jpg",
     href: "/services/musical-entertainment",
   },
   {
     id: "entertainment",
     name: "Entertainment",
-    image: "/services/index/cards/card-11.png",
+    image: "/services/index/cards/card-11.jpg",
     href: "/services/entertainment",
   },
   {
     id: "specialty-entertainment",
     name: "Specialty Entertainment",
-    image: "/services/index/cards/card-12.png",
+    image: "/services/index/cards/card-12.jpg",
     href: "/services/specialty-entertainment",
   },
   {
@@ -774,7 +760,7 @@ export const team = [
  * and set `videoSrc` to it and the loop takes over with no other change.
  */
 export const aboutHero = {
-  videoSrc: undefined as string | undefined,
+  videoSrc: "/about/sizzle-reel/reel/sizzle-reel.mp4" as string | undefined,
   // videoSrc: "/about/hero/hero-video.mp4",
   poster: "/about/hero/hero.webp",
   posterAlt:
@@ -2611,7 +2597,7 @@ export const ConferenceEventTypeOfferings = [
     headline: "Conference Production",
     description:
       "As New York City’s number one choice for event production, our full service event and production team is able to assist you with all of your event needs. Our capabilities are extensive; we offer the very best in: lighting, AV & staging, musical entertainment, custom fabrication, design, and event planning services. Our in house resources make us your most valued partner when planning your next company holiday party, gala, marketing event, or milestone celebration.",
-    image: "/events/conferences-meetings/what-we-do/offering-01.jpg",
+    image: "/events/corporate-events/what-we-do/offering-01.jpg",
   },
   {
     id: "2",
@@ -2619,7 +2605,7 @@ export const ConferenceEventTypeOfferings = [
     headline: "Meetings & Conferences",
     description:
       "When planning your next company meeting, summit, fundraiser, or trade show, partner with a team you can trust. With over 20 years of experience, MMEink specializes in corporate meetings and events across New York City, bringing your vision to life while staying mindful of your budget. From venue selection to event design and on site management, we create programs tailored to your needs. We look forward to collaborating on your next event.",
-    image: "/events/conferences-meetings/what-we-do/offering-02.jpg",
+    image: "/events/corporate-events/what-we-do/offering-02.jpg",
   },
   {
     id: "3",
@@ -2627,7 +2613,7 @@ export const ConferenceEventTypeOfferings = [
     headline: "Event Planning",
     description:
       "The MMEink event production and management team is a group of experienced and dedicated individuals who dedicate themselves to making the planning and execution of your special event an exciting process. Our team will seamlessly orchestrate your corporate event or meeting from start to finish, allowing you to be involved in the exciting aspects while remaining isolated from the stresses associated with putting on an elaborate affair. From event design to development and on site coordination, we are devoted to producing an event that will exceed your every expectation.",
-    image: "/events/conferences-meetings/what-we-do/offering-03.jpg",
+    image: "/events/corporate-events/what-we-do/offering-03.jpg",
   },
   {
     id: "4",
@@ -2635,7 +2621,7 @@ export const ConferenceEventTypeOfferings = [
     headline: "Event Management",
     description:
       "MMEink provides event management services that are delivered with seamless integration and precision. With a full time team of experienced planners and on site coordinators, we ensure that your event runs smoothly from start to finish. Our team will be with you every step of the way, from the initial event design and planning, to on site registration, our team will provide you with the right choice in management to effectively plan and execute your next meeting or event.",
-    image: "/events/conferences-meetings/what-we-do/offering-04.jpg",
+    image: "/events/corporate-events/what-we-do/offering-04.jpg",
   },
 ];
 
@@ -2651,11 +2637,11 @@ export const ConferenceCaseStudiesData = [
     impact:
       "The conference was executed flawlessly, delivering a focused and engaging experience for speakers and attendees alike. Clear visuals, consistent audio, and smooth pacing elevated the event’s professionalism and reinforced NYCOMS’ reputation for high quality programming.",
     gallery: [
-      "/events/conferences-meetings/case-study/case-study-01.jpg",
-      "/events/conferences-meetings/case-study/case-study-02.jpg",
-      "/events/conferences-meetings/case-study/case-study-03.jpg",
-      "/events/conferences-meetings/case-study/case-study-04.jpg",
-      "/events/conferences-meetings/case-study/case-study-05.jpg",
+      "/events/corporate-events/case-study/case-study-01.jpg",
+      "/events/corporate-events/case-study/case-study-02.jpg",
+      "/events/corporate-events/case-study/case-study-03.jpg",
+      "/events/corporate-events/case-study/case-study-04.jpg",
+      "/events/corporate-events/case-study/case-study-05.jpg",
     ],
   },
 ];
@@ -2663,152 +2649,152 @@ export const ConferenceCaseStudiesData = [
 export const ConferenceImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/conferences-meetings/gallery/gallery-01.jpg",
+    src: "/events/corporate-events/gallery/gallery-01.jpg",
     alt: "Elegant table setup with floral centerpieces at a conference event",
   },
   {
     id: "2",
-    src: "/events/conferences-meetings/gallery/gallery-02.jpg",
+    src: "/events/corporate-events/gallery/gallery-02.jpg",
     alt: "Large conference crowd seated at round tables in an ornate ballroom",
   },
   {
     id: "3",
-    src: "/events/conferences-meetings/gallery/gallery-03.jpg",
+    src: "/events/corporate-events/gallery/gallery-03.jpg",
     alt: "Conference stage setup with a giant 'C' logo display and rows of chairs",
   },
   {
     id: "4",
-    src: "/events/conferences-meetings/gallery/gallery-04.jpg",
+    src: "/events/corporate-events/gallery/gallery-04.jpg",
     alt: "Conference stage with 'eMarketer attention' display screen and chairs",
   },
   {
     id: "5",
-    src: "/events/conferences-meetings/gallery/gallery-05.jpg",
+    src: "/events/corporate-events/gallery/gallery-05.jpg",
     alt: "Drive banner displays in an arched conference venue space",
   },
   {
     id: "6",
-    src: "/events/conferences-meetings/gallery/gallery-06.jpg",
+    src: "/events/corporate-events/gallery/gallery-06.jpg",
     alt: "Conference hall with bright lighting and rows of chairs facing a stage",
   },
   {
     id: "7",
-    src: "/events/conferences-meetings/gallery/gallery-07.jpg",
+    src: "/events/corporate-events/gallery/gallery-07.jpg",
     alt: "Large conference crowd watching presentations on stage with a heart logo display",
   },
   {
     id: "8",
-    src: "/events/conferences-meetings/gallery/gallery-08.jpg",
+    src: "/events/corporate-events/gallery/gallery-08.jpg",
     alt: "Elegant banquet table setup for a conference event dinner",
   },
   {
     id: "9",
-    src: "/events/conferences-meetings/gallery/gallery-09.jpg",
+    src: "/events/corporate-events/gallery/gallery-09.jpg",
     alt: "Conference stage with red carpet and 'engagement' logo display",
   },
   {
     id: "10",
-    src: "/events/conferences-meetings/gallery/gallery-10.jpg",
+    src: "/events/corporate-events/gallery/gallery-10.jpg",
     alt: "Conference setup with tables, chairs, and colorful lighting under arched ceilings",
   },
   {
     id: "11",
-    src: "/events/conferences-meetings/gallery/gallery-11.jpg",
+    src: "/events/corporate-events/gallery/gallery-11.jpg",
     alt: "Welcome sign and tables at a conference check in area",
   },
   {
     id: "12",
-    src: "/events/conferences-meetings/gallery/gallery-12.jpg",
+    src: "/events/corporate-events/gallery/gallery-12.jpg",
     alt: "Overhead view of a conference hall with round tables and a lit up stage",
   },
   {
     id: "13",
-    src: "/events/conferences-meetings/gallery/gallery-13.jpg",
+    src: "/events/corporate-events/gallery/gallery-13.jpg",
     alt: "Conference hall with arched ceilings lit up in purple and a large chandelier",
   },
   {
     id: "14",
-    src: "/events/conferences-meetings/gallery/gallery-14.jpg",
+    src: "/events/corporate-events/gallery/gallery-14.jpg",
     alt: "Close up of a 'We Are VML' display at a conference",
   },
   {
     id: "15",
-    src: "/events/conferences-meetings/gallery/gallery-15.jpg",
+    src: "/events/corporate-events/gallery/gallery-15.jpg",
     alt: "Banquet tables with candles and a stage with a ParentChild+ logo display",
   },
   {
     id: "16",
-    src: "/events/conferences-meetings/gallery/gallery-16.jpg",
+    src: "/events/corporate-events/gallery/gallery-16.jpg",
     alt: "Conference hall setup with round tables and colorful ParentChild+ branding",
   },
   {
     id: "17",
-    src: "/events/conferences-meetings/gallery/gallery-17.jpg",
+    src: "/events/corporate-events/gallery/gallery-17.jpg",
     alt: "Conference hall entryway with Success Academy branding",
   },
   {
     id: "18",
-    src: "/events/conferences-meetings/gallery/gallery-18.jpg",
+    src: "/events/corporate-events/gallery/gallery-18.jpg",
     alt: "Close up of a Success Academy logo display on stage at a conference",
   },
   {
     id: "19",
-    src: "/events/conferences-meetings/gallery/gallery-19.jpg",
+    src: "/events/corporate-events/gallery/gallery-19.jpg",
     alt: "Wide view of a large conference crowd and stage in an ornate hall",
   },
   {
     id: "20",
-    src: "/events/conferences-meetings/gallery/gallery-20.jpg",
+    src: "/events/corporate-events/gallery/gallery-20.jpg",
     alt: "Close up of an elegant table setting at a conference event",
   },
   {
     id: "21",
-    src: "/events/conferences-meetings/gallery/gallery-21.jpg",
+    src: "/events/corporate-events/gallery/gallery-21.jpg",
     alt: "Conference audience seated at round tables in a modern event space",
   },
   {
     id: "22",
-    src: "/events/conferences-meetings/gallery/gallery-22.jpg",
+    src: "/events/corporate-events/gallery/gallery-22.jpg",
     alt: "Speaker panel on stage with a giant '50' logo display in the background",
   },
   {
     id: "23",
-    src: "/events/conferences-meetings/gallery/gallery-23.jpg",
+    src: "/events/corporate-events/gallery/gallery-23.jpg",
     alt: "Conference stage setup with 'Empowering the Financial World' branding",
   },
   {
     id: "24",
-    src: "/events/conferences-meetings/gallery/gallery-24.jpg",
+    src: "/events/corporate-events/gallery/gallery-24.jpg",
     alt: "Wide view of a grand ballroom set up for a conference with rows of chairs",
   },
   {
     id: "25",
-    src: "/events/conferences-meetings/gallery/gallery-25.jpg",
+    src: "/events/corporate-events/gallery/gallery-25.jpg",
     alt: "Close up of a 'nest' branded display on stage at a conference",
   },
   {
     id: "26",
-    src: "/events/conferences-meetings/gallery/gallery-26.jpg",
+    src: "/events/corporate-events/gallery/gallery-26.jpg",
     alt: "Conference stage setup with 'Digital Disruption' text and city graphics",
   },
   {
     id: "27",
-    src: "/events/conferences-meetings/gallery/gallery-27.jpg",
+    src: "/events/corporate-events/gallery/gallery-27.jpg",
     alt: "Rows of chairs set up facing a stage in a dimly lit conference hall",
   },
   {
     id: "28",
-    src: "/events/conferences-meetings/gallery/gallery-28.jpg",
+    src: "/events/corporate-events/gallery/gallery-28.jpg",
     alt: "Conference hall with purple lighting and a stage setup for a panel discussion",
   },
   {
     id: "29",
-    src: "/events/conferences-meetings/gallery/gallery-29.jpg",
+    src: "/events/corporate-events/gallery/gallery-29.jpg",
     alt: "Crowded conference audience watching presentations on multiple screens",
   },
   {
     id: "30",
-    src: "/events/conferences-meetings/gallery/gallery-30.jpg",
+    src: "/events/corporate-events/gallery/gallery-30.jpg",
     alt: "Rows of black chairs set up in a conference space with a podium on stage",
   },
 ];
@@ -6111,290 +6097,6 @@ export const EntertainmentFAQ = [
 // NEW EVENT TYPE PAGES: see COPY_AUDIT.md (copy pending client review)
 // ─────────────────────────────────────────────────────────────
 
-export const AwardDinnersEventTypeOfferings = [
-  {
-    id: "1",
-    icon: Sparkles,
-    headline: "Awards Ceremonies",
-    description:
-      "We produce award ceremonies where the programme runs to the second, with staging, lighting, cue to cue rehearsal, and presentation graphics all aligned so every honouree gets their moment.",
-    image: "/events/award-dinners/what-we-do/offering-01.png",
-  },
-  {
-    id: "2",
-    icon: Presentation,
-    headline: "Show Production & Run of Show",
-    description:
-      "Our team builds and manages the full run of show, coordinating presenters, video packages, music stings, and transitions into one seamless broadcast quality programme.",
-    image: "/events/award-dinners/what-we-do/offering-02.png",
-  },
-  {
-    id: "3",
-    icon: Users,
-    headline: "Honouree & VIP Experience",
-    description:
-      "From arrival and greenroom hospitality to seating and press, we manage the honouree journey so recipients and their guests are looked after throughout the evening.",
-    image: "/events/award-dinners/what-we-do/offering-03.png",
-  },
-  {
-    id: "4",
-    icon: TrendingUp,
-    headline: "Sponsor & Brand Visibility",
-    description:
-      "We integrate sponsor recognition across signage, stage graphics, printed programmes, and digital content in a way that feels considered rather than commercial.",
-    image: "/events/award-dinners/what-we-do/offering-04.png",
-  },
-];
-
-export const AwardDinnersCaseStudiesData = [
-  {
-    id: "1",
-    clientName: "Client Name Pending",
-    projectTitle: "Award Dinners Project",
-    challenge:
-      "PLACEHOLDER: awaiting client approved case study copy for this event type.",
-    solution:
-      "PLACEHOLDER: awaiting client approved case study copy for this event type.",
-    impact:
-      "PLACEHOLDER: awaiting client approved case study copy for this event type.",
-    gallery: [
-      "/events/award-dinners/case-study/case-study-01.png",
-      "/events/award-dinners/case-study/case-study-02.png",
-      "/events/award-dinners/case-study/case-study-03.png",
-      "/events/award-dinners/case-study/case-study-04.png",
-      "/events/award-dinners/case-study/case-study-05.png",
-    ],
-  },
-];
-
-export const AwardDinnersImageGallery: GalleryImage[] = [
-  {
-    id: "1",
-    src: "/events/award-dinners/gallery/gallery-01.png",
-    alt: "Awards ceremony stage set with lectern and presentation screen",
-  },
-  {
-    id: "2",
-    src: "/events/award-dinners/gallery/gallery-02.png",
-    alt: "Honoree receiving an award under stage lighting",
-  },
-  {
-    id: "3",
-    src: "/events/award-dinners/gallery/gallery-03.png",
-    alt: "Presentation graphics running on screen behind an awards stage",
-  },
-  {
-    id: "4",
-    src: "/events/award-dinners/gallery/gallery-04.png",
-    alt: "Round tables set for an awards dinner in a ballroom",
-  },
-  {
-    id: "5",
-    src: "/events/award-dinners/gallery/gallery-05.png",
-    alt: "Trophy table styled at an awards reception",
-  },
-  {
-    id: "6",
-    src: "/events/award-dinners/gallery/gallery-06.png",
-    alt: "Show caller running the awards programme from front of house",
-  },
-  {
-    id: "7",
-    src: "/events/award-dinners/gallery/gallery-07.png",
-    alt: "Guests applauding during an award presentation",
-  },
-  {
-    id: "8",
-    src: "/events/award-dinners/gallery/gallery-08.png",
-    alt: "Step and repeat backdrop set for awards arrivals",
-  },
-  {
-    id: "9",
-    src: "/events/award-dinners/gallery/gallery-09.png",
-    alt: "Honoree video playing to a seated audience",
-  },
-  {
-    id: "10",
-    src: "/events/award-dinners/gallery/gallery-10.png",
-    alt: "Seating plan and place cards at an awards dinner",
-  },
-  {
-    id: "11",
-    src: "/events/award-dinners/gallery/gallery-11.png",
-    alt: "Awards stage seen from the back of a full room",
-  },
-  {
-    id: "12",
-    src: "/events/award-dinners/gallery/gallery-12.png",
-    alt: "Reception drinks before an awards ceremony",
-  },
-];
-
-export const AwardDinnersFAQ = [
-  {
-    question: "Do you manage the run of show?",
-    answer:
-      "Yes. We build the full run of show, rehearse presenters, and call the show live on event day so the programme stays on schedule.",
-  },
-  {
-    question: "Can you produce award video packages?",
-    answer:
-      "We produce honouree videos, sizzle reels, and presentation graphics in house, and integrate them into the show playback system.",
-  },
-  {
-    question: "How do you handle presenter rehearsals?",
-    answer:
-      "We schedule a cue to cue rehearsal ahead of doors, walking each presenter through their entrance, microphone, and timing.",
-  },
-  {
-    question: "Can the ceremony be live streamed?",
-    answer:
-      "Yes. We offer multi camera capture and live streaming for remote honourees and wider audiences.",
-  },
-];
-
-export const CorporateEventsEventTypeOfferings = [
-  {
-    id: "1",
-    icon: Presentation,
-    headline: "Town Halls & All Hands",
-    description:
-      "We produce all hands and town hall meetings with clean staging, reliable audio, and hybrid streaming so every employee, in the room or remote, sees and hears the same thing.",
-    image: "/events/corporate-events/what-we-do/offering-01.png",
-  },
-  {
-    id: "2",
-    icon: Users,
-    headline: "Client & Partner Events",
-    description:
-      "From hospitality evenings to partner summits, we design corporate events that strengthen relationships while reflecting your brand with the right level of polish.",
-    image: "/events/corporate-events/what-we-do/offering-02.png",
-  },
-  {
-    id: "3",
-    icon: Sparkles,
-    headline: "Holiday & Milestone Celebrations",
-    description:
-      "Company celebrations, anniversaries, and holiday parties designed around your culture, with décor, entertainment, and catering coordination handled throughout.",
-    image: "/events/corporate-events/what-we-do/offering-03.png",
-  },
-  {
-    id: "4",
-    icon: TrendingUp,
-    headline: "Sales Kickoffs & Incentives",
-    description:
-      "High energy kickoffs and incentive events built to motivate teams, with general sessions, breakouts, and awards produced under one production plan.",
-    image: "/events/corporate-events/what-we-do/offering-04.png",
-  },
-];
-
-export const CorporateEventsCaseStudiesData = [
-  {
-    id: "1",
-    clientName: "Client Name Pending",
-    projectTitle: "Corporate Events Project",
-    challenge:
-      "PLACEHOLDER: awaiting client approved case study copy for this event type.",
-    solution:
-      "PLACEHOLDER: awaiting client approved case study copy for this event type.",
-    impact:
-      "PLACEHOLDER: awaiting client approved case study copy for this event type.",
-    gallery: [
-      "/events/corporate-events/case-study/case-study-01.png",
-      "/events/corporate-events/case-study/case-study-02.png",
-      "/events/corporate-events/case-study/case-study-03.png",
-      "/events/corporate-events/case-study/case-study-04.png",
-      "/events/corporate-events/case-study/case-study-05.png",
-    ],
-  },
-];
-
-export const CorporateEventsImageGallery: GalleryImage[] = [
-  {
-    id: "1",
-    src: "/events/corporate-events/gallery/gallery-01.png",
-    alt: "All hands meeting staged for a company wide audience",
-  },
-  {
-    id: "2",
-    src: "/events/corporate-events/gallery/gallery-02.png",
-    alt: "Registration desk and branded signage at a corporate event",
-  },
-  {
-    id: "3",
-    src: "/events/corporate-events/gallery/gallery-03.png",
-    alt: "Executive presenting from a branded main stage",
-  },
-  {
-    id: "4",
-    src: "/events/corporate-events/gallery/gallery-04.png",
-    alt: "Break out room set for a workshop session",
-  },
-  {
-    id: "5",
-    src: "/events/corporate-events/gallery/gallery-05.png",
-    alt: "Networking reception in a corporate event space",
-  },
-  {
-    id: "6",
-    src: "/events/corporate-events/gallery/gallery-06.png",
-    alt: "Panel discussion staged with lounge seating",
-  },
-  {
-    id: "7",
-    src: "/events/corporate-events/gallery/gallery-07.png",
-    alt: "Branded coffee and catering station at a corporate meeting",
-  },
-  {
-    id: "8",
-    src: "/events/corporate-events/gallery/gallery-08.png",
-    alt: "Town hall staging with live camera and screen relay",
-  },
-  {
-    id: "9",
-    src: "/events/corporate-events/gallery/gallery-09.png",
-    alt: "Company celebration dinner set in a ballroom",
-  },
-  {
-    id: "10",
-    src: "/events/corporate-events/gallery/gallery-10.png",
-    alt: "Delegates moving between sessions at a corporate conference",
-  },
-  {
-    id: "11",
-    src: "/events/corporate-events/gallery/gallery-11.png",
-    alt: "Corporate awards moment on a main stage",
-  },
-  {
-    id: "12",
-    src: "/events/corporate-events/gallery/gallery-12.png",
-    alt: "Wide view of a corporate event space at capacity",
-  },
-];
-
-export const CorporateEventsFAQ = [
-  {
-    question: "What size corporate events do you handle?",
-    answer:
-      "Everything from a 30-person executive dinner to all hands meetings and kickoffs for several thousand attendees.",
-  },
-  {
-    question: "Can you support hybrid and remote attendees?",
-    answer:
-      "Yes. We produce hybrid events with multi camera capture, streaming, and moderated Q&A so remote employees participate fully.",
-  },
-  {
-    question: "Do you handle catering and venue sourcing?",
-    answer:
-      "We source venues and coordinate catering as part of our full service production, managing vendors on your behalf.",
-  },
-  {
-    question: "Can you work within our brand guidelines?",
-    answer:
-      "Yes. We work directly from your brand standards across staging, graphics, print, and environmental design.",
-  },
-];
-
 export const ThemedEventsEventTypeOfferings = [
   {
     id: "1",
@@ -7197,16 +6899,13 @@ export const sizzleReel = {
   title: "See It",
   titleHighlight: "In Motion",
   subtitle: "Event production by MME Worldwide.",
-  heroImage: "/about/sizzle-reel/hero/hero.png",
+  heroImage: "/about/sizzle-reel/hero/hero.jpg",
+  heroVideo: "/about/sizzle-reel/hero/hero.mp4",
   heroImageAlt:
     "Wide view of a gala produced by MME Worldwide, lit and set for arrivals",
-  /**
-   * Left undefined until the graded cut lands. VideoFrame falls back to the
-   * poster, which carries the size the edit should be exported at. Drop a
-   * Vimeo link or an MP4 path in here and the player takes over.
-   */
-  videoSrc: undefined as string | undefined,
-  poster: "/about/sizzle-reel/reel/sizzle-reel-poster.png",
+  // A Vimeo link or an MP4 path; unset falls back to the poster.
+  videoSrc: "/about/sizzle-reel/reel/sizzle-reel.mp4" as string | undefined,
+  poster: "/about/sizzle-reel/reel/sizzle-reel-poster.jpg",
   videoLabel: "MME Worldwide Sizzle Reel",
   faqs: [
     {
@@ -7227,7 +6926,7 @@ export const sizzleReel = {
     {
       question: "Can we see work in a specific category?",
       answer:
-        "Our Our Work section filters by event type, and each service and event page carries its own gallery. Tell us the category you care about and we will send a focused selection.",
+        "Our Work page is sorted by event type, and each service and event page carries its own gallery. Tell us the category you care about and we will send a focused selection.",
     },
   ],
 };
