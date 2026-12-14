@@ -35,9 +35,16 @@ export default function Button({
 
   const combinedClassName = `${baseStyles} ${variants[variant]} ${className}`;
 
+  // Links to other sites open in a new tab; links within this site stay in the same tab.
+  const isExternal = href?.startsWith("http");
+
   if (href && !disabled) {
     return (
-      <Link href={href} className={combinedClassName}>
+      <Link
+        href={href}
+        className={combinedClassName}
+        {...(isExternal && { target: "_blank", rel: "noopener noreferrer" })}
+      >
         {children}
         {icon && <span className="ml-2">{icon}</span>}
       </Link>

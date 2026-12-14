@@ -51,3 +51,20 @@ export interface ClientLogo {
   src: string;
   href?: string;
 }
+
+export interface Venue {
+  /** URL friendly id, used to link straight to a venue, e.g. "60-pine". */
+  id: string;
+  name: string;
+  /** Descriptive text for the area this venue sits under, e.g. "Lower Manhattan". */
+  area: string;
+  location: string;
+  description: string;
+  /** Short facts shown as chips in the popup, e.g. "25,000+ sq ft". */
+  highlights: string[];
+  website: string;
+  image: string;
+  imageAlt: string;
+  /** Extra photographs shown in the popup. Empty until real photos arrive. */
+  gallery: GalleryImage[];
+}

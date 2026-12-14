@@ -26,6 +26,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.6,
         changeFrequency: "monthly",
       },
+      {
+        url: `${SITE_URL}/about/venues`,
+        priority: 0.6,
+        changeFrequency: "monthly",
+      },
       { url: `${SITE_URL}/contact`, priority: 0.8, changeFrequency: "yearly" },
     ] satisfies MetadataRoute.Sitemap
   ).map((route) => ({ ...route, lastModified }));

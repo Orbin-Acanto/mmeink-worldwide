@@ -538,5 +538,113 @@
     "height": 1080,
     "kind": "video",
     "label": "PAGE HERO VIDEO"
+  },
+  {
+    "target": "/about/venues/hero/hero.png",
+    "page": "about/venues",
+    "slot": "heroImage",
+    "width": 1920,
+    "height": 1080,
+    "kind": "image",
+    "label": "PAGE HERO"
+  },
+  {
+    "target": "/about/venues/48-wall-street.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "48 WALL STREET"
+  },
+  {
+    "target": "/about/venues/fidi-mezzanine.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "FIDI MEZZANINE"
+  },
+  {
+    "target": "/about/venues/artistry.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "ARTISTRY"
+  },
+  {
+    "target": "/about/venues/60-pine.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "60 PINE"
+  },
+  {
+    "target": "/about/venues/the-1912.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "THE 1912"
+  },
+  {
+    "target": "/about/venues/midtown-veranda.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "MIDTOWN VERANDA"
+  },
+  {
+    "target": "/about/venues/the-loft.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "THE LOFT"
+  },
+  {
+    "target": "/about/venues/corporate-conference-center.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "CORPORATE CONFERENCE CENTER"
+  },
+  {
+    "target": "/about/venues/studios.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "STUDIOS"
+  },
+  {
+    "target": "/about/venues/30-wall-street.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "30 WALL STREET"
+  },
+  {
+    "target": "/about/venues/one-hanover.png",
+    "page": "about/venues",
+    "slot": "location",
+    "width": 1200,
+    "height": 900,
+    "kind": "image",
+    "label": "ONE HANOVER"
   }
 ]

@@ -6,6 +6,7 @@ import {
   Step,
   WorkItem,
   ClientLogo,
+  Venue,
 } from "@/types";
 import {
   MapPin,
@@ -48,6 +49,7 @@ export const navItems = [
       { name: "About Us", href: "/about" },
       { name: "Sizzle Reel", href: "/about/sizzle-reel" },
       { name: "Digital Brochure", href: "/about/brochure" },
+      { name: "Venues", href: "/about/venues" },
     ],
   },
   {
@@ -890,11 +892,12 @@ export const locations = [
     address: "West Coast production",
     image: "/about/locations/los-angeles.jpg",
   },
-  {
-    city: "Caribbean",
-    address: "Destination event production",
-    image: "/about/locations/caribbean.jpg",
-  },
+  // COMMENTED OUT SINCE THE CARIBBEAN LOCATION IS NOT BEING USED
+  // { 
+  //   city: "Caribbean",
+  //   address: "Destination event production",
+  //   image: "/about/locations/caribbean.jpg",
+  // },
 ];
 
 export const projects: Project[] = [
@@ -7008,3 +7011,182 @@ export const brochure = {
     },
   ],
 };
+
+/* ------------------------------------------------------------------ */
+/* Venues.                                                            */
+/* ------------------------------------------------------------------ */
+
+export const venuesPage = {
+  title: "Our",
+  titleHighlight: "Venues",
+  subtitle:
+    "Distinguished event venues, produced end to end by MME Worldwide.",
+  heroImage: "/about/venues/hero/hero.jpg",
+  intro: {
+    label: "Our Venues",
+    title: "Your Nationwide Venue",
+    titleHighlight: "Production Partner",
+    description:
+      "MME Worldwide partners with event venues across the United States to deliver full-service event logistics, production, AV, lighting, and staging. From load-in through strike, our team coordinates the crew, equipment, and technical details that keep each event on schedule.",
+  },
+  hubs: {
+    title: "Production",
+    titleHighlight: "Hubs",
+  },
+  venuesSection: {
+    label: "Venue Partners",
+    title: "Distinguished",
+    titleHighlight: "Event Venues",
+  },
+};
+
+// Venue partners shown on /about/venues. Add a venue by adding an entry here;
+// the filter chips are built from each venue's `area`, so a new area gets its
+// own chip automatically. Cover photos live in public/about/venues/.
+export const venues: Venue[] = [
+  {
+    id: "48-wall-street",
+    name: "48 Wall Street",
+    area: "Lower Manhattan",
+    location: "Financial District, New York",
+    description:
+      "Three floors of a 1927 bank in the heart of the Financial District, with original banking hall detail throughout.",
+    highlights: ["Historic Bank", "Three Floors"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/48-wall-street.png",
+    
+    imageAlt: "Event set within the historic banking hall at 48 Wall Street",
+    gallery: [],
+  },
+  {
+    id: "30-wall-street",
+    name: "30 Wall Street",
+    area: "Lower Manhattan",
+    location: "Financial District, New York",
+    description:
+      "The former US Assay Office, with more than 25,000 square feet for events of every kind.",
+    highlights: ["25,000+ sq ft", "Historic"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/30-wall-street.svg",
+    imageAlt: "Event hall inside the former US Assay Office at 30 Wall Street",
+    gallery: [],
+  },
+  {
+    id: "one-hanover",
+    name: "One Hanover",
+    area: "Lower Manhattan",
+    location: "Financial District, New York",
+    description:
+      "The former India House and home of the first US cotton futures exchange, with more than 2,500 square feet of event space.",
+    highlights: ["2,500+ sq ft", "Historic"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/one-hanover.svg",
+    imageAlt: "Historic interiors at One Hanover, the former India House",
+    gallery: [],
+  },
+  {
+    id: "fidi-mezzanine",
+    name: "FiDi Mezzanine",
+    area: "Lower Manhattan",
+    location: "55 Broadway, New York",
+    description:
+      "An industrial chic mezzanine in the Financial District, styled for receptions, launches, and celebrations.",
+    highlights: ["Industrial Chic"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/fidi-mezzanine.png",
+    imageAlt: "Reception styled across the FiDi Mezzanine at 55 Broadway",
+    gallery: [],
+  },
+  {
+    id: "60-pine",
+    name: "60 Pine",
+    area: "Lower Manhattan",
+    location: "Financial District, New York",
+    description:
+      "A landmark Financial District venue that pairs historic character with room for dinners and receptions.",
+    highlights: ["Landmark Venue"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/60-pine.svg",
+    imageAlt: "Dinner set beneath the historic interiors at 60 Pine",
+    gallery: [],
+  },
+  {
+    id: "the-loft",
+    name: "The Loft",
+    area: "Midtown",
+    location: "Midtown Manhattan, New York",
+    description:
+      "Three loft spaces and a rooftop deck in Midtown, ready for events of every size.",
+    highlights: ["Three Lofts", "Rooftop Deck"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/the-loft.jpg",
+    imageAlt: "Loft event space at The Loft in Midtown Manhattan",
+    gallery: [],
+  },
+  {
+    id: "corporate-conference-center",
+    name: "Corporate Conference Center",
+    area: "Midtown",
+    location: "Times Square, New York",
+    description:
+      "A fully equipped conference center in Times Square for meetings, presentations, and corporate events.",
+    highlights: ["Conference Center"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/corporate-conference-center.png",
+    imageAlt: "Conference room set for a presentation at the Corporate Conference Center",
+    gallery: [],
+  },
+  {
+    id: "studios",
+    name: "Studios",
+    area: "Midtown",
+    location: "Hudson Yards, New York",
+    description:
+      "More than 13,000 square feet of flexible studio space at Hudson Yards.",
+    highlights: ["13,000+ sq ft"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/studios.png",
+    imageAlt: "Open studio space at Studios in Hudson Yards",
+    gallery: [],
+  },
+  {
+    id: "artistry",
+    name: "Artistry",
+    area: "Long Island",
+    location: "Long Island, New York",
+    description:
+      "A Georgian style estate set on 145 acres of grounds, suited to weddings, galas, and outdoor events.",
+    highlights: ["145 Acres", "Estate Grounds"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/artistry.png",
+    imageAlt: "Georgian style estate and lawns at Artistry on Long Island",
+    gallery: [],
+  },
+  {
+    id: "the-1912",
+    name: "The 1912",
+    area: "Hudson Valley",
+    location: "Poughkeepsie, New York",
+    description:
+      "A Hudson Valley building that keeps much of its original early 1900s architecture.",
+    highlights: ["Historic Building"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/the-1912.png",
+    imageAlt: "Event space inside The 1912 in Poughkeepsie",
+    gallery: [],
+  },
+  {
+    id: "midtown-veranda",
+    name: "Midtown Veranda",
+    area: "Miami",
+    location: "Miami, Florida",
+    description:
+      "An open air rooftop with 360 degree views across Miami.",
+    highlights: ["Rooftop", "360 Degree Views"],
+    website: "https://www.fidihospitality.com/venues/",
+    image: "/about/venues/midtown-veranda.png",
+    imageAlt: "Open air rooftop at Midtown Veranda overlooking Miami",
+    gallery: [],
+  },
+  
+];
