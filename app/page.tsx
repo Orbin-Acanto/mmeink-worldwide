@@ -58,7 +58,6 @@ export default function Home() {
         highlightedText="strategies to drive impactful results with"
         stats={stats}
       />
-      <OurWorkSection />
     </>
   );
 }
