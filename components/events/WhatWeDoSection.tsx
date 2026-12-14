@@ -3,7 +3,7 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { LucideIcon } from "lucide-react";
 import Image from "next/image";
-import { useRef } from "react";
+import { useRef, useSyncExternalStore } from "react";
 
 interface Offering {
   id: string;
@@ -197,6 +197,25 @@ export default function WhatWeDoSection({ offerings }: WhatWeDoSectionProps) {
   );
 }
 
+// The slide in only runs from lg up. The server has no window, so it always
+// renders the static layout and the browser switches after hydration, which
+// keeps both renders identical and avoids a hydration mismatch.
+const DESKTOP_QUERY = "(min-width: 1024px)";
+
+function subscribeToDesktop(onChange: () => void) {
+  const query = window.matchMedia(DESKTOP_QUERY);
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+}
+
+function useIsDesktop() {
+  return useSyncExternalStore(
+    subscribeToDesktop,
+    () => window.matchMedia(DESKTOP_QUERY).matches,
+    () => false
+  );
+}
+
 function OfferingSlide({
   offering,
   index,
@@ -205,6 +224,7 @@ function OfferingSlide({
   index: number;
 }) {
   const slideRef = useRef<HTMLDivElement>(null);
+  const isDesktop = useIsDesktop();
   const { scrollYProgress } = useScroll({
     target: slideRef,
     offset: ["start end", "end start"],
@@ -232,10 +252,7 @@ function OfferingSlide({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           <motion.div
             style={{
-              x:
-                typeof window !== "undefined" && window.innerWidth >= 1024
-                  ? imageX
-                  : 0,
+              x: isDesktop ? imageX : 0,
             }}
             className={`lg:col-span-6 relative z-10 ${
               index % 2 === 0 ? "lg:order-1" : "lg:order-2"
@@ -273,10 +290,7 @@ function OfferingSlide({
 
           <motion.div
             style={{
-              x:
-                typeof window !== "undefined" && window.innerWidth >= 1024
-                  ? contentX
-                  : 0,
+              x: isDesktop ? contentX : 0,
             }}
             className={`lg:col-span-6 space-y-4 sm:space-y-5 ${
               index % 2 === 0 ? "lg:order-2" : "lg:order-1"

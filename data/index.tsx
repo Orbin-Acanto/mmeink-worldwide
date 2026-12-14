@@ -39,6 +39,8 @@ import {
   Music4,
   Piano,
   Guitar,
+  Heart,
+  UtensilsCrossed,
 } from "lucide-react";
 
 export const navItems = [
@@ -7189,4 +7191,139 @@ export const venues: Venue[] = [
     gallery: [],
   },
   
+];
+
+// Social Events is a private page shared with clients on request, so it is
+// kept out of the `events` list above and never appears in the nav or sitemap.
+export const SocialEventTypeOfferings = [
+  {
+    id: "1",
+    icon: Heart,
+    headline: "Bringing Your Vision to Life",
+    description:
+      "From intimate gatherings to grand celebrations, MME creates distinctive social events that reflect your vision, style, and personality. Our experienced team brings together creative design, thoughtful planning, and seamless production to transform special occasions into extraordinary experiences. Whether you're planning a wedding, Bar or Bat Mitzvah, Sweet 16, or milestone celebration, we provide the expertise, resources, and creativity to make every detail memorable.",
+    image: "/events/social-events/what-we-do/offering-01.png",
+  },
+  {
+    id: "2",
+    icon: ClipboardCheck,
+    headline: "Event Planning",
+    description:
+      "Our dedicated event planning team makes organizing your celebration an exciting and seamless experience. From the initial concept and development to vendor coordination and on-site management, we oversee every detail to ensure your event comes together effortlessly. With a personalized approach and attention to detail, we bring your ideas to life while keeping your vision and budget in mind.",
+    image: "/events/social-events/what-we-do/offering-02.png",
+  },
+  {
+    id: "3",
+    icon: Palette,
+    headline: "Event Design & Decor",
+    description:
+      "Our creative designers specialize in transforming spaces through custom décor, distinctive floral arrangements, and thoughtfully curated design elements. Whether you have a vision in mind or need help developing one, our team works with you to create an atmosphere that reflects your unique style. With access to an extensive inventory of exclusive décor and production resources, we deliver fresh, personalized designs for every occasion.",
+    image: "/events/social-events/what-we-do/offering-03.png",
+  },
+  {
+    id: "4",
+    icon: Music,
+    headline: "Entertainment",
+    description:
+      "The right entertainment brings an event to life. From live musical performances and professional DJs to specialty acts and high-profile talent, MME offers entertainment options designed to engage your guests and create lasting memories. Our team works with you to develop an entertainment experience that complements your celebration and keeps guests talking long after the event ends.",
+    image: "/events/social-events/what-we-do/offering-04.png",
+  },
+  {
+    id: "5",
+    icon: UtensilsCrossed,
+    headline: "Catering & Hospitality",
+    description:
+      "Exceptional food and hospitality are an essential part of every memorable celebration. Through our catering and hospitality resources, we offer a variety of options to complement your event, from elegant seated dinners to sophisticated cocktail receptions. Our team works with you to create a dining experience that suits your style, guest list, and budget.",
+    image: "/events/social-events/what-we-do/offering-05.png",
+  },
+];
+
+export const socialEventCelebrations = {
+  label: "Celebrations We Create",
+  title: "Every Occasion Deserves",
+  titleHighlight: "Something Extraordinary",
+  description:
+    "From once-in-a-lifetime milestones to unforgettable family celebrations, we bring creativity and attention to detail to every occasion.",
+  items: [
+    {
+      id: "weddings",
+      name: "Weddings",
+      image: "/events/social-events/celebrations/weddings.png",
+      imageAlt: "Wedding reception styled by MME",
+    },
+    {
+      id: "bar-bat-mitzvahs",
+      name: "Bar & Bat Mitzvahs",
+      image: "/events/social-events/celebrations/bar-bat-mitzvahs.png",
+      imageAlt: "Bar and Bat Mitzvah celebration produced by MME",
+    },
+    {
+      id: "sweet-16",
+      name: "Sweet 16 Celebrations",
+      image: "/events/social-events/celebrations/sweet-16.png",
+      imageAlt: "Sweet 16 celebration produced by MME",
+    },
+    {
+      id: "milestone-celebrations",
+      name: "Milestone Celebrations",
+      image: "/events/social-events/celebrations/milestone-celebrations.png",
+      imageAlt: "Milestone celebration produced by MME",
+    },
+    {
+      id: "private-parties",
+      name: "Private Parties & Special Occasions",
+      image: "/events/social-events/celebrations/private-parties.png",
+      imageAlt: "Private party styled by MME",
+    },
+  ],
+};
+
+export const SocialImageGallery: GalleryImage[] = Array.from(
+  { length: 10 },
+  (_, index) => {
+    const number = String(index + 1).padStart(2, "0");
+    return {
+      id: String(index + 1),
+      src: `/events/social-events/gallery/gallery-${number}.png`,
+      alt: `Social event produced by MME, photo ${index + 1}`,
+    };
+  }
+);
+
+export const SocialEventFAQ = [
+  {
+    question: "What types of private events does MME produce?",
+    answer:
+      "MME specializes in weddings, Bar and Bat Mitzvahs, Sweet 16s, milestone celebrations, private parties, and other special occasions.",
+  },
+  {
+    question: "Does MME offer full-service event planning?",
+    answer:
+      "Yes! We can serve as your full-service event planning and production partner or provide select services based on your needs.",
+  },
+  {
+    question: "Can MME customize the design and décor for my event?",
+    answer:
+      "Absolutely. Our creative team develops customized event designs, including décor, floral arrangements, custom installations, and themed environments tailored to your vision.",
+  },
+  {
+    question: "Does MME provide entertainment for private events?",
+    answer:
+      "Yes. We offer a variety of entertainment options, including live musicians, DJs, specialty performers, and professional talent.",
+  },
+  {
+    question: "Can MME help with catering and hospitality?",
+    answer:
+      "Yes. We offer catering and hospitality resources to help create a complete guest experience, from formal dining to cocktail-style receptions.",
+  },
+  {
+    question: "Can MME work within my event budget?",
+    answer:
+      "Yes. We work closely with each client to understand their priorities and develop creative solutions that align with their event vision and budget.",
+  },
+  {
+    question: "How do I get started planning my event?",
+    answer:
+      "Getting started is easy! Contact our team to discuss your event, vision, and requirements. We'll work with you to explore the possibilities and develop a plan that brings your celebration to life.",
+  },
 ];

@@ -646,5 +646,194 @@
     "height": 900,
     "kind": "image",
     "label": "ONE HANOVER"
+  },
+  {
+    "target": "/events/social-events/hero/hero.png",
+    "page": "events/social-events",
+    "slot": "heroImage",
+    "width": 1920,
+    "height": 1080,
+    "kind": "image",
+    "label": "PAGE HERO"
+  },
+  {
+    "target": "/events/social-events/what-we-do/offering-01.png",
+    "page": "events/social-events",
+    "slot": "offering",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "BRINGING YOUR VISION TO LIFE"
+  },
+  {
+    "target": "/events/social-events/what-we-do/offering-02.png",
+    "page": "events/social-events",
+    "slot": "offering",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "EVENT PLANNING"
+  },
+  {
+    "target": "/events/social-events/what-we-do/offering-03.png",
+    "page": "events/social-events",
+    "slot": "offering",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "EVENT DESIGN & DECOR"
+  },
+  {
+    "target": "/events/social-events/what-we-do/offering-04.png",
+    "page": "events/social-events",
+    "slot": "offering",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "ENTERTAINMENT"
+  },
+  {
+    "target": "/events/social-events/what-we-do/offering-05.png",
+    "page": "events/social-events",
+    "slot": "offering",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "CATERING & HOSPITALITY"
+  },
+  {
+    "target": "/events/social-events/celebrations/weddings.png",
+    "page": "events/social-events",
+    "slot": "celebration",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "WEDDINGS"
+  },
+  {
+    "target": "/events/social-events/celebrations/bar-bat-mitzvahs.png",
+    "page": "events/social-events",
+    "slot": "celebration",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "BAR & BAT MITZVAHS"
+  },
+  {
+    "target": "/events/social-events/celebrations/sweet-16.png",
+    "page": "events/social-events",
+    "slot": "celebration",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "SWEET 16"
+  },
+  {
+    "target": "/events/social-events/celebrations/milestone-celebrations.png",
+    "page": "events/social-events",
+    "slot": "celebration",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "MILESTONE CELEBRATIONS"
+  },
+  {
+    "target": "/events/social-events/celebrations/private-parties.png",
+    "page": "events/social-events",
+    "slot": "celebration",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "PRIVATE PARTIES"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-01.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 01"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-02.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 02"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-03.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 03"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-04.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 04"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-05.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 05"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-06.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 06"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-07.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 07"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-08.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 08"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-09.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 09"
+  },
+  {
+    "target": "/events/social-events/gallery/gallery-10.png",
+    "page": "events/social-events",
+    "slot": "gallery",
+    "width": 1600,
+    "height": 1200,
+    "kind": "image",
+    "label": "GALLERY 10"
   }
 ]
