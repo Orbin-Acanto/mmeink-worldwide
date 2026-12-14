@@ -20,7 +20,8 @@ export default function OfferClip({ src, title, className }: OfferClipProps) {
     const near = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
-        video.preload = "metadata";
+        // The marquee repeats each clip, so only the first copy preloads.
+        if (section.querySelector(`video[src="${src}"]`) === video) video.preload = "metadata";
         near.disconnect();
       },
       { rootMargin: "600px" }
@@ -36,7 +37,7 @@ export default function OfferClip({ src, title, className }: OfferClipProps) {
       near.disconnect();
       visible.disconnect();
     };
-  }, []);
+  }, [src]);
 
   return (
     <video
