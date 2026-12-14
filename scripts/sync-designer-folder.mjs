@@ -6,8 +6,8 @@
  *   npm run assets:mirror -- --apply   copy site files and write the NEEDED notes
  *   add --archive <dir>                also move files the site does not use into <dir>
  *
- * Files that are not on the site are only listed unless --archive is given,
- * so new work from the designer is never moved by accident.
+ * Files that are new or different in the designer folder are only listed unless
+ * --archive is given, so new work from the designer is never lost.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -78,7 +78,7 @@ for (const [dir, list] of notes) {
     `How many: ${list.length} ${video ? "video" : list.length > 1 ? "photos" : "photo"}`,
     `Aspect ratio: ${ratio[1]}:${ratio[2]}. Please stick to this ratio exactly.`,
     `Size: ${list[0].width} x ${list[0].height} pixels or larger. Any high quality size at this ratio is fine.`,
-    video ? "Format: MP4, no sound, 10 to 30 seconds." : "Format: JPG or PNG.",
+    video ? "Format: MP4, no sound, 20 to 40 seconds." : "Format: JPG or PNG.",
     ...(/Case Study/.test(dir) ? ["Use one real project for all the photos, and tell us the client and project name."] : []),
     "", "Name the files like this:", ...lines, "",
     "When the folder is full, remove the word NEEDED from the folder name so we know it is ready.", "",
@@ -94,7 +94,9 @@ const same = (rel, src) => {
 
 const have = fs.existsSync(DEST) ? walk(DEST).map((f) => f.slice(DEST.length + 1)) : [];
 const extra = have.filter((f) => !want.has(f) && !KEEP.test(f));
-const stale = [...want].filter(([rel, src]) => !same(rel, src));
+const differs = [...want].filter(([rel, src]) => !same(rel, src));
+const changed = archive ? [] : differs.filter(([rel, src]) => typeof src === "string" && fs.existsSync(`${DEST}/${rel}`));
+const stale = differs.filter((d) => !changed.includes(d));
 
 if (archive)
   for (const f of extra) {
@@ -127,3 +129,4 @@ console.log(`site files ${want.size - notes.size}, NEEDED folders ${notes.size}`
 console.log(`${apply ? "copied" : "to copy"} ${stale.length}`);
 console.log(`not on the site ${extra.length}${archive ? (apply ? " (moved to the archive)" : " (would move to the archive)") : ""}`);
 if (!archive) for (const f of extra.slice(0, 80)) console.log(`  new? ${f}`);
+for (const [f] of changed) console.log(`  changed, not touched: ${f}`);
