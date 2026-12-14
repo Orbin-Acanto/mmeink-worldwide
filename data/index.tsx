@@ -876,7 +876,7 @@ export const locations = [
   },
   {
     city: "Long Island",
-    address: "140 Florida St, Farmingdale, NY",
+    address: "Production & operations support",
     image: "/about/locations/long-island.jpg",
   },
   {
@@ -7023,7 +7023,7 @@ export const venuesPage = {
   titleHighlight: "Venues",
   subtitle:
     "Distinguished event venues, produced end to end by MME Worldwide.",
-  heroImage: "/about/venues/hero/hero.jpg",
+  heroImage: "/about/venues/hero/hero.gif",
   intro: {
     label: "Our Venues",
     title: "Your Nationwide Venue",
