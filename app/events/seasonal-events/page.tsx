@@ -1,13 +1,13 @@
 "use client";
 
-import CaseStudiesSection from "@/components/events/CaseStudiesSection";
+// import CaseStudiesSection from "@/components/events/CaseStudiesSection";
 import EventTypeHero from "@/components/events/EventTypeHero";
 import ImageGallerySection from "@/components/events/ImageGallerySection";
 import WhatWeDoSection from "@/components/events/WhatWeDoSection";
 import FAQ from "@/components/FAQ";
 
 import {
-  SeasonalEventsCaseStudiesData,
+  // SeasonalEventsCaseStudiesData,
   SeasonalEventsEventTypeOfferings,
   SeasonalEventsFAQ,
   SeasonalEventsImageGallery,
@@ -23,7 +23,7 @@ export default function EventSeasonalEventsPage() {
         subtitle="Holiday and seasonal experiences, designed to return"
       />
       <WhatWeDoSection offerings={SeasonalEventsEventTypeOfferings} />
-      <CaseStudiesSection caseStudies={SeasonalEventsCaseStudiesData} />
+      {/* <CaseStudiesSection caseStudies={SeasonalEventsCaseStudiesData} /> */}
       <ImageGallerySection
         title="Seasonal Events"
         subtitle="Seasonal and holiday events, installations, and activations produced throughout the year."

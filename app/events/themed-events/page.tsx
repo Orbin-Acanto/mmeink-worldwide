@@ -1,13 +1,13 @@
 "use client";
 
-import CaseStudiesSection from "@/components/events/CaseStudiesSection";
+// import CaseStudiesSection from "@/components/events/CaseStudiesSection";
 import EventTypeHero from "@/components/events/EventTypeHero";
 import ImageGallerySection from "@/components/events/ImageGallerySection";
 import WhatWeDoSection from "@/components/events/WhatWeDoSection";
 import FAQ from "@/components/FAQ";
 
 import {
-  ThemedEventsCaseStudiesData,
+  // ThemedEventsCaseStudiesData,
   ThemedEventsEventTypeOfferings,
   ThemedEventsFAQ,
   ThemedEventsImageGallery,
@@ -23,7 +23,7 @@ export default function EventThemedEventsPage() {
         subtitle="One concept, carried through every detail"
       />
       <WhatWeDoSection offerings={ThemedEventsEventTypeOfferings} />
-      <CaseStudiesSection caseStudies={ThemedEventsCaseStudiesData} />
+      {/* <CaseStudiesSection caseStudies={ThemedEventsCaseStudiesData} /> */}
       <ImageGallerySection
         title="Themed Events"
         subtitle="Themed events and immersive environments designed, fabricated, and installed by our team."
