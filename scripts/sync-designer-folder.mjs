@@ -1,6 +1,12 @@
 #!/usr/bin/env node
 /**
- * Mirrors public/ into the designer folder, one folder per page and section.
+ * Keeps public/ and the designer folder the same. The designer folder is the source of truth.
+ *
+ *   npm run assets:pull                report what the designer deleted or replaced
+ *   npm run assets:pull -- --apply --archive <dir>
+ *                                      put those changes on the site, originals go to <dir>
+ *
+ * Always pull first, then change the site, then mirror:
  *
  *   npm run assets:mirror              report only
  *   npm run assets:mirror -- --apply   copy site files and write the NEEDED notes
@@ -12,11 +18,16 @@
 import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
+import sharp from "sharp";
 
 const DEST = process.env.DESIGNER_DIR ?? "Z:/MMEink-Admin/New Marketing/MME Worldwide/Marketing Assets/Website/2026/website assets";
 const args = process.argv.slice(2);
 const apply = args.includes("--apply");
 const archive = args.includes("--archive") ? args[args.indexOf("--archive") + 1] : null;
+const pull = args.includes("--pull");
+const RECORD = "scripts/designer-sync.json";
+const MAX_DELETES = 25;
+const PHOTO = /\.(jpe?g|png|webp)$/i;
 const NOTE = "WHAT TO PUT HERE.txt";
 const KEEP = /^(READ ME FIRST\.txt|Photos still needed.*\.docx)$/i;
 
@@ -98,6 +109,60 @@ const differs = [...want].filter(([rel, src]) => !same(rel, src));
 const changed = archive ? [] : differs.filter(([rel, src]) => typeof src === "string" && fs.existsSync(`${DEST}/${rel}`));
 const stale = differs.filter((d) => !changed.includes(d));
 
+/** Removes a photo from the page lists. Returns false when a page needs it to stay whole. */
+const unlist = (web) => {
+  const file = "data/index.tsx";
+  const text = fs.readFileSync(file, "utf8");
+  const q = `"${web}"`;
+  const esc = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const entry = new RegExp(`^[ \\t]*\\{\\s*(?:id: [^\\n]*,\\s*)?src: ${esc},\\s*alt: "[^"\\n]*",?\\s*\\},\\r?\\n`, "gm");
+  const line = new RegExp(`^[ \\t]*${esc},\\r?\\n`, "gm");
+  const next = text.replace(entry, "").replace(line, "");
+  const elsewhere = ["app", "components", "sections", "lib"].filter((d) => fs.existsSync(d)).flatMap(walk)
+    .some((f) => /\.(tsx?|css)$/.test(f) && fs.readFileSync(f, "utf8").includes(web));
+  if (next === text || next.includes(q) || elsewhere) return false;
+  if (apply) fs.writeFileSync(file, next);
+  return true;
+};
+
+if (pull) {
+  const synced = new Set(JSON.parse(fs.readFileSync(RECORD, "utf8")));
+  const stem = (f) => f.replace(/\.[^./]+$/, "");
+  const files = [...want].filter(([, src]) => typeof src === "string");
+  const byStem = new Map(files.filter(([rel]) => PHOTO.test(rel)).map(([rel, src]) => [stem(rel), [rel, src]]));
+  const swaps = [
+    ...differs.filter(([rel, src]) => typeof src === "string" && fs.existsSync(`${DEST}/${rel}`)).map(([rel, src]) => [rel, rel, src]),
+    ...extra.filter((f) => PHOTO.test(f) && byStem.has(stem(f))).map((f) => [f, ...byStem.get(stem(f))]),
+  ];
+  const swapped = new Set(swaps.map(([, rel]) => rel));
+  const gone = files.filter(([rel]) => synced.has(rel) && !swapped.has(rel) && !fs.existsSync(`${DEST}/${rel}`));
+  if (gone.length > MAX_DELETES && !args.includes("--force"))
+    throw new Error(`${gone.length} files are missing from the designer folder. Check the drive, or add --force.`);
+  if (apply && swaps.length && !archive) throw new Error("add --archive <dir> so the designer's originals are kept");
+
+  for (const [from, rel, src] of swaps) {
+    console.log(`  replaced: ${from}`);
+    if (!apply) continue;
+    const keep = `${archive}/${from}`;
+    if (fs.existsSync(keep)) throw new Error(`already archived: ${keep}`);
+    const ext = path.extname(src).slice(1).toLowerCase().replace("jpg", "jpeg");
+    const img = /^(jpeg|png|webp)$/.test(ext) && sharp(fs.readFileSync(`${DEST}/${from}`)).rotate().resize({ width: 2400, withoutEnlargement: true });
+    if (img) await img.toFormat(ext, ext === "png" ? { compressionLevel: 9 } : { quality: 82, mozjpeg: true }).toFile(src);
+    else fs.copyFileSync(`${DEST}/${from}`, src);
+    fs.mkdirSync(path.dirname(keep), { recursive: true });
+    fs.renameSync(`${DEST}/${from}`, keep);
+    fs.copyFileSync(src, `${DEST}/${rel}`);
+  }
+  for (const [rel, src] of gone) {
+    const ok = unlist(src.slice(6));
+    if (ok && apply) fs.unlinkSync(src);
+    console.log(`  ${ok ? "deleted" : "deleted by the designer, but the page needs a replacement"}: ${rel}`);
+  }
+  for (const f of extra) if (!swaps.some(([from]) => from === f) && !/\.DS_Store$/.test(f)) console.log(`  new, needs a place on the page: ${f}`);
+  console.log(`replaced ${swaps.length}, deleted ${gone.length}${apply ? "" : " (report only)"}`);
+  process.exit(0);
+}
+
 if (archive)
   for (const f of extra) {
     const to = `${archive}/${f}`;
@@ -123,6 +188,8 @@ if (apply) {
     if (dir !== DEST && fs.readdirSync(dir).length === 0) fs.rmdirSync(dir);
   };
   prune(DEST);
+  const now = [...want].filter(([rel, src]) => typeof src === "string" && fs.existsSync(`${DEST}/${rel}`)).map(([rel]) => rel);
+  fs.writeFileSync(RECORD, JSON.stringify(now.sort(), null, 1) + "\n");
 }
 
 console.log(`site files ${want.size - notes.size}, NEEDED folders ${notes.size}`);

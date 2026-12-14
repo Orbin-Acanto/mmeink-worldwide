@@ -4282,7 +4282,7 @@ export const PrintingData = {
     {
       id: "8",
       title: "Registration & Check In",
-      image: "/services/printing/what-we-offer/images/offer-08.jpg",
+      image: "/services/printing/what-we-offer/images/offer-18.jpg",
       width: "sm" as const,
     },
   ],
@@ -6157,8 +6157,8 @@ export const ThemedEventsImageGallery: GalleryImage[] = [
   },
   {
     id: "4",
-    src: "/events/themed-events/gallery/gallery-16.jpg",
-    alt: "Circus marquee letters with a tiger and camel above the city lights",
+    src: "/events/themed-events/gallery/gallery-33.jpg",
+    alt: "Retro arcade machines against a brick wall lit in purple",
   },
   {
     id: "5",
@@ -6237,8 +6237,18 @@ export const ThemedEventsImageGallery: GalleryImage[] = [
   },
   {
     id: "20",
-    src: "/events/themed-events/gallery/gallery-32.jpg",
+    src: "/events/themed-events/gallery/gallery-34.jpg",
+    alt: "90s lounge with a poster wall, inflatable sofas and game consoles",
+  },
+  {
+    id: "21",
+    src: "/events/themed-events/gallery/gallery-35.jpg",
     alt: "Havana themed ballroom with a checkered dance floor and barrel tables",
+  },
+  {
+    id: "22",
+    src: "/events/themed-events/gallery/gallery-16.jpg",
+    alt: "Circus marquee letters with a tiger and camel above the city lights",
   },
 ];
 
