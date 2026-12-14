@@ -72,7 +72,7 @@ Two components read these:
 
 ## Where the real photography lives
 
-1215 files in `public/` are real assets (581.9 MB).
+1210 files in `public/` are real assets (576.4 MB).
 60 are placeholders (1.5 MB) waiting on the design team.
 
 Real photography and video that no page displays is preserved outside
@@ -95,14 +95,14 @@ in that folder.
 | `/about/brochure/hero/` | 1 | n/a | real, 1 file(s) |
 | `/about/brochure/pages/` | 16 | n/a | real, 16 file(s) |
 | `/about/client-logos/` | 23 | n/a | real, 23 file(s) |
-| `/about/founder/` | 2 | n/a | real, 2 file(s) |
-| `/about/hero/` | 2 | n/a | real, 2 file(s) |
+| `/about/founder/` | 1 | n/a | real, 1 file(s) |
+| `/about/hero/` | 1 | n/a | real, 1 file(s) |
 | `/about/intro/` | 1 | n/a | real, 1 file(s) |
 | `/about/locations/` | 6 | n/a | real, 6 file(s) |
 | `/about/process/` | 4 | n/a | real, 4 file(s) |
 | `/about/sizzle-reel/hero/` | 2 | n/a | real, 2 file(s) |
 | `/about/sizzle-reel/reel/` | 2 | n/a | real, 2 file(s) |
-| `/about/team/` | 11 | n/a | real, 11 file(s) |
+| `/about/team/` | 8 | n/a | real, 8 file(s) |
 
 ### public/contact
 

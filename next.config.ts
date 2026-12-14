@@ -30,6 +30,11 @@ const nextConfig: NextConfig = {
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
         ],
       },
+      // Let looping clips be reused instead of downloaded again for every copy.
+      {
+        source: "/:path*.mp4",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
       // Keep the development copy out of search until the site launches on www.mmeink.com.
       {
         source: "/:path*",

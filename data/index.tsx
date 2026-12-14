@@ -4098,28 +4098,28 @@ export const LogisticsCaseStudiesData = [
 export const LogisticsImageGallery = [
   {
     id: "1",
-    src: "/services/logistics/gallery/gallery-01.jpg",
-    alt: "1940s inspired gala with MME production cases on the floor",
+    src: "/services/logistics/gallery/gallery-11.jpg",
+    alt: "Crew building truss and an LED wall inside an arena",
   },
   {
     id: "2",
-    src: "/services/logistics/gallery/gallery-02.jpg",
-    alt: "MME crew unloading a truck at the 48 Wall Street dock",
+    src: "/services/logistics/gallery/gallery-12.jpg",
+    alt: "Crew member rolling a labeled lighting case",
   },
   {
     id: "3",
-    src: "/services/logistics/gallery/gallery-03.jpg",
-    alt: "Load in for a wedding reception straight off the MME truck",
+    src: "/services/logistics/gallery/gallery-13.jpg",
+    alt: "Crew assembling a custom pub set inside an event tent",
   },
   {
     id: "4",
-    src: "/services/logistics/gallery/gallery-04.jpg",
-    alt: "Ballroom being set up with a test pattern on the screen",
+    src: "/services/logistics/gallery/gallery-14.jpg",
+    alt: "Lounge and bar areas set before doors open at a historic venue",
   },
   {
     id: "5",
-    src: "/services/logistics/gallery/gallery-05.jpg",
-    alt: "MME box truck on a city street",
+    src: "/services/logistics/gallery/gallery-15.jpg",
+    alt: "MME trucks lined up inside the garage",
   },
   {
     id: "6",
@@ -4133,18 +4133,18 @@ export const LogisticsImageGallery = [
   },
   {
     id: "8",
-    src: "/services/logistics/gallery/gallery-08.jpg",
-    alt: "Dinner reception with production cases staged nearby",
+    src: "/services/logistics/gallery/gallery-16.jpg",
+    alt: "Team setting a long dinner table inside a tent",
   },
   {
     id: "9",
-    src: "/services/logistics/gallery/gallery-09.jpg",
-    alt: "Luxury birthday party set and lit by the MME crew",
+    src: "/services/logistics/gallery/gallery-17.jpg",
+    alt: "Light frames being tested in the warehouse before an event",
   },
   {
     id: "10",
-    src: "/services/logistics/gallery/gallery-10.jpg",
-    alt: "Crew setting up staging and screens in a ballroom",
+    src: "/services/logistics/gallery/gallery-18.jpg",
+    alt: "Street closure with a fire truck outside an annual gala",
   },
 ];
 

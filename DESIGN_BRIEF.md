@@ -46,7 +46,7 @@ to update one line, so flag it rather than renaming silently.
 | Animated loops required | 0 |
 | Films required | 1 |
 | Pages affected | 12 |
-| Photographs already supplied and in use | 1215 |
+| Photographs already supplied and in use | 1210 |
 
 ## Priority one, film
 
@@ -106,7 +106,7 @@ the second column, that many pictures are in place and stay as they are.
 | Page | Photographs in use | Still needed |
 | --- | --- | --- |
 | [Home](https://mmeink-worldwide-production.up.railway.app/) | 55 | 1 |
-| [About Us](https://mmeink-worldwide-production.up.railway.app/about) | 49 | nothing |
+| [About Us](https://mmeink-worldwide-production.up.railway.app/about) | 44 | nothing |
 | [Sizzle Reel](https://mmeink-worldwide-production.up.railway.app/about/sizzle-reel) | 2 | nothing |
 | [Digital Brochure](https://mmeink-worldwide-production.up.railway.app/about/brochure) | 17 | nothing |
 | [Our Work](https://mmeink-worldwide-production.up.railway.app/work) | 13 | nothing |

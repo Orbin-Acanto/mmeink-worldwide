@@ -12,7 +12,8 @@
     "check:links": "node scripts/check-links.mjs",
     "assets:placeholders": "node scripts/generate-placeholders.mjs",
     "assets:spec": "node scripts/asset-spec.mjs",
-    "assets:brief": "node scripts/design-brief.mjs"
+    "assets:brief": "node scripts/design-brief.mjs",
+    "assets:mirror": "node scripts/sync-designer-folder.mjs"
   },
   "dependencies": {
     "@upstash/ratelimit": "^2.0.7",
