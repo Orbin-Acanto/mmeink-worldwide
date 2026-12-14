@@ -7,6 +7,8 @@ interface EventTypeHeroProps {
   image: string;
   /** Optional loop played over the still. */
   video?: string;
+  /** Part of the still to keep in view when narrow screens crop it. */
+  focus?: string;
   title: string;
   subtitle?: string;
 }
@@ -14,6 +16,7 @@ interface EventTypeHeroProps {
 export default function EventTypeHero({
   image,
   video,
+  focus,
   title,
   subtitle,
 }: EventTypeHeroProps) {
@@ -27,6 +30,7 @@ export default function EventTypeHero({
           priority
           sizes="100vw"
           className="object-cover"
+          style={{ objectPosition: focus }}
         />
         {video && (
           <video

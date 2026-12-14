@@ -6090,7 +6090,7 @@ export const ThemedEventsEventTypeOfferings = [
     headline: "Concept Development",
     description:
       "We originate and develop themes from a brief, delivering mood boards, renderings, and material palettes so you can see the world before we build it.",
-    image: "/events/themed-events/what-we-do/offering-01.jpg",
+    image: "/events/themed-events/what-we-do/offering-05.jpg",
   },
   {
     id: "2",
@@ -6098,7 +6098,7 @@ export const ThemedEventsEventTypeOfferings = [
     headline: "Immersive Environments",
     description:
       "Our fabrication and décor teams transform venues into fully realised environments, with custom scenic, props, and lighting working to a single concept.",
-    image: "/events/themed-events/what-we-do/offering-02.jpg",
+    image: "/events/themed-events/what-we-do/offering-06.jpg",
   },
   {
     id: "3",
@@ -6106,7 +6106,7 @@ export const ThemedEventsEventTypeOfferings = [
     headline: "Guest Journey Design",
     description:
       "We choreograph the guest experience from arrival through departure. Entrances, reveal moments, photo opportunities, and transitions all designed as part of the theme.",
-    image: "/events/themed-events/what-we-do/offering-03.jpg",
+    image: "/events/themed-events/what-we-do/offering-07.jpg",
   },
   {
     id: "4",
@@ -6114,7 +6114,7 @@ export const ThemedEventsEventTypeOfferings = [
     headline: "Brand Led Theming",
     description:
       "For brand driven events, we translate visual identity into a physical world that stays recognisably on brand while still feeling like an experience rather than an advert.",
-    image: "/events/themed-events/what-we-do/offering-04.jpg",
+    image: "/events/themed-events/what-we-do/offering-08.jpg",
   },
 ];
 
@@ -6142,63 +6142,103 @@ export const ThemedEventsCaseStudiesData = [
 export const ThemedEventsImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/themed-events/gallery/gallery-01.jpg",
-    alt: "Miniature electric guitar centerpiece at a music themed event",
+    src: "/events/themed-events/gallery/gallery-13.jpg",
+    alt: "Speakeasy corner with a champagne bathtub, feather centerpieces and brick walls",
   },
   {
     id: "2",
-    src: "/events/themed-events/gallery/gallery-02.jpg",
-    alt: "Branded road cases lit in blue for The Money Channel",
+    src: "/events/themed-events/gallery/gallery-14.jpg",
+    alt: "Enchanted garden entrance with giant mushrooms, sunflowers and painted birds",
   },
   {
     id: "3",
-    src: "/events/themed-events/gallery/gallery-03.jpg",
-    alt: "Country fair dessert table with cookies, brownies and soft pretzels",
+    src: "/events/themed-events/gallery/gallery-15.jpg",
+    alt: "Pirate themed table with treasure chests, skulls and black candles",
   },
   {
     id: "4",
-    src: "/events/themed-events/gallery/gallery-04.jpg",
-    alt: "Picnic style dessert table with fresh watermelon and gingham linen",
+    src: "/events/themed-events/gallery/gallery-16.jpg",
+    alt: "Circus marquee letters with a tiger and camel above the city lights",
   },
   {
     id: "5",
-    src: "/events/themed-events/gallery/gallery-05.jpg",
-    alt: "Clear top tent with a full bar and barrel tables",
+    src: "/events/themed-events/gallery/gallery-17.jpg",
+    alt: "Havana Nights entrance at night with palms, warm light and a thatched arch",
   },
   {
     id: "6",
-    src: "/events/themed-events/gallery/gallery-06.jpg",
-    alt: "Pirate themed table with treasure chests, skulls and gold coins",
+    src: "/events/themed-events/gallery/gallery-18.jpg",
+    alt: "Venetian masquerade performers in masks, wigs and period costume",
   },
   {
     id: "7",
-    src: "/events/themed-events/gallery/gallery-07.jpg",
-    alt: "Rustic apple cider stand dressed with ivy and fall flowers",
+    src: "/events/themed-events/gallery/gallery-19.jpg",
+    alt: "Winter Central Park scene with a fountain, iron gates and street lamps",
   },
   {
     id: "8",
-    src: "/events/themed-events/gallery/gallery-08.jpg",
-    alt: "Havana Nights entrance with Cuban flags, netting and painted buoys",
+    src: "/events/themed-events/gallery/gallery-20.jpg",
+    alt: "Cigar bar sign on a chalkboard beside humidors and fedoras",
   },
   {
     id: "9",
-    src: "/events/themed-events/gallery/gallery-09.jpg",
-    alt: "Costumed performers welcoming guests to Havana Nights",
+    src: "/events/themed-events/gallery/gallery-21.jpg",
+    alt: "Garden gate entrance with oversized flowers and polka dot mushrooms",
   },
   {
     id: "10",
-    src: "/events/themed-events/gallery/gallery-10.jpg",
-    alt: "Speakeasy entrance with brick walls and a vintage street lamp",
+    src: "/events/themed-events/gallery/gallery-22.jpg",
+    alt: "Dark speakeasy lounge with barrel tables and a checkered dance floor",
   },
   {
     id: "11",
-    src: "/events/themed-events/gallery/gallery-11.jpg",
-    alt: "Champagne bathtub display in a 1920s speakeasy room",
+    src: "/events/themed-events/gallery/gallery-23.jpg",
+    alt: "Hand painted signpost pointing to the Havana casino, dance hall and rum bar",
   },
   {
     id: "12",
-    src: "/events/themed-events/gallery/gallery-12.jpg",
-    alt: "New York themed bar with a yellow taxi and a Central Park street sign",
+    src: "/events/themed-events/gallery/gallery-24.jpg",
+    alt: "Vintage circus wagon with a tiger beside an elephant holding balloons",
+  },
+  {
+    id: "13",
+    src: "/events/themed-events/gallery/gallery-25.jpg",
+    alt: "Cuban themed table with straw fedoras, tropical flowers and cigar boxes",
+  },
+  {
+    id: "14",
+    src: "/events/themed-events/gallery/gallery-26.jpg",
+    alt: "Day of the Dead performers in painted makeup and floral headpieces",
+  },
+  {
+    id: "15",
+    src: "/events/themed-events/gallery/gallery-27.jpg",
+    alt: "Rustic wood rum bar with marquee letters, palms and lanterns",
+  },
+  {
+    id: "16",
+    src: "/events/themed-events/gallery/gallery-28.jpg",
+    alt: "Floral garden archway leading down a stone path",
+  },
+  {
+    id: "17",
+    src: "/events/themed-events/gallery/gallery-29.jpg",
+    alt: "Circus tiger leaping toward a feathered hoop",
+  },
+  {
+    id: "18",
+    src: "/events/themed-events/gallery/gallery-30.jpg",
+    alt: "Havana Nights entrance with Cuban flags, netting and painted buoys",
+  },
+  {
+    id: "19",
+    src: "/events/themed-events/gallery/gallery-31.jpg",
+    alt: "Tropical drink station with fresh fruit, rum and citrus",
+  },
+  {
+    id: "20",
+    src: "/events/themed-events/gallery/gallery-32.jpg",
+    alt: "Havana themed ballroom with a checkered dance floor and barrel tables",
   },
 ];
 
@@ -6331,6 +6371,11 @@ export const SeasonalEventsImageGallery: GalleryImage[] = [
     id: "12",
     src: "/events/seasonal-events/gallery/gallery-12.jpg",
     alt: "Day of the Dead performers in painted makeup and floral crowns",
+  },
+  {
+    id: "13",
+    src: "/events/seasonal-events/gallery/gallery-13.jpg",
+    alt: "Rustic apple cider stand dressed with ivy and fall flowers",
   },
 ];
 
