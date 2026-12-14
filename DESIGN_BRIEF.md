@@ -42,11 +42,11 @@ to update one line, so flag it rather than renaming silently.
 
 | | Count |
 | --- | --- |
-| Still photographs required | 101 |
+| Still photographs required | 59 |
 | Animated loops required | 0 |
-| Films required | 7 |
-| Pages affected | 14 |
-| Photographs already supplied and in use | 1179 |
+| Films required | 1 |
+| Pages affected | 12 |
+| Photographs already supplied and in use | 1215 |
 
 ## Priority one, film
 
@@ -97,7 +97,6 @@ worth shooting first.
 | Page | Photographs needed |
 | --- | --- |
 | [Project Detail Template](https://mmeink-worldwide-production.up.railway.app/work/work-details) | 8 |
-| [Let Us Connect](https://mmeink-worldwide-production.up.railway.app/contact) | 1 |
 
 ## What is already done
 
@@ -106,33 +105,34 @@ the second column, that many pictures are in place and stay as they are.
 
 | Page | Photographs in use | Still needed |
 | --- | --- | --- |
-| [Home](https://mmeink-worldwide-production.up.railway.app/) | 52 | 4 |
-| [About Us](https://mmeink-worldwide-production.up.railway.app/about) | 55 | nothing |
+| [Home](https://mmeink-worldwide-production.up.railway.app/) | 55 | 1 |
+| [About Us](https://mmeink-worldwide-production.up.railway.app/about) | 49 | nothing |
 | [Sizzle Reel](https://mmeink-worldwide-production.up.railway.app/about/sizzle-reel) | 2 | nothing |
-| [Digital Brochure](https://mmeink-worldwide-production.up.railway.app/about/brochure) | 16 | 1 |
+| [Digital Brochure](https://mmeink-worldwide-production.up.railway.app/about/brochure) | 17 | nothing |
 | [Our Work](https://mmeink-worldwide-production.up.railway.app/work) | 13 | nothing |
+| [Let Us Connect](https://mmeink-worldwide-production.up.railway.app/contact) | 1 | nothing |
 | [Services Overview](https://mmeink-worldwide-production.up.railway.app/services) | 26 | nothing |
-| [Custom Fabrication](https://mmeink-worldwide-production.up.railway.app/services/custom-fabrication) | 55 | nothing |
-| [Printing](https://mmeink-worldwide-production.up.railway.app/services/printing) | 38 | 6 |
+| [Custom Fabrication](https://mmeink-worldwide-production.up.railway.app/services/custom-fabrication) | 47 | nothing |
+| [Printing](https://mmeink-worldwide-production.up.railway.app/services/printing) | 35 | 5 |
 | [Audio Visual](https://mmeink-worldwide-production.up.railway.app/services/audio-visual) | 38 | nothing |
-| [Lighting](https://mmeink-worldwide-production.up.railway.app/services/lighting) | 26 | 6 |
-| [Staging](https://mmeink-worldwide-production.up.railway.app/services/staging) | 14 | 18 |
+| [Lighting](https://mmeink-worldwide-production.up.railway.app/services/lighting) | 26 | 5 |
+| [Staging](https://mmeink-worldwide-production.up.railway.app/services/staging) | 22 | 5 |
 | [Design and Decor](https://mmeink-worldwide-production.up.railway.app/services/design-decor) | 53 | nothing |
-| [Themes](https://mmeink-worldwide-production.up.railway.app/services/themes) | 27 | 6 |
-| [Props](https://mmeink-worldwide-production.up.railway.app/services/props) | 23 | 6 |
+| [Themes](https://mmeink-worldwide-production.up.railway.app/services/themes) | 23 | 5 |
+| [Props](https://mmeink-worldwide-production.up.railway.app/services/props) | 20 | 5 |
 | [Rentals](https://mmeink-worldwide-production.up.railway.app/services/rentals) | 54 | nothing |
-| [Musical Entertainment](https://mmeink-worldwide-production.up.railway.app/services/musical-entertainment) | 57 | 18 |
-| [Entertainment](https://mmeink-worldwide-production.up.railway.app/services/entertainment) | 80 | 5 |
-| [Specialty Entertainment](https://mmeink-worldwide-production.up.railway.app/services/specialty-entertainment) | 126 | nothing |
-| [Logistics](https://mmeink-worldwide-production.up.railway.app/services/logistics) | 23 | 8 |
+| [Musical Entertainment](https://mmeink-worldwide-production.up.railway.app/services/musical-entertainment) | 61 | 5 |
+| [Entertainment](https://mmeink-worldwide-production.up.railway.app/services/entertainment) | 81 | 5 |
+| [Specialty Entertainment](https://mmeink-worldwide-production.up.railway.app/services/specialty-entertainment) | 123 | nothing |
+| [Logistics](https://mmeink-worldwide-production.up.railway.app/services/logistics) | 20 | 5 |
 | [Events Overview](https://mmeink-worldwide-production.up.railway.app/events) | 24 | nothing |
 | [Brand Activations](https://mmeink-worldwide-production.up.railway.app/events/brand-activations) | 64 | nothing |
 | [Product Launches](https://mmeink-worldwide-production.up.railway.app/events/product-launches) | 38 | nothing |
 | [Exhibitions & Trade Shows](https://mmeink-worldwide-production.up.railway.app/events/exhibits-trade-shows) | 47 | nothing |
 | [Galas](https://mmeink-worldwide-production.up.railway.app/events/galas) | 46 | nothing |
 | [Corporate Events](https://mmeink-worldwide-production.up.railway.app/events/corporate-events) | 40 | nothing |
-| [Themed Events](https://mmeink-worldwide-production.up.railway.app/events/themed-events) | 12 | 10 |
-| [Seasonal Events](https://mmeink-worldwide-production.up.railway.app/events/seasonal-events) | 10 | 10 |
+| [Themed Events](https://mmeink-worldwide-production.up.railway.app/events/themed-events) | 17 | 5 |
+| [Seasonal Events](https://mmeink-worldwide-production.up.railway.app/events/seasonal-events) | 15 | 5 |
 | [Virtual and Hybrid Events](https://mmeink-worldwide-production.up.railway.app/events/virtual-hybrid-events) | 48 | nothing |
 
 Also complete and needing nothing:
@@ -160,28 +160,13 @@ the words already on that page.
 
 Live page: https://mmeink-worldwide-production.up.railway.app/
 
-Already supplied: 52 photographs. Still needed: 4.
+Already supplied: 55 photographs. Still needed: 1.
 
 **`public/home/featured-work/`**  Tall card in the featured work stack.
 
 | File | Size | Ratio | The frame |
 | --- | --- | --- | --- |
 | `work-01.png` | 900 x 1200 | 3:4 | Newspaper & Magazines |
-| `work-02.png` | 900 x 1200 | 3:4 | Holiday Celebration |
-| `work-03.png` | 900 x 1200 | 3:4 | Winter Wonderland |
-| `work-04.png` | 900 x 1200 | 3:4 | Michelob Ultra |
-
-### Digital Brochure
-
-Live page: https://mmeink-worldwide-production.up.railway.app/about/brochure
-
-Already supplied: 17 photographs. Still needed: 1.
-
-**`public/about/brochure/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero.png` | 1920 x 1080 | 16:9 | Page hero |
 
 ### Project Detail Template
 
@@ -213,23 +198,11 @@ Already supplied: 0 photographs. Still needed: 9.
 | --- | --- | --- | --- |
 | `hero-video-poster.png` | 1920 x 1080 | 16:9 | Page hero video |
 
-### Let Us Connect
-
-Live page: https://mmeink-worldwide-production.up.railway.app/contact
-
-Already supplied: 0 photographs. Still needed: 1.
-
-**`public/contact/testimonial/`**  Photograph beside a client testimonial.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `testimonial.png` | 1200 x 900 | 4:3 | Testimonial |
-
 ### Printing
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/printing
 
-Already supplied: 39 photographs. Still needed: 6.
+Already supplied: 40 photographs. Still needed: 5.
 
 **`public/services/printing/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -241,17 +214,11 @@ Already supplied: 39 photographs. Still needed: 6.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/services/printing/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero-video.mp4` | 1920 x 1080 | 16:9 | Page hero |
-
 ### Lighting
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/lighting
 
-Already supplied: 30 photographs. Still needed: 6.
+Already supplied: 31 photographs. Still needed: 5.
 
 **`public/services/lighting/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -263,17 +230,11 @@ Already supplied: 30 photographs. Still needed: 6.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/services/lighting/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero-video.mp4` | 1920 x 1080 | 16:9 | Page hero |
-
 ### Staging
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/staging
 
-Already supplied: 14 photographs. Still needed: 18.
+Already supplied: 27 photographs. Still needed: 5.
 
 **`public/services/staging/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -285,34 +246,11 @@ Already supplied: 14 photographs. Still needed: 18.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/services/staging/gallery/`**  Gallery frame.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `gallery-01.png` | 1200 x 900 | 4:3 | Custom stage deck being built and levelled in an event venue |
-| `gallery-02.png` | 1200 x 900 | 4:3 | Risers and platforms assembled for a panel discussion set |
-| `gallery-03.png` | 1200 x 900 | 4:3 | Runway built and carpeted for a fashion presentation |
-| `gallery-04.png` | 1200 x 900 | 4:3 | Accessible ramp installed alongside a main stage |
-| `gallery-05.png` | 1200 x 900 | 4:3 | Pipe and drape masking the back of house behind a stage |
-| `gallery-06.png` | 1200 x 900 | 4:3 | Scenic backdrop panels lifted into position on a stage build |
-| `gallery-07.png` | 1200 x 900 | 4:3 | LED wall integrated into a custom stage surround |
-| `gallery-08.png` | 1200 x 900 | 4:3 | Stage steps and handrails finished ahead of rehearsal |
-| `gallery-09.png` | 1200 x 900 | 4:3 | Crew working through a staging plot during load in |
-| `gallery-10.png` | 1200 x 900 | 4:3 | Presentation platform set for an awards ceremony |
-| `gallery-11.png` | 1200 x 900 | 4:3 | Stage engineering drawings checked against the finished build |
-| `gallery-12.png` | 1200 x 900 | 4:3 | Finished stage seen from the audience before doors open |
-
-**`public/services/staging/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero-video.mp4` | 1920 x 1080 | 16:9 | Page hero |
-
 ### Themes
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/themes
 
-Already supplied: 27 photographs. Still needed: 6.
+Already supplied: 28 photographs. Still needed: 5.
 
 **`public/services/themes/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -324,17 +262,11 @@ Already supplied: 27 photographs. Still needed: 6.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/services/themes/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero-video.mp4` | 1920 x 1080 | 16:9 | Page hero |
-
 ### Props
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/props
 
-Already supplied: 23 photographs. Still needed: 6.
+Already supplied: 25 photographs. Still needed: 5.
 
 **`public/services/props/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -346,34 +278,11 @@ Already supplied: 23 photographs. Still needed: 6.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/services/props/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero.png` | 1920 x 1080 | 16:9 | Page hero |
-
 ### Musical Entertainment
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/musical-entertainment
 
-Already supplied: 57 photographs. Still needed: 18.
-
-**`public/services/musical-entertainment/what-we-offer/images/`**  Capability card in the What We Offer strip.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `offer-01.png` | 1200 x 800 | 3:2 | Live Bands |
-| `offer-02.png` | 1200 x 800 | 3:2 | DJs & Open Format Sets |
-| `offer-03.png` | 1200 x 800 | 3:2 | Jazz Ensembles |
-| `offer-04.png` | 1200 x 800 | 3:2 | String Quartets |
-| `offer-05.png` | 1200 x 800 | 3:2 | Solo Vocalists |
-| `offer-06.png` | 1200 x 800 | 3:2 | Pianists & Keyboardists |
-| `offer-07.png` | 1200 x 800 | 3:2 | Cultural & World Music |
-| `offer-08.png` | 1200 x 800 | 3:2 | Ceremony Musicians |
-| `offer-09.png` | 1200 x 800 | 3:2 | Cocktail Hour Sets |
-| `offer-10.png` | 1200 x 800 | 3:2 | Headline Acts |
-| `offer-11.png` | 1200 x 800 | 3:2 | Backline & Sound Support |
-| `offer-12.png` | 1200 x 800 | 3:2 | Musical Direction |
+Already supplied: 70 photographs. Still needed: 5.
 
 **`public/services/musical-entertainment/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -384,12 +293,6 @@ Already supplied: 57 photographs. Still needed: 18.
 | `case-study-03.png` | 1600 x 900 | 16:9 | Case study number 03 |
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
-
-**`public/services/musical-entertainment/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero-video.mp4` | 1920 x 1080 | 16:9 | Page hero |
 
 ### Entertainment
 
@@ -411,7 +314,7 @@ Already supplied: 89 photographs. Still needed: 5.
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/logistics
 
-Already supplied: 29 photographs. Still needed: 8.
+Already supplied: 32 photographs. Still needed: 5.
 
 **`public/services/logistics/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -423,33 +326,11 @@ Already supplied: 29 photographs. Still needed: 8.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/services/logistics/event-management/`**  Tile in the What We Do grid.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `event-management.png` | 1200 x 900 | 4:3 | What we do |
-| `event-management-detail.png` | 1000 x 1000 | 1:1 | Intro collage |
-
-**`public/services/logistics/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero-video.mp4` | 1920 x 1080 | 16:9 | Page hero |
-
 ### Themed Events
 
 Live page: https://mmeink-worldwide-production.up.railway.app/events/themed-events
 
-Already supplied: 12 photographs. Still needed: 10.
-
-**`public/events/themed-events/what-we-do/`**  Tile in the What We Do grid.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `offering-01.png` | 1200 x 900 | 4:3 | Concept Development |
-| `offering-02.png` | 1200 x 900 | 4:3 | Immersive Environments |
-| `offering-03.png` | 1200 x 900 | 4:3 | Guest Journey Design |
-| `offering-04.png` | 1200 x 900 | 4:3 | Brand Led Theming |
+Already supplied: 17 photographs. Still needed: 5.
 
 **`public/events/themed-events/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -461,26 +342,11 @@ Already supplied: 12 photographs. Still needed: 10.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/events/themed-events/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero.png` | 1920 x 1080 | 16:9 | Page hero |
-
 ### Seasonal Events
 
 Live page: https://mmeink-worldwide-production.up.railway.app/events/seasonal-events
 
-Already supplied: 10 photographs. Still needed: 10.
-
-**`public/events/seasonal-events/what-we-do/`**  Tile in the What We Do grid.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `offering-01.png` | 1200 x 900 | 4:3 | Holiday Parties |
-| `offering-02.png` | 1200 x 900 | 4:3 | Winter Installations |
-| `offering-03.png` | 1200 x 900 | 4:3 | Seasonal Brand Activations |
-| `offering-04.png` | 1200 x 900 | 4:3 | Recurring Annual Programmes |
+Already supplied: 15 photographs. Still needed: 5.
 
 **`public/events/seasonal-events/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -492,23 +358,15 @@ Already supplied: 10 photographs. Still needed: 10.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/events/seasonal-events/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `hero.png` | 1920 x 1080 | 16:9 | Page hero |
-
 ## Aspect ratio reference
 
 | Size | Ratio | Files at this size | Used for |
 | --- | --- | --- | --- |
 | 1600 x 900 | 16:9 | 50 | case study carousel |
-| 1200 x 900 | 4:3 | 25 | related project card, photo gallery, What We Do tile, testimonial photograph |
-| 1200 x 800 | 3:2 | 12 | What We Offer card |
-| 1920 x 1080 | 16:9 | 11 | page hero film, page hero |
 | 1200 x 1500 | 4:5 | 5 | project showcase slide |
-| 900 x 1200 | 3:4 | 4 | featured work card |
-| 1000 x 1000 | 1:1 | 1 | collage, square frame |
+| 1200 x 900 | 4:3 | 3 | related project card |
+| 900 x 1200 | 3:4 | 1 | featured work card |
+| 1920 x 1080 | 16:9 | 1 | page hero film |
 
 ## Optional extras
 

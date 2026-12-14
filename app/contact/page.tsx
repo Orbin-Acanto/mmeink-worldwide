@@ -229,7 +229,7 @@ export default function ContactPage() {
       <section className="relative w-full h-[90vh] min-h-[400px] overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/contact/testimonial/testimonial.png"
+            src="/contact/testimonial/testimonial.jpg"
             alt="Contact Us"
             fill
             className="object-cover"

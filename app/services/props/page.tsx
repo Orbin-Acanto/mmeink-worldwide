@@ -23,7 +23,8 @@ export default function PropsServicePage() {
   return (
     <div className="min-h-screen bg-white">
       <EventTypeHero
-        image="/services/props/hero/hero.png"
+        image="/services/props/hero/hero.jpg"
+        video="/services/props/hero/hero-video.mp4"
         title="Props"
         subtitle="Event props and scenic elements that transform a space into an experience"
       />

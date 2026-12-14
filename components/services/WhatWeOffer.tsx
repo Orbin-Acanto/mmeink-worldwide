@@ -1,4 +1,6 @@
+import Image from "next/image";
 import React from "react";
+import OfferClip from "./OfferClip";
 
 interface ServiceCard {
   id: string;
@@ -44,28 +46,19 @@ const ROW_HEIGHT = "h-60 sm:h-[280px] lg:h-80";
 const OfferMedia: React.FC<{ card: ServiceCard }> = ({ card }) => {
   const isVideo = /\.(mp4|webm)$/i.test(card.image);
   const mediaClass =
-    "w-full h-full object-cover group-hover:scale-110 transition-transform duration-500";
+    "absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500";
 
   return (
-    <div className="relative w-full h-full rounded-md overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group cursor-pointer">
+    <div className="relative w-full h-full bg-gray-200 rounded-md overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group cursor-pointer">
       {isVideo ? (
-        <video
-          src={card.image}
-          className={mediaClass}
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          aria-label={card.title}
-        />
+        <OfferClip src={card.image} title={card.title} className={mediaClass} />
       ) : (
-        <img
+        <Image
           src={card.image}
           alt={card.title}
+          fill
+          sizes="(max-width: 640px) 420px, 520px"
           className={mediaClass}
-          loading="lazy"
-          decoding="async"
         />
       )}
       <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">

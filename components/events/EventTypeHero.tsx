@@ -5,12 +5,15 @@ import { motion } from "framer-motion";
 
 interface EventTypeHeroProps {
   image: string;
+  /** Optional loop played over the still. */
+  video?: string;
   title: string;
   subtitle?: string;
 }
 
 export default function EventTypeHero({
   image,
+  video,
   title,
   subtitle,
 }: EventTypeHeroProps) {
@@ -25,6 +28,17 @@ export default function EventTypeHero({
           sizes="100vw"
           className="object-cover"
         />
+        {video && (
+          <video
+            src={video}
+            autoPlay
+            muted
+            loop
+            playsInline
+            aria-hidden
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+        )}
         <div className="absolute inset-0 bg-linear-to-b from-black/50 via-black/40 to-black/60" />
       </div>
 

@@ -18,7 +18,7 @@ export default function EventThemedEventsPage() {
   return (
     <div className="min-h-screen bg-white">
       <EventTypeHero
-        image="/events/themed-events/hero/hero.png"
+        image="/events/themed-events/hero/hero.jpg"
         title="Themed Events"
         subtitle="One concept, carried through every detail"
       />

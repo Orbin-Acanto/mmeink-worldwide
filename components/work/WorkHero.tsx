@@ -98,7 +98,7 @@ export default function WorkHero({
               {title}
               {stackHeadline ? null : " "}
               <span
-                className={`text-transparent bg-clip-text bg-linear-to-r from-purple via-cyan to-purple-light [text-shadow:0_0_20px_rgb(104_50_147_/60%)]${
+                className={`text-transparent bg-clip-text bg-linear-to-r from-purple-light via-cyan to-purple-light [text-shadow:none] drop-shadow-[0_2px_6px_rgb(0_0_0_/80%)]${
                   stackHeadline ? " block" : ""
                 }`}
               >

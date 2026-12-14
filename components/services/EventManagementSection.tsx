@@ -158,7 +158,7 @@ export default function EventManagementSection({
               <div className="relative aspect-4/3 w-full overflow-hidden">
                 <Image
                   src={image}
-                  alt="MME Worldwide event manager coordinating a live event load in"
+                  alt="MME Worldwide event team gathered outside the warehouse"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -170,7 +170,7 @@ export default function EventManagementSection({
               <div className="absolute -bottom-10 -left-6 hidden aspect-square w-40 overflow-hidden border-4 border-gray-50 shadow-2xl sm:block lg:w-52">
                 <Image
                   src={supportImage}
-                  alt="Production crew working through an MME Worldwide run of show"
+                  alt="Crew reviewing a floor plan together before an event"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 40vw, 14vw"

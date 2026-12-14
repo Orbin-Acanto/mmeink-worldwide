@@ -110,21 +110,21 @@ export const workItems: WorkItem[] = [
     id: 2,
     title: "Holiday Celebration",
     category: "Festive Experience",
-    image: "/home/featured-work/work-02.png",
+    image: "/home/featured-work/work-02.jpg",
     href: "/work/work-details",
   },
   {
     id: 3,
     title: "Winter Wonderland",
     category: "Seasonal Installation",
-    image: "/home/featured-work/work-03.png",
+    image: "/home/featured-work/work-03.jpg",
     href: "/work/work-details",
   },
   {
     id: 4,
     title: "Michelob Ultra",
     category: "Brand Activation",
-    image: "/home/featured-work/work-04.png",
+    image: "/home/featured-work/work-04.jpg",
     href: "/work/work-details",
   },
 ];
@@ -760,7 +760,7 @@ export const team = [
  * and set `videoSrc` to it and the loop takes over with no other change.
  */
 export const aboutHero = {
-  videoSrc: "/about/sizzle-reel/reel/sizzle-reel.mp4" as string | undefined,
+  videoSrc: undefined as string | undefined,
   // videoSrc: "/about/hero/hero-video.mp4",
   poster: "/about/hero/hero.webp",
   posterAlt:
@@ -4000,7 +4000,7 @@ export const LogisticsData = {
     {
       id: "1",
       title: "Venue Sourcing & Coordination",
-      image: "/services/logistics/what-we-offer/images/offer-01.jpg",
+      image: "/services/logistics/what-we-offer/gifs/offer-01.mp4",
       width: "lg" as const,
     },
     {
@@ -4012,7 +4012,7 @@ export const LogisticsData = {
     {
       id: "3",
       title: "Event Staffing & Crew",
-      image: "/services/logistics/what-we-offer/images/offer-03.jpg",
+      image: "/services/logistics/what-we-offer/gifs/offer-03.mp4",
       width: "xl" as const,
     },
     {
@@ -4024,7 +4024,7 @@ export const LogisticsData = {
     {
       id: "5",
       title: "Permitting & Compliance",
-      image: "/services/logistics/what-we-offer/images/offer-05.jpg",
+      image: "/services/logistics/what-we-offer/gifs/offer-05.mp4",
       width: "lg" as const,
     },
     {
@@ -4044,7 +4044,7 @@ export const LogisticsData = {
     {
       id: "8",
       title: "Timeline & Run of Show",
-      image: "/services/logistics/what-we-offer/images/offer-08.jpg",
+      image: "/services/logistics/what-we-offer/gifs/offer-08.mp4",
       width: "sm" as const,
     },
     {
@@ -4056,7 +4056,7 @@ export const LogisticsData = {
     {
       id: "10",
       title: "Budget & Cost Management",
-      image: "/services/logistics/what-we-offer/images/offer-10.jpg",
+      image: "/services/logistics/what-we-offer/images/offer-10-tablet.jpg",
       width: "xl" as const,
     },
     {
@@ -4068,7 +4068,7 @@ export const LogisticsData = {
     {
       id: "12",
       title: "Post Event Reporting",
-      image: "/services/logistics/what-we-offer/images/offer-12.jpg",
+      image: "/services/logistics/what-we-offer/gifs/offer-12.mp4",
       width: "lg" as const,
     },
   ],
@@ -4308,13 +4308,13 @@ export const PrintingData = {
     {
       id: "12",
       title: "Hanging Banners",
-      image: "/services/printing/what-we-offer/images/offer-12.jpg",
+      image: "/services/printing/what-we-offer/gifs/offer-12.mp4",
       width: "sm" as const,
     },
     {
       id: "13",
       title: "Branded Environments",
-      image: "/services/printing/what-we-offer/images/offer-13.jpg",
+      image: "/services/printing/what-we-offer/gifs/offer-13.mp4",
       width: "lg" as const,
     },
     {
@@ -4338,7 +4338,7 @@ export const PrintingData = {
     {
       id: "17",
       title: "Custom Photo Backdrops",
-      image: "/services/printing/what-we-offer/images/offer-17.jpg",
+      image: "/services/printing/what-we-offer/gifs/offer-17.mp4",
       width: "lg" as const,
     },
   ],
@@ -4655,7 +4655,7 @@ export const StagingData = {
     {
       id: "2",
       title: "Ceremony Stages",
-      image: "/services/staging/what-we-offer/images/offer-02.jpg",
+      image: "/services/staging/what-we-offer/gifs/offer-02.mp4",
       width: "md" as const,
     },
     {
@@ -4667,7 +4667,7 @@ export const StagingData = {
     {
       id: "4",
       title: "Dance Floors",
-      image: "/services/staging/what-we-offer/images/offer-04.jpg",
+      image: "/services/staging/what-we-offer/gifs/offer-04.mp4",
       width: "sm" as const,
     },
   ],
@@ -4675,13 +4675,13 @@ export const StagingData = {
     {
       id: "5",
       title: "Scenic Backdrops",
-      image: "/services/staging/what-we-offer/images/offer-05.jpg",
+      image: "/services/staging/what-we-offer/gifs/offer-05.mp4",
       width: "lg" as const,
     },
     {
       id: "6",
       title: "Modular Decking & Risers",
-      image: "/services/staging/what-we-offer/images/offer-06.jpg",
+      image: "/services/staging/what-we-offer/gifs/offer-06.mp4",
       width: "md" as const,
     },
     {
@@ -4717,63 +4717,63 @@ export const StagingCaseStudiesData = [
 export const StagingImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/services/staging/gallery/gallery-01.png",
-    alt: "Custom stage deck being built and levelled in an event venue",
+    src: "/services/staging/gallery/gallery-01.jpg",
+    alt: "ESPN stage with a lit arch, lounge seating and guest tables",
   },
   {
     id: "2",
-    src: "/services/staging/gallery/gallery-02.png",
-    alt: "Risers and platforms assembled for a panel discussion set",
+    src: "/services/staging/gallery/gallery-02.jpg",
+    alt: "Conference set in a historic banking hall with red screens and rows of chairs",
   },
   {
     id: "3",
-    src: "/services/staging/gallery/gallery-03.png",
-    alt: "Runway built and carpeted for a fashion presentation",
+    src: "/services/staging/gallery/gallery-03.jpg",
+    alt: "Swiss Re 150 Years round stage with giant illuminated mesh heads",
   },
   {
     id: "4",
-    src: "/services/staging/gallery/gallery-04.png",
-    alt: "Accessible ramp installed alongside a main stage",
+    src: "/services/staging/gallery/gallery-04.jpg",
+    alt: "Band stage with red and blue lighting at a Samsung Smart TV event",
   },
   {
     id: "5",
-    src: "/services/staging/gallery/gallery-05.png",
-    alt: "Pipe and drape masking the back of house behind a stage",
+    src: "/services/staging/gallery/gallery-05.jpg",
+    alt: "KPMG Inside the Huddle lounge set with leather chairs",
   },
   {
     id: "6",
-    src: "/services/staging/gallery/gallery-06.png",
-    alt: "Scenic backdrop panels lifted into position on a stage build",
+    src: "/services/staging/gallery/gallery-06.jpg",
+    alt: "DJ booth with a neon fox sign on a greenery wall",
   },
   {
     id: "7",
-    src: "/services/staging/gallery/gallery-07.png",
-    alt: "LED wall integrated into a custom stage surround",
+    src: "/services/staging/gallery/gallery-07.jpg",
+    alt: "Builder Nights stage with neon sign and green chairs",
   },
   {
     id: "8",
-    src: "/services/staging/gallery/gallery-08.png",
-    alt: "Stage steps and handrails finished ahead of rehearsal",
+    src: "/services/staging/gallery/gallery-08.jpg",
+    alt: "Hedge wall and red carpet built for the Artist Project",
   },
   {
     id: "9",
-    src: "/services/staging/gallery/gallery-09.png",
-    alt: "Crew working through a staging plot during load in",
+    src: "/services/staging/gallery/gallery-09.jpg",
+    alt: "Lounge sofas arranged on a checkered stage",
   },
   {
     id: "10",
-    src: "/services/staging/gallery/gallery-10.png",
-    alt: "Presentation platform set for an awards ceremony",
+    src: "/services/staging/gallery/gallery-10.jpg",
+    alt: "Leading Women Defined stage with a dinner table set",
   },
   {
     id: "11",
-    src: "/services/staging/gallery/gallery-11.png",
-    alt: "Stage engineering drawings checked against the finished build",
+    src: "/services/staging/gallery/gallery-11.jpg",
+    alt: "Lounge stage with branded screens for Virtusity Digital",
   },
   {
     id: "12",
-    src: "/services/staging/gallery/gallery-12.png",
-    alt: "Finished stage seen from the audience before doors open",
+    src: "/services/staging/gallery/gallery-12.jpg",
+    alt: "Interview set with two white chairs for Chime and For Oak Cliff",
   },
 ];
 
@@ -4807,7 +4807,7 @@ export const ThemesData = {
     {
       id: "1",
       title: "Themed Environments",
-      image: "/services/themes/what-we-offer/images/offer-01.jpg",
+      image: "/services/themes/what-we-offer/gifs/offer-01.mp4",
       width: "lg" as const,
     },
     {
@@ -4825,7 +4825,7 @@ export const ThemesData = {
     {
       id: "4",
       title: "City Inspired Themes",
-      image: "/services/themes/what-we-offer/images/offer-04.jpg",
+      image: "/services/themes/what-we-offer/gifs/offer-04.mp4",
       width: "sm" as const,
     },
   ],
@@ -4839,7 +4839,7 @@ export const ThemesData = {
     {
       id: "6",
       title: "Themed Food Carts",
-      image: "/services/themes/what-we-offer/images/offer-06.jpg",
+      image: "/services/themes/what-we-offer/gifs/offer-06.mp4",
       width: "md" as const,
     },
     {
@@ -4851,7 +4851,7 @@ export const ThemesData = {
     {
       id: "8",
       title: "Seasonal Concepts",
-      image: "/services/themes/what-we-offer/images/offer-08.jpg",
+      image: "/services/themes/what-we-offer/gifs/offer-08.mp4",
       width: "sm" as const,
     },
   ],
@@ -4971,13 +4971,13 @@ export const PropsData = {
     {
       id: "1",
       title: "Winter Wonderland Sets",
-      image: "/services/props/what-we-offer/images/offer-01.jpg",
+      image: "/services/props/what-we-offer/gifs/offer-01.mp4",
       width: "lg" as const,
     },
     {
       id: "2",
       title: "Holiday Street Scenes",
-      image: "/services/props/what-we-offer/images/offer-02.jpg",
+      image: "/services/props/what-we-offer/gifs/offer-02.mp4",
       width: "md" as const,
     },
     {
@@ -4989,7 +4989,7 @@ export const PropsData = {
     {
       id: "4",
       title: "Period & Era Props",
-      image: "/services/props/what-we-offer/images/offer-04.jpg",
+      image: "/services/props/what-we-offer/gifs/offer-04.mp4",
       width: "sm" as const,
     },
   ],
@@ -5009,7 +5009,7 @@ export const PropsData = {
     {
       id: "7",
       title: "Oversized Statement Pieces",
-      image: "/services/props/what-we-offer/images/offer-07.jpg",
+      image: "/services/props/what-we-offer/gifs/offer-07.mp4",
       width: "xl" as const,
     },
     {
@@ -5121,42 +5121,42 @@ export const MusicalEntertainmentData = {
       id: "1",
       title: "Live Bands",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-01.png",
+        "/services/musical-entertainment/what-we-offer/gifs/offer-01.mp4",
       width: "lg" as const,
     },
     {
       id: "2",
       title: "DJs & Open Format Sets",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-02.png",
+        "/services/musical-entertainment/what-we-offer/gifs/offer-02.mp4",
       width: "md" as const,
     },
     {
       id: "3",
       title: "Jazz Ensembles",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-03.png",
+        "/services/musical-entertainment/what-we-offer/gifs/offer-03.mp4",
       width: "xl" as const,
     },
     {
       id: "4",
       title: "String Quartets",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-04.png",
+        "/services/musical-entertainment/what-we-offer/images/offer-04.jpg",
       width: "sm" as const,
     },
     {
       id: "5",
       title: "Solo Vocalists",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-05.png",
+        "/services/musical-entertainment/what-we-offer/gifs/offer-05.mp4",
       width: "lg" as const,
     },
     {
       id: "6",
       title: "Pianists & Keyboardists",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-06.png",
+        "/services/musical-entertainment/what-we-offer/gifs/offer-06.mp4",
       width: "md" as const,
     },
   ],
@@ -5165,42 +5165,42 @@ export const MusicalEntertainmentData = {
       id: "7",
       title: "Cultural & World Music",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-07.png",
+        "/services/musical-entertainment/what-we-offer/gifs/offer-07.mp4",
       width: "lg" as const,
     },
     {
       id: "8",
       title: "Ceremony Musicians",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-08.png",
+        "/services/musical-entertainment/what-we-offer/images/offer-08.jpg",
       width: "md" as const,
     },
     {
       id: "9",
       title: "Cocktail Hour Sets",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-09.png",
+        "/services/musical-entertainment/what-we-offer/gifs/offer-09.mp4",
       width: "xl" as const,
     },
     {
       id: "10",
       title: "Headline Acts",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-10.png",
+        "/services/musical-entertainment/what-we-offer/images/offer-10.jpg",
       width: "sm" as const,
     },
     {
       id: "11",
       title: "Backline & Sound Support",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-11.png",
+        "/services/musical-entertainment/what-we-offer/gifs/offer-11.mp4",
       width: "lg" as const,
     },
     {
       id: "12",
       title: "Musical Direction",
       image:
-        "/services/musical-entertainment/what-we-offer/images/offer-12.png",
+        "/services/musical-entertainment/what-we-offer/images/offer-12.jpg",
       width: "md" as const,
     },
   ],
@@ -5938,12 +5938,12 @@ export const EntertainmentData = {
     {
       id: "2",
       title: "Magicians & Close Up",
-      image: "/services/entertainment/what-we-offer/images/offer-01.jpg",
+      image: "/services/entertainment/what-we-offer/images/card-dealer.jpg",
     },
     {
       id: "3",
       title: "Caricature Artists",
-      image: "/services/entertainment/what-we-offer/images/offer-02.jpg",
+      image: "/services/entertainment/what-we-offer/images/caricature-artist.jpg",
     },
     {
       id: "4",
@@ -5953,7 +5953,7 @@ export const EntertainmentData = {
     {
       id: "5",
       title: "Live Art & Graffiti Walls",
-      image: "/services/entertainment/what-we-offer/images/offer-03.jpg",
+      image: "/services/entertainment/what-we-offer/images/live-painter.jpg",
     },
     {
       id: "6",
@@ -5968,7 +5968,7 @@ export const EntertainmentData = {
     {
       id: "8",
       title: "Carnival Games & Midway",
-      image: "/services/entertainment/what-we-offer/videos/offer-04.mp4",
+      image: "/services/entertainment/what-we-offer/images/carnival-booths.jpg",
     },
   ],
   bottomRow: [
@@ -5980,12 +5980,12 @@ export const EntertainmentData = {
     {
       id: "10",
       title: "Inflatables & Attractions",
-      image: "/services/entertainment/what-we-offer/videos/offer-06.mp4",
+      image: "/services/entertainment/what-we-offer/images/inflatables.jpg",
     },
     {
       id: "11",
       title: "Circus & Sideshow Acts",
-      image: "/services/entertainment/what-we-offer/images/offer-05.jpg",
+      image: "/services/entertainment/what-we-offer/videos/offer-09.mp4",
     },
     {
       id: "12",
@@ -6090,7 +6090,7 @@ export const ThemedEventsEventTypeOfferings = [
     headline: "Concept Development",
     description:
       "We originate and develop themes from a brief, delivering mood boards, renderings, and material palettes so you can see the world before we build it.",
-    image: "/events/themed-events/what-we-do/offering-01.png",
+    image: "/events/themed-events/what-we-do/offering-01.jpg",
   },
   {
     id: "2",
@@ -6098,7 +6098,7 @@ export const ThemedEventsEventTypeOfferings = [
     headline: "Immersive Environments",
     description:
       "Our fabrication and décor teams transform venues into fully realised environments, with custom scenic, props, and lighting working to a single concept.",
-    image: "/events/themed-events/what-we-do/offering-02.png",
+    image: "/events/themed-events/what-we-do/offering-02.jpg",
   },
   {
     id: "3",
@@ -6106,7 +6106,7 @@ export const ThemedEventsEventTypeOfferings = [
     headline: "Guest Journey Design",
     description:
       "We choreograph the guest experience from arrival through departure. Entrances, reveal moments, photo opportunities, and transitions all designed as part of the theme.",
-    image: "/events/themed-events/what-we-do/offering-03.png",
+    image: "/events/themed-events/what-we-do/offering-03.jpg",
   },
   {
     id: "4",
@@ -6114,7 +6114,7 @@ export const ThemedEventsEventTypeOfferings = [
     headline: "Brand Led Theming",
     description:
       "For brand driven events, we translate visual identity into a physical world that stays recognisably on brand while still feeling like an experience rather than an advert.",
-    image: "/events/themed-events/what-we-do/offering-04.png",
+    image: "/events/themed-events/what-we-do/offering-04.jpg",
   },
 ];
 
@@ -6232,7 +6232,7 @@ export const SeasonalEventsEventTypeOfferings = [
     headline: "Holiday Parties",
     description:
       "We design and produce holiday celebrations with seasonal décor, entertainment, and catering coordination, memorable enough that guests look forward to next year.",
-    image: "/events/seasonal-events/what-we-do/offering-01.png",
+    image: "/events/seasonal-events/what-we-do/offering-01.jpg",
   },
   {
     id: "2",
@@ -6240,7 +6240,7 @@ export const SeasonalEventsEventTypeOfferings = [
     headline: "Winter Installations",
     description:
       "Custom winter environments, from photo ready installations to full venue transformations, fabricated in our shop and installed on site.",
-    image: "/events/seasonal-events/what-we-do/offering-02.png",
+    image: "/events/seasonal-events/what-we-do/offering-02.jpg",
   },
   {
     id: "3",
@@ -6248,7 +6248,7 @@ export const SeasonalEventsEventTypeOfferings = [
     headline: "Seasonal Brand Activations",
     description:
       "Seasonal activations that put your brand into the moment, with themed builds, interactive elements, and content capture designed for the season.",
-    image: "/events/seasonal-events/what-we-do/offering-03.png",
+    image: "/events/seasonal-events/what-we-do/offering-03.jpg",
   },
   {
     id: "4",
@@ -6256,7 +6256,7 @@ export const SeasonalEventsEventTypeOfferings = [
     headline: "Recurring Annual Programmes",
     description:
       "For clients who run the same seasonal event each year, we build reusable assets and refine the concept annually, improving the experience while controlling cost.",
-    image: "/events/seasonal-events/what-we-do/offering-04.png",
+    image: "/events/seasonal-events/what-we-do/offering-04.jpg",
   },
 ];
 
@@ -6662,7 +6662,7 @@ export const SpecialtyEntertainmentData = {
       id: "11",
       title: "Show Calling & Music Direction",
       image:
-        "/services/specialty-entertainment/what-we-offer/images/offer-11.jpg",
+        "/services/specialty-entertainment/what-we-offer/videos/offer-11.mp4",
     },
     {
       id: "3",
@@ -6674,7 +6674,7 @@ export const SpecialtyEntertainmentData = {
       id: "12",
       title: "On Site Talent Management",
       image:
-        "/services/specialty-entertainment/what-we-offer/images/offer-12.jpg",
+        "/services/specialty-entertainment/what-we-offer/videos/offer-12.mp4",
     },
     {
       id: "13",
@@ -6700,7 +6700,7 @@ export const SpecialtyEntertainmentData = {
       id: "15",
       title: "Scenic & Lighting Integration",
       image:
-        "/services/specialty-entertainment/what-we-offer/images/offer-15.jpg",
+        "/services/specialty-entertainment/what-we-offer/videos/offer-15.mp4",
     },
     {
       id: "5",
@@ -6718,7 +6718,7 @@ export const SpecialtyEntertainmentData = {
       id: "16",
       title: "Special Effects",
       image:
-        "/services/specialty-entertainment/what-we-offer/images/offer-16.jpg",
+        "/services/specialty-entertainment/what-we-offer/images/fire-breather.jpg",
     },
     {
       id: "7",
@@ -6852,9 +6852,9 @@ export const EventManagementData = {
     { value: "24", suffix: "/7", label: "On call through show week" },
     { value: "1", suffix: "", label: "Point of contact, start to finish" },
   ],
-  image: "/services/logistics/event-management/event-management.png",
+  image: "/services/logistics/event-management/event-management.jpg",
   supportImage:
-    "/services/logistics/event-management/event-management-detail.png",
+    "/services/logistics/event-management/event-management-detail.jpg",
 };
 
 /* ------------------------------------------------------------------ */
@@ -6923,7 +6923,7 @@ export const brochure = {
   title: "The Whole Operation, One Document",
   description:
     "Turn through our capabilities the way you would a printed brochure.",
-  heroImage: "/about/brochure/hero/hero.png",
+  heroImage: "/about/brochure/hero/hero.jpg",
   downloadUrl: "/about/brochure/mme-worldwide-brochure.pdf",
   readerTitle: "MME Worldwide Brochure",
   readerSubtitle: "Capabilities, Case Studies & Specifications",

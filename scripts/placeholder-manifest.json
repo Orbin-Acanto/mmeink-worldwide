@@ -9,33 +9,6 @@
     "label": "FEATURED WORK 01"
   },
   {
-    "target": "/home/featured-work/work-02.png",
-    "page": "home",
-    "slot": "workCard",
-    "width": 900,
-    "height": 1200,
-    "kind": "image",
-    "label": "FEATURED WORK 02"
-  },
-  {
-    "target": "/home/featured-work/work-03.png",
-    "page": "home",
-    "slot": "workCard",
-    "width": 900,
-    "height": 1200,
-    "kind": "image",
-    "label": "FEATURED WORK 03"
-  },
-  {
-    "target": "/home/featured-work/work-04.png",
-    "page": "home",
-    "slot": "workCard",
-    "width": 900,
-    "height": 1200,
-    "kind": "image",
-    "label": "FEATURED WORK 04"
-  },
-  {
     "target": "/work/project-details/slides/slide-01.png",
     "page": "work/project-details",
     "slot": "featuredSlide",
@@ -288,114 +261,6 @@
     "label": "CASE STUDY 05"
   },
   {
-    "target": "/services/staging/gallery/gallery-01.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 01"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-02.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 02"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-03.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 03"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-04.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 04"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-05.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 05"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-06.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 06"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-07.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 07"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-08.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 08"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-09.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 09"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-10.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 10"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-11.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 11"
-  },
-  {
-    "target": "/services/staging/gallery/gallery-12.png",
-    "page": "services/staging",
-    "slot": "gallery",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "GALLERY 12"
-  },
-  {
     "target": "/services/themes/case-study/case-study-01.png",
     "page": "services/themes",
     "slot": "caseStudy",
@@ -484,114 +349,6 @@
     "height": 900,
     "kind": "image",
     "label": "CASE STUDY 05"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-01.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 01"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-02.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 02"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-03.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 03"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-04.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 04"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-05.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 05"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-06.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 06"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-07.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 07"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-08.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 08"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-09.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 09"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-10.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 10"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-11.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 11"
-  },
-  {
-    "target": "/services/musical-entertainment/what-we-offer/images/offer-12.png",
-    "page": "services/musical-entertainment",
-    "slot": "offerCard",
-    "width": 1200,
-    "height": 800,
-    "kind": "image",
-    "label": "WHAT WE OFFER 12"
   },
   {
     "target": "/services/musical-entertainment/case-study/case-study-01.png",
@@ -684,42 +441,6 @@
     "label": "CASE STUDY 05"
   },
   {
-    "target": "/events/themed-events/what-we-do/offering-01.png",
-    "page": "events/themed-events",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO 01"
-  },
-  {
-    "target": "/events/themed-events/what-we-do/offering-02.png",
-    "page": "events/themed-events",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO 02"
-  },
-  {
-    "target": "/events/themed-events/what-we-do/offering-03.png",
-    "page": "events/themed-events",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO 03"
-  },
-  {
-    "target": "/events/themed-events/what-we-do/offering-04.png",
-    "page": "events/themed-events",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO 04"
-  },
-  {
     "target": "/events/themed-events/case-study/case-study-01.png",
     "page": "events/themed-events",
     "slot": "caseStudy",
@@ -763,42 +484,6 @@
     "height": 900,
     "kind": "image",
     "label": "CASE STUDY 05"
-  },
-  {
-    "target": "/events/seasonal-events/what-we-do/offering-01.png",
-    "page": "events/seasonal-events",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO 01"
-  },
-  {
-    "target": "/events/seasonal-events/what-we-do/offering-02.png",
-    "page": "events/seasonal-events",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO 02"
-  },
-  {
-    "target": "/events/seasonal-events/what-we-do/offering-03.png",
-    "page": "events/seasonal-events",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO 03"
-  },
-  {
-    "target": "/events/seasonal-events/what-we-do/offering-04.png",
-    "page": "events/seasonal-events",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO 04"
   },
   {
     "target": "/events/seasonal-events/case-study/case-study-01.png",
@@ -846,24 +531,6 @@
     "label": "CASE STUDY 05"
   },
   {
-    "target": "/services/logistics/event-management/event-management.png",
-    "page": "services/logistics",
-    "slot": "offeringTile",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "WHAT WE DO"
-  },
-  {
-    "target": "/services/logistics/event-management/event-management-detail.png",
-    "page": "services/logistics",
-    "slot": "introSquare",
-    "width": 1000,
-    "height": 1000,
-    "kind": "image",
-    "label": "INTRO COLLAGE"
-  },
-  {
     "target": "/work/project-details/hero/hero-video-poster.png",
     "page": "work/project-details",
     "slot": "heroVideo",
@@ -871,104 +538,5 @@
     "height": 1080,
     "kind": "video",
     "label": "PAGE HERO VIDEO"
-  },
-  {
-    "target": "/services/printing/hero/hero-video.mp4",
-    "page": "services/printing",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "video",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/services/lighting/hero/hero-video.mp4",
-    "page": "services/lighting",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "video",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/services/staging/hero/hero-video.mp4",
-    "page": "services/staging",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "video",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/services/themes/hero/hero-video.mp4",
-    "page": "services/themes",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "video",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/services/props/hero/hero.png",
-    "page": "services/props",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "image",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/services/musical-entertainment/hero/hero-video.mp4",
-    "page": "services/musical-entertainment",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "video",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/services/logistics/hero/hero-video.mp4",
-    "page": "services/logistics",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "video",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/events/themed-events/hero/hero.png",
-    "page": "events/themed-events",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "image",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/events/seasonal-events/hero/hero.png",
-    "page": "events/seasonal-events",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "image",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/about/brochure/hero/hero.png",
-    "page": "about/brochure",
-    "slot": "heroImage",
-    "width": 1920,
-    "height": 1080,
-    "kind": "image",
-    "label": "PAGE HERO"
-  },
-  {
-    "target": "/contact/testimonial/testimonial.png",
-    "page": "contact",
-    "slot": "testimonial",
-    "width": 1200,
-    "height": 900,
-    "kind": "image",
-    "label": "TESTIMONIAL"
   }
 ]

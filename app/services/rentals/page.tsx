@@ -24,6 +24,7 @@ export default function EventBrandActivationPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/services/rentals/hero/hero.jpg"
+        video="/services/rentals/hero/hero-video.mp4"
         title="Rentals"
         subtitle="Curated event rentals that transform ordinary spaces into extraordinary environments"
       />
