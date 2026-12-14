@@ -72,8 +72,8 @@ Two components read these:
 
 ## Where the real photography lives
 
-1134 files in `public/` are real assets (585.7 MB).
-158 are placeholders (30.9 MB) waiting on the design team.
+1179 files in `public/` are real assets (597.0 MB).
+108 are placeholders (29.8 MB) waiting on the design team.
 
 Real photography and video that no page displays is preserved outside
 `public/` in `asset-archive/`, at the path it used to occupy. See the README
@@ -131,18 +131,18 @@ in that folder.
 | `/events/galas/hero/` | 1 | n/a | real, 1 file(s) |
 | `/events/galas/what-we-do/` | 4 | n/a | real, 4 file(s) |
 | `/events/hero/` | 2 | n/a | real, 2 file(s) |
-| `/events/index/cards/` | 8 | 1200 x 1200 (1:1) | 6 real, **2 needed** |
+| `/events/index/cards/` | 8 | n/a | real, 8 file(s) |
 | `/events/intro/` | 3 | n/a | real, 3 file(s) |
 | `/events/product-launches/case-study/` | 6 | n/a | real, 6 file(s) |
 | `/events/product-launches/gallery/` | 27 | n/a | real, 27 file(s) |
 | `/events/product-launches/hero/` | 1 | n/a | real, 1 file(s) |
 | `/events/product-launches/what-we-do/` | 4 | n/a | real, 4 file(s) |
 | `/events/seasonal-events/case-study/` | 5 | 1600 x 900 (16:9) | **5 placeholder(s) needed** |
-| `/events/seasonal-events/gallery/` | 12 | 1200 x 900 (4:3) | **12 placeholder(s) needed** |
+| `/events/seasonal-events/gallery/` | 10 | n/a | real, 10 file(s) |
 | `/events/seasonal-events/hero/` | 1 | 1920 x 1080 (16:9) | **1 placeholder(s) needed** |
 | `/events/seasonal-events/what-we-do/` | 4 | 1200 x 900 (4:3) | **4 placeholder(s) needed** |
 | `/events/themed-events/case-study/` | 5 | 1600 x 900 (16:9) | **5 placeholder(s) needed** |
-| `/events/themed-events/gallery/` | 12 | 1200 x 900 (4:3) | **12 placeholder(s) needed** |
+| `/events/themed-events/gallery/` | 12 | n/a | real, 12 file(s) |
 | `/events/themed-events/hero/` | 1 | 1920 x 1080 (16:9) | **1 placeholder(s) needed** |
 | `/events/themed-events/what-we-do/` | 4 | 1200 x 900 (4:3) | **4 placeholder(s) needed** |
 | `/events/virtual-hybrid-events/case-study/` | 9 | n/a | real, 9 file(s) |
@@ -203,7 +203,7 @@ in that folder.
 | `/services/index/cards/` | 13 | n/a | real, 13 file(s) |
 | `/services/lighting/case-study/` | 5 | 1600 x 900 (16:9) | **5 placeholder(s) needed** |
 | `/services/lighting/featured/` | 6 | n/a | real, 6 file(s) |
-| `/services/lighting/gallery/` | 12 | 1200 x 900 (4:3) | **12 placeholder(s) needed** |
+| `/services/lighting/gallery/` | 8 | n/a | real, 8 file(s) |
 | `/services/lighting/hero/` | 2 | 1920 x 1080 (16:9) | 1 real, **1 needed** |
 | `/services/lighting/what-we-offer/gifs/` | 4 | n/a | real, 4 file(s) |
 | `/services/lighting/what-we-offer/images/` | 11 | n/a | real, 11 file(s) |
@@ -232,7 +232,7 @@ in that folder.
 | `/services/printing/gallery/` | 13 | n/a | real, 13 file(s) |
 | `/services/printing/hero/` | 2 | 1920 x 1080 (16:9) | 1 real, **1 needed** |
 | `/services/printing/what-we-offer/gifs/` | 1 | n/a | real, 1 file(s) |
-| `/services/printing/what-we-offer/images/` | 15 | n/a | real, 15 file(s) |
+| `/services/printing/what-we-offer/images/` | 16 | n/a | real, 16 file(s) |
 | `/services/props/case-study/` | 5 | 1600 x 900 (16:9) | **5 placeholder(s) needed** |
 | `/services/props/featured/` | 6 | n/a | real, 6 file(s) |
 | `/services/props/gallery/` | 9 | n/a | real, 9 file(s) |
@@ -265,7 +265,7 @@ in that folder.
 | `/services/staging/what-we-offer/images/` | 7 | n/a | real, 7 file(s) |
 | `/services/themes/case-study/` | 5 | 1600 x 900 (16:9) | **5 placeholder(s) needed** |
 | `/services/themes/featured/` | 6 | n/a | real, 6 file(s) |
-| `/services/themes/gallery/` | 12 | 1200 x 900 (4:3) | **12 placeholder(s) needed** |
+| `/services/themes/gallery/` | 12 | n/a | real, 12 file(s) |
 | `/services/themes/hero/` | 2 | 1920 x 1080 (16:9) | 1 real, **1 needed** |
 | `/services/themes/what-we-offer/images/` | 8 | n/a | real, 8 file(s) |
 

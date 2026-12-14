@@ -42,11 +42,11 @@ to update one line, so flag it rather than renaming silently.
 
 | | Count |
 | --- | --- |
-| Still photographs required | 151 |
+| Still photographs required | 101 |
 | Animated loops required | 0 |
 | Films required | 7 |
-| Pages affected | 15 |
-| Photographs already supplied and in use | 1134 |
+| Pages affected | 14 |
+| Photographs already supplied and in use | 1179 |
 
 ## Priority one, film
 
@@ -98,8 +98,6 @@ worth shooting first.
 | --- | --- |
 | [Project Detail Template](https://mmeink-worldwide-production.up.railway.app/work/work-details) | 8 |
 | [Let Us Connect](https://mmeink-worldwide-production.up.railway.app/contact) | 1 |
-| [Themed Events](https://mmeink-worldwide-production.up.railway.app/events/themed-events) | 22 |
-| [Seasonal Events](https://mmeink-worldwide-production.up.railway.app/events/seasonal-events) | 22 |
 
 ## What is already done
 
@@ -115,24 +113,26 @@ the second column, that many pictures are in place and stay as they are.
 | [Our Work](https://mmeink-worldwide-production.up.railway.app/work) | 13 | nothing |
 | [Services Overview](https://mmeink-worldwide-production.up.railway.app/services) | 26 | nothing |
 | [Custom Fabrication](https://mmeink-worldwide-production.up.railway.app/services/custom-fabrication) | 55 | nothing |
-| [Printing](https://mmeink-worldwide-production.up.railway.app/services/printing) | 37 | 6 |
+| [Printing](https://mmeink-worldwide-production.up.railway.app/services/printing) | 38 | 6 |
 | [Audio Visual](https://mmeink-worldwide-production.up.railway.app/services/audio-visual) | 38 | nothing |
-| [Lighting](https://mmeink-worldwide-production.up.railway.app/services/lighting) | 18 | 18 |
+| [Lighting](https://mmeink-worldwide-production.up.railway.app/services/lighting) | 26 | 6 |
 | [Staging](https://mmeink-worldwide-production.up.railway.app/services/staging) | 14 | 18 |
 | [Design and Decor](https://mmeink-worldwide-production.up.railway.app/services/design-decor) | 53 | nothing |
-| [Themes](https://mmeink-worldwide-production.up.railway.app/services/themes) | 15 | 18 |
+| [Themes](https://mmeink-worldwide-production.up.railway.app/services/themes) | 27 | 6 |
 | [Props](https://mmeink-worldwide-production.up.railway.app/services/props) | 23 | 6 |
 | [Rentals](https://mmeink-worldwide-production.up.railway.app/services/rentals) | 54 | nothing |
 | [Musical Entertainment](https://mmeink-worldwide-production.up.railway.app/services/musical-entertainment) | 57 | 18 |
 | [Entertainment](https://mmeink-worldwide-production.up.railway.app/services/entertainment) | 80 | 5 |
 | [Specialty Entertainment](https://mmeink-worldwide-production.up.railway.app/services/specialty-entertainment) | 126 | nothing |
 | [Logistics](https://mmeink-worldwide-production.up.railway.app/services/logistics) | 23 | 8 |
-| [Events Overview](https://mmeink-worldwide-production.up.railway.app/events) | 22 | 2 |
+| [Events Overview](https://mmeink-worldwide-production.up.railway.app/events) | 24 | nothing |
 | [Brand Activations](https://mmeink-worldwide-production.up.railway.app/events/brand-activations) | 64 | nothing |
 | [Product Launches](https://mmeink-worldwide-production.up.railway.app/events/product-launches) | 38 | nothing |
 | [Exhibitions & Trade Shows](https://mmeink-worldwide-production.up.railway.app/events/exhibits-trade-shows) | 47 | nothing |
 | [Galas](https://mmeink-worldwide-production.up.railway.app/events/galas) | 46 | nothing |
 | [Corporate Events](https://mmeink-worldwide-production.up.railway.app/events/corporate-events) | 40 | nothing |
+| [Themed Events](https://mmeink-worldwide-production.up.railway.app/events/themed-events) | 12 | 10 |
+| [Seasonal Events](https://mmeink-worldwide-production.up.railway.app/events/seasonal-events) | 10 | 10 |
 | [Virtual and Hybrid Events](https://mmeink-worldwide-production.up.railway.app/events/virtual-hybrid-events) | 48 | nothing |
 
 Also complete and needing nothing:
@@ -229,7 +229,7 @@ Already supplied: 0 photographs. Still needed: 1.
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/printing
 
-Already supplied: 38 photographs. Still needed: 6.
+Already supplied: 39 photographs. Still needed: 6.
 
 **`public/services/printing/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -251,7 +251,7 @@ Already supplied: 38 photographs. Still needed: 6.
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/lighting
 
-Already supplied: 22 photographs. Still needed: 18.
+Already supplied: 30 photographs. Still needed: 6.
 
 **`public/services/lighting/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -262,23 +262,6 @@ Already supplied: 22 photographs. Still needed: 18.
 | `case-study-03.png` | 1600 x 900 | 16:9 | Case study number 03 |
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
-
-**`public/services/lighting/gallery/`**  Gallery frame.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `gallery-01.png` | 1200 x 900 | 4:3 | Moving head fixtures rigged over a ballroom before a gala |
-| `gallery-02.png` | 1200 x 900 | 4:3 | Uplighting washing the walls of a historic event venue in brand colour |
-| `gallery-03.png` | 1200 x 900 | 4:3 | Gobo projection placing a client logo across a dance floor |
-| `gallery-04.png` | 1200 x 900 | 4:3 | Lighting console and operator running cues during a live show |
-| `gallery-05.png` | 1200 x 900 | 4:3 | Stage wash and key lighting on a keynote speaker |
-| `gallery-06.png` | 1200 x 900 | 4:3 | Pin spotting picking out centrepieces along a dinner table |
-| `gallery-07.png` | 1200 x 900 | 4:3 | LED battens colouring a scenic backdrop behind a stage |
-| `gallery-08.png` | 1200 x 900 | 4:3 | Truss and rigging plot being loaded in ahead of a conference |
-| `gallery-09.png` | 1200 x 900 | 4:3 | Atmospheric haze catching beam lighting across a crowd |
-| `gallery-10.png` | 1200 x 900 | 4:3 | Architectural lighting picking out the features of a venue frontage |
-| `gallery-11.png` | 1200 x 900 | 4:3 | Colour changing lighting shifting a room from dinner to after party |
-| `gallery-12.png` | 1200 x 900 | 4:3 | Finished lighting design seen from the back of a full ballroom |
 
 **`public/services/lighting/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
 
@@ -329,7 +312,7 @@ Already supplied: 14 photographs. Still needed: 18.
 
 Live page: https://mmeink-worldwide-production.up.railway.app/services/themes
 
-Already supplied: 15 photographs. Still needed: 18.
+Already supplied: 27 photographs. Still needed: 6.
 
 **`public/services/themes/case-study/`**  Frame in the case study carousel. All frames in this folder should come from the same event.
 
@@ -340,23 +323,6 @@ Already supplied: 15 photographs. Still needed: 18.
 | `case-study-03.png` | 1600 x 900 | 16:9 | Case study number 03 |
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
-
-**`public/services/themes/gallery/`**  Gallery frame.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `gallery-01.png` | 1200 x 900 | 4:3 | Themed entrance feature welcoming guests into an event concept |
-| `gallery-02.png` | 1200 x 900 | 4:3 | Mood board and renderings set beside the finished themed room |
-| `gallery-03.png` | 1200 x 900 | 4:3 | Fully themed dining room carrying one concept through every detail |
-| `gallery-04.png` | 1200 x 900 | 4:3 | Custom scenic elements built for a themed corporate celebration |
-| `gallery-05.png` | 1200 x 900 | 4:3 | Themed lounge environment with bespoke furniture and decor |
-| `gallery-06.png` | 1200 x 900 | 4:3 | Ceiling installation completing a themed ballroom transformation |
-| `gallery-07.png` | 1200 x 900 | 4:3 | Themed bar build with custom graphics and lighting |
-| `gallery-08.png` | 1200 x 900 | 4:3 | Costumed hosts matched to the event theme greeting guests |
-| `gallery-09.png` | 1200 x 900 | 4:3 | Detail of themed table styling, linen, and centrepiece |
-| `gallery-10.png` | 1200 x 900 | 4:3 | Themed photo moment built for guest interaction |
-| `gallery-11.png` | 1200 x 900 | 4:3 | Concept sketch shown alongside the fabricated themed element |
-| `gallery-12.png` | 1200 x 900 | 4:3 | Wide view of a completely themed event space at doors open |
 
 **`public/services/themes/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
 
@@ -470,24 +436,11 @@ Already supplied: 29 photographs. Still needed: 8.
 | --- | --- | --- | --- |
 | `hero-video.mp4` | 1920 x 1080 | 16:9 | Page hero |
 
-### Events Overview
-
-Live page: https://mmeink-worldwide-production.up.railway.app/events
-
-Already supplied: 23 photographs. Still needed: 2.
-
-**`public/events/index/cards/`**  Square card on the overview grid.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `card-08.png` | 1200 x 1200 | 1:1 | Themed Events |
-| `card-09.png` | 1200 x 1200 | 1:1 | Seasonal Events |
-
 ### Themed Events
 
 Live page: https://mmeink-worldwide-production.up.railway.app/events/themed-events
 
-Already supplied: 0 photographs. Still needed: 22.
+Already supplied: 12 photographs. Still needed: 10.
 
 **`public/events/themed-events/what-we-do/`**  Tile in the What We Do grid.
 
@@ -508,23 +461,6 @@ Already supplied: 0 photographs. Still needed: 22.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/events/themed-events/gallery/`**  Gallery frame.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `gallery-01.png` | 1200 x 900 | 4:3 | Themed event entrance carrying the concept from the first step |
-| `gallery-02.png` | 1200 x 900 | 4:3 | Immersive themed room built for a private celebration |
-| `gallery-03.png` | 1200 x 900 | 4:3 | Themed decor detail on a dinner table |
-| `gallery-04.png` | 1200 x 900 | 4:3 | Custom scenic build supporting a single event concept |
-| `gallery-05.png` | 1200 x 900 | 4:3 | Themed lighting shifting the mood of a ballroom |
-| `gallery-06.png` | 1200 x 900 | 4:3 | Costumed performers matched to the event theme |
-| `gallery-07.png` | 1200 x 900 | 4:3 | Themed bar and lounge environment |
-| `gallery-08.png` | 1200 x 900 | 4:3 | Themed photo moment built for guests |
-| `gallery-09.png` | 1200 x 900 | 4:3 | Concept rendering shown beside the finished themed space |
-| `gallery-10.png` | 1200 x 900 | 4:3 | Themed ceiling and drape installation |
-| `gallery-11.png` | 1200 x 900 | 4:3 | Guests arriving into a fully themed environment |
-| `gallery-12.png` | 1200 x 900 | 4:3 | Wide view of a themed event at doors open |
-
 **`public/events/themed-events/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
 
 | File | Size | Ratio | The frame |
@@ -535,7 +471,7 @@ Already supplied: 0 photographs. Still needed: 22.
 
 Live page: https://mmeink-worldwide-production.up.railway.app/events/seasonal-events
 
-Already supplied: 0 photographs. Still needed: 22.
+Already supplied: 10 photographs. Still needed: 10.
 
 **`public/events/seasonal-events/what-we-do/`**  Tile in the What We Do grid.
 
@@ -556,23 +492,6 @@ Already supplied: 0 photographs. Still needed: 22.
 | `case-study-04.png` | 1600 x 900 | 16:9 | Case study number 04 |
 | `case-study-05.png` | 1600 x 900 | 16:9 | Case study number 05 |
 
-**`public/events/seasonal-events/gallery/`**  Gallery frame.
-
-| File | Size | Ratio | The frame |
-| --- | --- | --- | --- |
-| `gallery-01.png` | 1200 x 900 | 4:3 | Winter themed event space with illuminated decor |
-| `gallery-02.png` | 1200 x 900 | 4:3 | Holiday party ballroom set for a company celebration |
-| `gallery-03.png` | 1200 x 900 | 4:3 | Seasonal entrance installation welcoming guests |
-| `gallery-04.png` | 1200 x 900 | 4:3 | Christmas tree and seasonal decor built for a corporate venue |
-| `gallery-05.png` | 1200 x 900 | 4:3 | Seasonal table styling with linen and centrepieces |
-| `gallery-06.png` | 1200 x 900 | 4:3 | Spring garden inspired event environment |
-| `gallery-07.png` | 1200 x 900 | 4:3 | Summer outdoor event under a tent structure |
-| `gallery-08.png` | 1200 x 900 | 4:3 | Autumn themed lounge with warm lighting |
-| `gallery-09.png` | 1200 x 900 | 4:3 | Seasonal photo moment built for guests |
-| `gallery-10.png` | 1200 x 900 | 4:3 | Holiday decor installation in a building lobby |
-| `gallery-11.png` | 1200 x 900 | 4:3 | End of year celebration dance floor |
-| `gallery-12.png` | 1200 x 900 | 4:3 | Seasonal event space seen at doors open |
-
 **`public/events/seasonal-events/hero/`**  Full width hero across the top of the page. Wide establishing shot with the headline sitting over the middle, so keep the centre clear.
 
 | File | Size | Ratio | The frame |
@@ -583,13 +502,12 @@ Already supplied: 0 photographs. Still needed: 22.
 
 | Size | Ratio | Files at this size | Used for |
 | --- | --- | --- | --- |
-| 1200 x 900 | 4:3 | 73 | related project card, photo gallery, What We Do tile, testimonial photograph |
 | 1600 x 900 | 16:9 | 50 | case study carousel |
+| 1200 x 900 | 4:3 | 25 | related project card, photo gallery, What We Do tile, testimonial photograph |
 | 1200 x 800 | 3:2 | 12 | What We Offer card |
 | 1920 x 1080 | 16:9 | 11 | page hero film, page hero |
 | 1200 x 1500 | 4:5 | 5 | project showcase slide |
 | 900 x 1200 | 3:4 | 4 | featured work card |
-| 1200 x 1200 | 1:1 | 2 | overview grid card |
 | 1000 x 1000 | 1:1 | 1 | collage, square frame |
 
 ## Optional extras

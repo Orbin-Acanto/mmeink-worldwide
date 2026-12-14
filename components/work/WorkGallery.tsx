@@ -11,6 +11,8 @@ import {
   ExhibitsTradeShowsImageGallery,
   GalasImageGallery,
   ProductLaunchesImageGallery,
+  SeasonalEventsImageGallery,
+  ThemedEventsImageGallery,
   VirtualHyrbidImageGallery,
   projects,
 } from "@/data";
@@ -24,6 +26,8 @@ const TABS: { id: string; name: string; photos: Photo[] }[] = [
   { id: "brand-activations", name: "Brand Activations", photos: BrandActivationImageGallery },
   { id: "product-launches", name: "Product Launches", photos: ProductLaunchesImageGallery },
   { id: "trade-shows", name: "Exhibitions & Trade Shows", photos: ExhibitsTradeShowsImageGallery },
+  { id: "themed-events", name: "Themed Events", photos: ThemedEventsImageGallery },
+  { id: "seasonal-events", name: "Seasonal Events", photos: SeasonalEventsImageGallery },
   { id: "virtual-hybrid", name: "Virtual & Hybrid", photos: VirtualHyrbidImageGallery },
   { id: "projects", name: "Featured Projects", photos: projects.map((p) => ({ src: p.image, alt: p.title })) },
 ];
