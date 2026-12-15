@@ -126,7 +126,7 @@ export default function OurStorySection() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto text-left">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8 max-w-7xl mx-auto text-left">
             {locations.map((location, index) => (
               <motion.div
                 key={location.city}
@@ -134,7 +134,9 @@ export default function OurStorySection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="group relative overflow-hidden bg-gray-900 border-2 border-gray-700 hover:border-purple/50 transition-all duration-300 hover:shadow-2xl"
+                className={`group relative overflow-hidden bg-gray-900 border-2 border-gray-700 hover:border-purple/50 transition-all duration-300 hover:shadow-2xl ${
+                  index < 2 ? "lg:col-span-3" : "lg:col-span-2"
+                }`}
               >
                 <div className="relative h-64 overflow-hidden">
                   <Image
