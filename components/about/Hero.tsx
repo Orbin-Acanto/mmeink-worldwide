@@ -44,16 +44,12 @@ export default function Hero() {
       <div className="relative h-full flex items-center">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 w-full">
           <div className="max-w-4xl">
-            <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.4 }}
-              className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold uppercase text-white mb-4 sm:mb-6 tracking-tight drop-shadow-2xl leading-[1.1]"
+            <h1 className="animate-hero-rise text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold uppercase text-white mb-4 sm:mb-6 tracking-tight drop-shadow-2xl leading-[1.1]"
             >
               <span className="block">{title}</span>
               <span className="block gradient-text">{titleHighlight}</span>
               <span className="block">{titleTail}</span>
-            </motion.h1>
+            </h1>
 
             <motion.p
               initial={{ opacity: 0, y: 20 }}

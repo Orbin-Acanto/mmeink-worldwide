@@ -19,11 +19,14 @@ export default function EventProductLaunchesPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/product-launches/hero/hero.jpg"
-        title="Product Launches"
+        title="Product Launch Events"
         subtitle="Create powerful first impressions that drive excitement, engagement, and impact"
       />
 
-      <WhatWeDoSection offerings={ProductLaunchesEventTypeOfferings} />
+      <WhatWeDoSection
+        offerings={ProductLaunchesEventTypeOfferings}
+        intro="MME Worldwide produces product launch events in New York, from the first concept to the reveal, with staging, custom builds, and audio visual handled by one team."
+      />
       <CaseStudiesSection caseStudies={ProductLaunchesCaseStudiesData} />
       <ImageGallerySection
         title="Product Launches"
@@ -41,7 +44,7 @@ export default function EventProductLaunchesPage() {
         }}
       />
 
-      <FAQ faqs={ProductLaunchesFaqs} />
+      <FAQ title="Product Launch Questions" faqs={ProductLaunchesFaqs} />
     </div>
   );
 }

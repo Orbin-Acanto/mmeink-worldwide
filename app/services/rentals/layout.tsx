@@ -9,8 +9,9 @@ import { RentalFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Premium Event Rentals | Furniture, Bars & Décor | MME Worldwide",
-  description: "Premium event rentals including lounge furniture, bars, cocktail and dining tables, specialty seating, staging, linens, décor, backdrops, red carpets, and lighting, with delivery, install, and strike.",
+  title: "Event Furniture & Party Rentals NYC | MME Worldwide",
+  description:
+    "Event furniture rental in NYC: lounge seating, bars, tables, linens, red carpets, staging, and casino tables, with delivery, setup, and breakdown available.",
   path: "/services/rentals",
   keywords: [
       "event rentals",

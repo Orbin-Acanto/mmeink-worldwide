@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
 import { useState } from "react";
 
@@ -12,21 +12,11 @@ interface FAQItem {
 interface FAQProps {
   faqs: FAQItem[];
   title?: string;
-  subtitle?: string;
-  defaultOpenIndex?: number | null;
-  showCTA?: boolean;
-  ctaText?: string;
-  ctaHref?: string;
 }
 
 export default function FAQ({
   faqs,
   title = "Frequently Asked Questions",
-  subtitle = "Everything you need to know about our services",
-  defaultOpenIndex = 0,
-  showCTA = true,
-  ctaText = "Contact Us",
-  ctaHref = "/contact",
 }: FAQProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
@@ -48,7 +38,7 @@ export default function FAQ({
             Got Questions?
           </p>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900">
-            Frequently Asked Questions
+            {title}
           </h2>
         </motion.div>
 
@@ -62,38 +52,43 @@ export default function FAQ({
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="bg-white border border-gray-200 rounded-2xl overflow-hidden hover:border-purple-300 transition-colors duration-300"
             >
-              <button
-                onClick={() => toggleFAQ(index)}
-                className="w-full px-6 md:px-8 py-5 md:py-6 flex items-center justify-between text-left group"
-              >
-                <h3 className="text-base md:text-lg lg:text-xl font-semibold text-gray-900 pr-8 group-hover:text-purple-700 transition-colors duration-300">
-                  {faq.question}
-                </h3>
-                <div className="shrink-0 w-8 h-8 md:w-10 md:h-10 rounded-full bg-purple-100 flex items-center justify-center group-hover:bg-purple-600 transition-colors duration-300">
-                  {openIndex === index ? (
-                    <Minus className="w-5 h-5 text-purple-600 group-hover:text-white transition-colors duration-300" />
-                  ) : (
-                    <Plus className="w-5 h-5 text-purple-600 group-hover:text-white transition-colors duration-300" />
-                  )}
-                </div>
-              </button>
+              <h3>
+                <button
+                  onClick={() => toggleFAQ(index)}
+                  aria-expanded={openIndex === index}
+                  className="w-full px-6 md:px-8 py-5 md:py-6 flex items-center justify-between text-left group"
+                >
+                  <span className="text-base md:text-lg lg:text-xl font-semibold text-gray-900 pr-8 group-hover:text-purple-700 transition-colors duration-300">
+                    {faq.question}
+                  </span>
+                  <div className="shrink-0 w-8 h-8 md:w-10 md:h-10 rounded-full bg-purple-100 flex items-center justify-center group-hover:bg-purple-600 transition-colors duration-300">
+                    {openIndex === index ? (
+                      <Minus className="w-5 h-5 text-purple-600 group-hover:text-white transition-colors duration-300" />
+                    ) : (
+                      <Plus className="w-5 h-5 text-purple-600 group-hover:text-white transition-colors duration-300" />
+                    )}
+                  </div>
+                </button>
+              </h3>
 
-              <AnimatePresence>
-                {openIndex === index && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: "auto", opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    <div className="px-6 md:px-8 pb-5 md:pb-6">
-                      <p className="text-sm md:text-base text-gray-600 leading-relaxed">
-                        {faq.answer}
-                      </p>
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              {/* Closed answers stay in the page so search engines can read them. */}
+              <motion.div
+                initial={false}
+                animate={
+                  openIndex === index
+                    ? { height: "auto", opacity: 1 }
+                    : { height: 0, opacity: 0 }
+                }
+                aria-hidden={openIndex !== index}
+                transition={{ duration: 0.3 }}
+                className="overflow-hidden"
+              >
+                <div className="px-6 md:px-8 pb-5 md:pb-6">
+                  <p className="text-sm md:text-base text-gray-600 leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </div>
+              </motion.div>
             </motion.div>
           ))}
         </div>

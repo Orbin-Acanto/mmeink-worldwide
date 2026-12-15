@@ -6,6 +6,9 @@ import Image from "next/image";
 import { Mail, Phone, MapPin, Send, Upload, X } from "lucide-react";
 import ReCAPTCHA from "react-google-recaptcha";
 import { track } from "@vercel/analytics";
+import FAQ from "@/components/FAQ";
+import { FaqJsonLd } from "@/components/seo/JsonLd";
+import { contactFaqs } from "@/data";
 import EventRFPForm from "@/components/contact/EventRFPForm";
 
 interface FormDataType {
@@ -241,12 +244,7 @@ export default function ContactPage() {
 
         <div className="relative h-full flex items-center">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              className="max-w-3xl"
-            >
+            <div className="max-w-3xl animate-hero-rise">
               <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-gray-500 uppercase mb-4">
                 Get in Touch
               </p>
@@ -275,7 +273,7 @@ export default function ContactPage() {
                   Send a Message
                 </a>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -598,6 +596,8 @@ export default function ContactPage() {
       <div className="bg-gray-50">
         <EventRFPForm />
       </div>
+      <FaqJsonLd faqs={contactFaqs} />
+      <FAQ title="Event Quote Questions" faqs={contactFaqs} />
     </div>
   );
 }

@@ -19,10 +19,13 @@ export default function EventCorporateEventsPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/corporate-events/hero/hero.jpg"
-        title="Corporate Events"
+        title="Corporate Event Production"
         subtitle="From conferences to team building, we create impactful experiences"
       />
-      <WhatWeDoSection offerings={ConferenceEventTypeOfferings} />
+      <WhatWeDoSection
+        offerings={ConferenceEventTypeOfferings}
+        intro="MME Worldwide is a corporate event production company in New York. We plan and produce conferences, meetings, summits, and company parties, with one team from brief to breakdown."
+      />
       <CaseStudiesSection caseStudies={ConferenceCaseStudiesData} />
       <ImageGallerySection
         title="Corporate Events"
@@ -39,7 +42,7 @@ export default function EventCorporateEventsPage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={ConferenceEventFAQ} />
+      <FAQ title="Corporate Event Questions" faqs={ConferenceEventFAQ} />
     </div>
   );
 }

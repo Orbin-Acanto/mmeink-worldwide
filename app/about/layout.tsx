@@ -4,7 +4,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "About MME Worldwide | Event Production Since 1995",
   description:
-    "MME Worldwide is a full service event production and hospitality company founded in 1995 and led by President Denise Tardi. Three decades of experience across New York, Long Island, South Florida, South Carolina, Los Angeles, and the Caribbean.",
+    "MME Worldwide, also known as MMEink, is a New York event production company founded in 1995 by Denise Tardi. Meet the team and see where we work.",
   path: "/about",
   keywords: [
     "about MME Worldwide",

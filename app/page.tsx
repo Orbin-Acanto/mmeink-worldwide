@@ -1,8 +1,11 @@
 "use client";
+import FAQ from "@/components/FAQ";
+import { FaqJsonLd } from "@/components/seo/JsonLd";
 import ServicesOverviewSection from "@/components/services/ServicesOverviewSection";
 import StatsSection from "@/components/stats/StatsSection";
 import {
   clientLogos,
+  homeFaqs,
   homeMarqueeProjects,
   servicesEventsHome,
   stats,
@@ -18,8 +21,9 @@ export default function Home() {
   return (
     <>
       <LandingHero
+        kicker="Event Production Company in New York"
         title="Creating Unforgettable Experiences"
-        subtitle="Premium event planning and production"
+        subtitle="MME Worldwide plans, builds, and runs corporate events, brand activations, and live experiences in New York City and nationwide."
         embedUrl="https://player.vimeo.com/video/1041819066?h=07e5ac4551&background=1&autoplay=1&loop=1&muted=1&controls=0&title=0&byline=0&portrait=0"
         posterSrc="/home/hero/hero-video-poster.png"
       />
@@ -58,6 +62,8 @@ export default function Home() {
         highlightedText="strategies to drive impactful results with"
         stats={stats}
       />
+      <FaqJsonLd faqs={homeFaqs} />
+      <FAQ title="Event Production Questions" faqs={homeFaqs} />
     </>
   );
 }

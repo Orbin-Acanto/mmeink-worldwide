@@ -19,10 +19,13 @@ export default function EventGalasPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/galas/hero/hero.jpg"
-        title="Private Galas"
+        title="Gala Production"
         subtitle="Elegant, immersive galas designed to inspire and impress"
       />
-      <WhatWeDoSection offerings={GalasEventTypeOfferings} />
+      <WhatWeDoSection
+        offerings={GalasEventTypeOfferings}
+        intro="MME Worldwide produces galas, fundraisers, and award nights in New York, covering décor, lighting, sound, staging, and entertainment."
+      />
       <CaseStudiesSection caseStudies={GalasCaseStudiesData} />
       <ImageGallerySection
         title="Private Galas"
@@ -40,7 +43,7 @@ export default function EventGalasPage() {
         }}
       />
 
-      <FAQ faqs={Galasfaqs} />
+      <FAQ title="Gala Production Questions" faqs={Galasfaqs} />
     </div>
   );
 }

@@ -6,7 +6,9 @@ import Hero from "@/components/about/Hero";
 import OurStorySection from "@/components/about/OurStorySection";
 import OurTeamSection from "@/components/about/OurTeamSection";
 import CTASection from "@/components/CTASection";
-import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+import FAQ from "@/components/FAQ";
+import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
+import { aboutFaqs } from "@/data";
 import AboutSection from "@/sections/AboutSection";
 import HomeCTA from "@/sections/HomeCTA";
 import ProcessSection from "@/sections/ProcessSection";
@@ -49,6 +51,8 @@ export default function About() {
         }}
       />
       <ProcessSection />
+      <FaqJsonLd faqs={aboutFaqs} />
+      <FAQ title="About MME Worldwide" faqs={aboutFaqs} />
     </>
   );
 }

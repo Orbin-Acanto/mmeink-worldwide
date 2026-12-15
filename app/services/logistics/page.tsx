@@ -27,8 +27,8 @@ export default function LogisticsServicePage() {
       <WorkHero
         videoSrc="/services/logistics/hero/hero-video.mp4"
         posterSrc="/services/logistics/hero/hero-video-poster.jpg"
-        title="Event"
-        highlightedWord="Logistics"
+        title="Event Management"
+        highlightedWord="& Logistics"
         subtitle="Event management, white glove logistics, and storage, from the first site visit to the final load out"
       />
 
@@ -69,7 +69,7 @@ export default function LogisticsServicePage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={LogisticsFAQ} />
+      <FAQ title="Event Management Questions" faqs={LogisticsFAQ} />
     </div>
   );
 }

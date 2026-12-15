@@ -33,8 +33,12 @@ const TABS: { id: string; name: string; photos: Photo[] }[] = [
 ];
 
 export default function WorkGallery() {
+  return <WorkGalleryView tabFromUrl={useSearchParams().get("tab")} />;
+}
+
+/** The gallery without the URL read, so the server can send it in the HTML. */
+export function WorkGalleryView({ tabFromUrl }: { tabFromUrl: string | null }) {
   const router = useRouter();
-  const tabFromUrl = useSearchParams().get("tab");
   const active = TABS.find((tab) => tab.id === tabFromUrl) ?? TABS[0];
   const photos = active.photos;
   const [selected, setSelected] = useState<number | null>(null);

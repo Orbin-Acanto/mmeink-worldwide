@@ -19,10 +19,13 @@ export default function EventExhibitsTradeShowsPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/exhibits-trade-shows/hero/hero.jpg"
-        title="Exhibitions & Trade Shows"
+        title="Trade Show Booths & Exhibitions"
         subtitle="Custom booths, brand exhibitions, and showrooms engineered, shipped, and installed by one team"
       />
-      <WhatWeDoSection offerings={ExhibitsTradeShowsEventTypeOfferings} />
+      <WhatWeDoSection
+        offerings={ExhibitsTradeShowsEventTypeOfferings}
+        intro="MME Worldwide designs and builds trade show booths, exhibitions, and showrooms in New York, then ships and installs them at shows across the country."
+      />
       <CaseStudiesSection caseStudies={ExhibitsTradeShowsCaseStudiesData} />
       <ImageGallerySection
         title="Exhibitions & Trade Shows"
@@ -39,7 +42,7 @@ export default function EventExhibitsTradeShowsPage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={ExhibitsTradeShowsFaqs} />
+      <FAQ title="Trade Show Booth Questions" faqs={ExhibitsTradeShowsFaqs} />
     </div>
   );
 }

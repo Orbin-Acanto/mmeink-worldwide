@@ -25,7 +25,7 @@ export default function ThemesServicePage() {
       <WorkHero
         videoSrc="/services/themes/hero/hero-video.mp4"
         posterSrc="/services/themes/hero/hero-video-poster.jpg"
-        title="Event"
+        title="Corporate Event"
         highlightedWord="Themes"
         subtitle="Distinctive event themes that turn corporate gatherings into memorable brand experiences"
       />
@@ -57,7 +57,7 @@ export default function ThemesServicePage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={ThemesFAQ} />
+      <FAQ title="Corporate Event Theme Questions" faqs={ThemesFAQ} />
     </div>
   );
 }

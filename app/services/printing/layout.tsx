@@ -9,8 +9,9 @@ import { PrintingFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Large Format Printing & Branded Event Graphics | MME Worldwide",
-  description: "Large format printing and branded graphics produced in house. Step and repeats, custom signage, backdrops, wall, window and floor graphics, banners, and event branding, installed and removed by our team.",
+  title: "Large Format & Step and Repeat Printing NYC | MME Worldwide",
+  description:
+    "Large format printing in NYC for events: step and repeat backdrops, signage, banners, and wall, window, and floor graphics, printed in house and installed.",
   path: "/services/printing",
   keywords: [
       "large format printing",

@@ -15,10 +15,9 @@ interface Service {
 
 interface ServiceCardProps {
   service: Service;
-  index: number;
 }
 
-export default function ServiceCard({ service, index }: ServiceCardProps) {
+export default function ServiceCard({ service }: ServiceCardProps) {
   const [isHovered, setIsHovered] = useState(false);
 
   return (
@@ -44,7 +43,6 @@ export default function ServiceCard({ service, index }: ServiceCardProps) {
               fill
               className="object-cover"
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              priority={index < 3}
             />
           </motion.div>
 

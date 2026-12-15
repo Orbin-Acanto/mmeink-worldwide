@@ -16,16 +16,18 @@ const montserrat = Montserrat({
   variable: "--font-montserrat",
 });
 
+const HOME_TITLE = `Event Production Company NYC | ${BRAND.name}`;
+
 export const metadata: Metadata = {
   ...buildMetadata({
-    title: `${BRAND.name} | Event Production & Experiential Marketing Agency`,
+    title: HOME_TITLE,
     description:
-      "MME Worldwide is a full service event production and experiential marketing agency. Custom fabrication, printing, audio visual, lighting, staging, design and décor, rentals, entertainment, and logistics under one production partner.",
+      "Event production company in NYC. MME Worldwide plans, builds, and runs corporate events, brand activations, and galas in New York and nationwide.",
     path: "/",
   }),
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${BRAND.name} | Event Production & Experiential Marketing Agency`,
+    default: HOME_TITLE,
     template: `%s`,
   },
   applicationName: BRAND.name,

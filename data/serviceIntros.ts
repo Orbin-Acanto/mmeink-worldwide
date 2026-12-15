@@ -21,6 +21,8 @@ export interface ServiceIntroContent {
   eyebrow: string;
   /** The H2 for the section. */
   headline: string;
+  /** Plain answer to what the service is and where. Set above the body copy. */
+  lead: string;
   /** Opening body copy. */
   paragraphs: string[];
   /** Optional named sub-sections rendered as H3 blocks. */
@@ -42,6 +44,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   "custom-fabrication": {
     eyebrow: "Custom Fabrication",
     headline: "From Brand Vision to Real World Experience",
+    lead: "MME Worldwide is a custom fabrication company for events in New York. We design, engineer, build, and install props, booths, pop ups, stages, and branded environments.",
     paragraphs: [
       "At MME Worldwide, we partner with leading brands and agencies to transform ambitious ideas into powerful physical experiences. Our custom fabrication capabilities bring brand strategy to life through experiential activations, product launches, trade shows, immersive environments, pop ups, branded installations, and high profile corporate experiences designed to command attention and deepen audience engagement.",
       "From initial creative development through engineering, fabrication, logistics, installation, and execution, MME provides an integrated approach under one experienced production partner. Every environment is thoughtfully designed to reflect your brand identity, support your marketing objectives, and create meaningful moments between your brand and its audience.",
@@ -66,6 +69,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   printing: {
     eyebrow: "Large Format Printing & Branded Graphics",
     headline: "Make Your Brand Impossible to Miss",
+    lead: "MME Worldwide prints large format graphics, step and repeat backdrops, banners, and signage for events in New York City. Everything is printed and finished in our own facility, then installed and removed by our crew.",
     paragraphs: [
       "At MME Worldwide, our professional printing and graphic production services transform creative concepts into bold, high impact brand experiences. From corporate events and product launches to experiential activations, trade shows, pop ups, conferences, and retail environments, we produce premium visual solutions designed to command attention and reinforce your brand at every touchpoint.",
       "Our capabilities include large format printing, custom signage, dimensional graphics, step and repeats, branded backdrops, wall and window graphics, floor graphics, banners, custom decals, event branding, exhibition graphics, wayfinding, scenic graphics, and specialty printed installations.",
@@ -95,6 +99,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   "audio-visual": {
     eyebrow: "Audio Visual & Event Technology",
     headline: "Technology That Elevates the Experience",
+    lead: "MME Worldwide rents and runs audio visual equipment for events in New York City, including LED video walls, projection, sound systems, and microphones. You can rent the equipment alone or with our technicians.",
     paragraphs: [
       "At MME Worldwide, we deliver sophisticated audio visual and event technology solutions designed to transform how audiences see, hear, and experience your brand. From executive conferences and corporate meetings to product launches, experiential activations, galas, fashion events, and large scale productions, our AV specialists combine advanced technology with seamless execution.",
       "Our capabilities include professional sound systems, LED video walls, projection and displays, presentation technology, stage and scenic lighting, intelligent lighting, microphones, digital content integration, live streaming, video conferencing, recording, show calling, technical direction, and on site engineering support.",
@@ -124,6 +129,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   lighting: {
     eyebrow: "Lighting Design & Production",
     headline: "Illuminate the Space. Transform the Experience",
+    lead: "MME Worldwide designs, rents, and operates event lighting in New York City, from simple uplighting to a fully programmed stage with a technician on site.",
     paragraphs: [
       "At MME Worldwide, lighting is more than illumination. It is an essential part of the experience. Our creative lighting team combines design, technology, and production expertise to transform venues, environments, and architectural spaces into visually compelling experiences that reflect your brand and captivate your audience.",
       "From corporate events, product launches, experiential activations, conferences, galas, fashion shows, and private celebrations to large scale productions, we create customized lighting solutions that establish atmosphere, enhance architecture, highlight key moments, and bring every creative vision to life.",
@@ -153,6 +159,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   staging: {
     eyebrow: "Staging & Scenic Production",
     headline: "Where Your Brand Takes Center Stage",
+    lead: "MME Worldwide rents and builds stages for events in New York City. That covers risers, stage platforms, runways, and fully branded stage sets, all delivered, installed, and taken down by our crew.",
     paragraphs: [
       "At MME Worldwide, we design and produce staging environments that turn presentations, performances, and brand moments into powerful audience experiences. From executive conferences and product launches to experiential activations, fashion shows, galas, award ceremonies, and large scale corporate productions, every stage is thoughtfully designed around your brand, audience, and objectives.",
       "Our capabilities include custom stages, scenic environments, branded stage sets, presentation platforms, runways, risers, LED integrated staging, custom backdrops, lecterns, stairs and railings, stage decking, specialty finishes, scenic fabrication, and complete technical production.",
@@ -182,6 +189,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   "design-decor": {
     eyebrow: "Creative Design & Décor",
     headline: "Vision. Design. Transformation",
+    lead: "MME Worldwide is an event design company in New York that plans the look of an event and then builds it: the concept, décor, florals, furniture, draping, and installation.",
     paragraphs: [
       "At MME Worldwide, we believe exceptional experiences begin with exceptional design. Our creative team transforms spaces into immersive environments that bring your brand, vision, and story to life.",
       "From corporate events and experiential activations to product launches, conferences, galas, fashion events, and private celebrations, we develop distinctive design concepts that create atmosphere, inspire engagement, and leave a lasting impression.",
@@ -212,6 +220,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   props: {
     eyebrow: "Event Props & Immersive Environments",
     headline: "The Details That Transform a Space Into an Experience",
+    lead: "MME Worldwide rents event props in New York City from its own inventory and builds custom pieces when nothing on the shelf fits. Our crew delivers, places, and removes them.",
     paragraphs: [
       "At MME Worldwide, our curated collection of event props and custom designed scenic elements brings imagination to life. From sophisticated corporate events and product launches to experiential activations, themed celebrations, fashion events, galas, and holiday experiences, we provide distinctive props designed to create impact, atmosphere, and unforgettable guest moments.",
       "Our extensive capabilities include statement props, dimensional décor, themed installations, custom built scenic elements, branded displays, oversized objects, entrance features, photo moments, interactive installations, holiday décor, architectural elements, specialty furniture, and one of a kind custom creations.",
@@ -240,6 +249,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   rentals: {
     eyebrow: "Event Rental",
     headline: "Curated Rentals. Elevated Environments. Exceptional Experiences",
+    lead: "MME Worldwide rents event furniture, bars, tables, linens, staging, lighting, and décor in New York City, with delivery, setup, and breakdown available.",
     paragraphs: [
       "At MME Worldwide, our event rental collection is designed to transform ordinary spaces into extraordinary environments. From corporate events and conferences to product launches, experiential activations, galas, fashion events, weddings, and private celebrations, we provide an extensive selection of premium event rentals to complement every vision and style.",
       "Our collection includes lounge furniture, sofas, chairs, tables, bars, bar stools, cocktail tables, dining furniture, specialty seating, staging, linens, décor, props, display elements, backdrops, red carpets, stanchions, lighting, and specialty event furnishings.",
@@ -269,6 +279,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   "musical-entertainment": {
     eyebrow: "Where It All Began",
     headline: "30 Years of Music. Entertainment. Extraordinary Experiences.",
+    lead: "MME Worldwide books live bands, DJs, jazz ensembles, string quartets, and solo musicians for events in New York City, and supplies the sound, staging, and lighting they need.",
     paragraphs: [
       "More than 30 years ago, MME Worldwide began with music and entertainment at its core. What started with a passion for bringing people together through music has grown into a full service global event, entertainment, and experiential production company. That same passion still defines who we are.",
     ],
@@ -311,6 +322,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   logistics: {
     eyebrow: "Event Management, Logistics & White Glove Storage",
     headline: "Seamless Logistics. Exceptional Care. Flawless Execution",
+    lead: "MME Worldwide is an event management and logistics company in New York. We plan the event, run it on site, and transport, store, install, and strike everything in it.",
     paragraphs: [
       "MME Worldwide manages events as well as moving them. An MME event manager owns the plan from the first site visit to the final load out, holding the production schedule, the line item budget, the vendor contracts, the permits, the floor plan, the run of show, and the crew, so you brief one team and call one number.",
       "At MME Worldwide, exceptional events depend on what happens behind the scenes. Our comprehensive logistics and white glove services provide brands, agencies, exhibitors, and corporate clients with a seamless solution for the transportation, handling, storage, delivery, installation, and management of event assets.",
@@ -346,6 +358,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   themes: {
     eyebrow: "Corporate Event Themes & Immersive Experiences",
     headline: "Transform an Event Into an Experience",
+    lead: "MME Worldwide creates corporate event themes and builds them in full, with scenery, props, lighting, furniture, florals, and entertainment. Themes we have produced include Havana Nights, speakeasy, masquerade, enchanted garden, pirate, and circus.",
     paragraphs: [
       "At MME Worldwide, we create distinctive event themes that turn corporate gatherings into memorable brand experiences. From sophisticated celebrations and executive receptions to product launches, conferences, awards galas, holiday events, and experiential activations, every concept is thoughtfully designed around your brand, audience, and vision.",
       "Our creative team brings each theme to life through custom scenic design, immersive décor, specialty props, branded environments, lighting, furniture, floral design, entertainment, interactive experiences, and custom fabrication, creating one cohesive experience from the moment your guests arrive.",
@@ -371,6 +384,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
     eyebrow: "Entertainment, Elevated",
     headline:
       "Extraordinary Talent. Immersive Experiences. Unforgettable Moments.",
+    lead: "MME Worldwide provides corporate event entertainment in New York City, including casino nights with professional dealers, photo booths and 360 video, arcade and carnival games, and live performers.",
     paragraphs: [
       "At MME Worldwide, entertainment is more than what your guests see. It is what they feel, experience, and remember.",
       "We curate extraordinary entertainment and immersive experiences designed to transform an event, captivate an audience, and create moments that live far beyond the occasion itself.",
@@ -439,6 +453,7 @@ export const serviceIntros: Record<string, ServiceIntroContent> = {
   "specialty-entertainment": {
     eyebrow: "Specialty Entertainment",
     headline: "Extraordinary Talent. Unexpected Moments.",
+    lead: "MME Worldwide casts and produces specialty performers for events in New York City, including aerialists, living champagne walls, LED and fire dancers, strolling magicians, and custom theatrical shows.",
     paragraphs: [
       "At MME Worldwide, entertainment is more than a performance. It is part of the experience, and it is planned with the same care as the staging, the lighting, and the room itself.",
       "Our Specialty Entertainment Division brings together an extraordinary collection of unique performers, immersive characters, specialty artists, musicians, dancers, and theatrical talent, all selected to transform an event and hold a room.",

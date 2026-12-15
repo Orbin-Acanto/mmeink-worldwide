@@ -25,7 +25,7 @@ export default function EventBrandActivationPage() {
       <WorkHero
         videoSrc="/services/custom-fabrication/hero/hero-video.mp4"
         posterSrc="/services/custom-fabrication/hero/hero-video-poster.jpg"
-        title="Custom"
+        title="Custom Event"
         highlightedWord="Fabrication"
         subtitle="Custom fabrication for experiential activations, product launches, trade shows, and branded environments"
       />
@@ -55,7 +55,7 @@ export default function EventBrandActivationPage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={CustomFabricationFAQ} />
+      <FAQ title="Event Fabrication Questions" faqs={CustomFabricationFAQ} />
     </div>
   );
 }

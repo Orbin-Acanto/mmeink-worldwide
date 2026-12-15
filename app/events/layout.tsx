@@ -4,9 +4,9 @@ import ServicesIndexJsonLd from "@/components/seo/ServicesIndexJsonLd";
 import { events } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Event Types We Produce | MME Worldwide",
+  title: "Corporate & Live Event Production NYC | MME Worldwide",
   description:
-    "Brand activations, product launches, trade shows, conferences, award dinners, galas, corporate events, themed and seasonal celebrations, and virtual and hybrid events, produced end to end.",
+    "Live event production in New York: brand activations, product launches, trade shows, corporate events, galas, holiday parties, and hybrid events.",
   path: "/events",
   keywords: [
     "types of corporate events",

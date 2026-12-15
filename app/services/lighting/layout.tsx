@@ -9,8 +9,9 @@ import { LightingFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Event Lighting Design & Production | MME Worldwide",
-  description: "Event lighting design and production. Architectural and intelligent lighting, LED systems, uplighting, stage and scenic lighting, custom gobo and logo projection, programmed and operated by our technicians.",
+  title: "Event Lighting & Uplighting Rental NYC | MME Worldwide",
+  description:
+    "Event lighting company in NYC. Uplighting, stage lighting, moving lights, and custom gobos, designed, installed, and run by our own technicians.",
   path: "/services/lighting",
   keywords: [
       "event lighting design",

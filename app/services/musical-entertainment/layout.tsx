@@ -9,8 +9,9 @@ import { MusicalEntertainmentFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Live Musical Entertainment for Events | MME Worldwide",
-  description: "Live musical entertainment booking and production. Bands, DJs, vocalists, jazz ensembles, string quartets, pianists, and orchestras, with staging, audio, lighting, and artist coordination handled for you.",
+  title: "Live Bands & DJs for Corporate Events NYC | MME Worldwide",
+  description:
+    "Book live bands, DJs, string quartets, jazz ensembles, and vocalists for events in New York, with sound, staging, and artist coordination handled for you.",
   path: "/services/musical-entertainment",
   keywords: [
       "live music for events",

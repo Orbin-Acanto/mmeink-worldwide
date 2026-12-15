@@ -9,9 +9,9 @@ import { SpecialtyEntertainmentFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Specialty Entertainment & Performers for Events | MME Worldwide",
+  title: "Aerialists & Event Performers for Hire NYC | MME Worldwide",
   description:
-    "Specialty entertainment curated around your event. Aerialists, living art, specialty dancers, fire and LED performers, strolling magicians, live musicians, and custom theatrical productions, cast and directed by MME Worldwide.",
+    "Hire aerialists, living champagne walls, LED and fire dancers, strolling magicians, and specialty performers for events in New York.",
   path: "/services/specialty-entertainment",
   keywords: [
     "specialty entertainment",

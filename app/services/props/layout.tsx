@@ -9,8 +9,9 @@ import { PropsFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Event Props & Immersive Environments | MME Worldwide",
-  description: "Event props and immersive environments. Statement props, themed installations, oversized objects, photo moments, and custom built scenic elements, available from inventory or fabricated for your brand.",
+  title: "Event Prop Rentals NYC | MME Worldwide",
+  description:
+    "Event prop rentals in NYC, plus custom builds. Holiday sets, oversized pieces, period props, and photo moments, delivered, placed, and picked up by our crew.",
   path: "/services/props",
   keywords: [
       "event props",

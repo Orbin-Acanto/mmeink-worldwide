@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import WorkHero from "@/components/work/WorkHero";
-import WorkGallery from "@/components/work/WorkGallery";
+import WorkGallery, { WorkGalleryView } from "@/components/work/WorkGallery";
 import HomeCTA from "@/sections/HomeCTA";
 
 export default function WorkPage() {
@@ -9,12 +9,13 @@ export default function WorkPage() {
       <WorkHero
         videoSrc="/work/hero/hero-video.mp4"
         posterSrc="/work/hero/hero-video-poster.jpg"
+        kicker="Event Production Portfolio"
         title="Our"
         highlightedWord="Work"
-        subtitle="Three decades of unforgettable events, exceptional experiences, and lasting impressions"
+        subtitle="Photos of corporate events, brand activations, product launches, galas, and trade shows produced by MME Worldwide"
       />
       {/* The gallery reads its tab from the URL, which needs a Suspense boundary to prerender. */}
-      <Suspense fallback={<div className="min-h-screen" />}>
+      <Suspense fallback={<WorkGalleryView tabFromUrl={null} />}>
         <WorkGallery />
       </Suspense>
       <HomeCTA

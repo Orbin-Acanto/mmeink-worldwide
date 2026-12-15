@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { ConferenceEventFAQ } from "@/data";
+import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from "@/components/seo/JsonLd";
+import { ConferenceEventFAQ, ConferenceEventTypeOfferings } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Corporate Event & Conference Production | MME Worldwide",
-  description: "Corporate event, conference and meeting production. General session staging, audio visual, breakout support, registration, and hybrid streaming for executive meetings and multi day conferences.",
+  title: "Corporate Event Production Company NYC | MME Worldwide",
+  description:
+    "Corporate event production in New York. Conferences, meetings, and company parties with planning, staging, AV, signage, and on site management from one team.",
   path: "/events/corporate-events",
   keywords: [
     "corporate event production",
@@ -27,6 +28,12 @@ export default function CorporateEventsLayout({
 }>) {
   return (
     <>
+      <ServiceJsonLd
+        name="Corporate Event Production"
+        description={metadata.description as string}
+        path="/events/corporate-events"
+        capabilities={ConferenceEventTypeOfferings.map((offering) => offering.headline)}
+      />
       <FaqJsonLd faqs={ConferenceEventFAQ} />
       <BreadcrumbJsonLd
         items={[

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { Galasfaqs } from "@/data";
+import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from "@/components/seo/JsonLd";
+import { Galasfaqs, GalasEventTypeOfferings } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Gala & Fundraiser Event Production | MME Worldwide",
-  description: "Gala and fundraiser production. Décor, lighting, staging, entertainment, and full technical production for nonprofit benefits, black tie dinners, and milestone celebrations.",
+  title: "Gala Production Company NYC | MME Worldwide",
+  description:
+    "Gala production in New York for nonprofit benefits, black tie dinners, and award nights. Décor, lighting, staging, sound, and entertainment from one team.",
   path: "/events/galas",
   keywords: [
     "gala event production",
@@ -26,6 +27,12 @@ export default function GalasLayout({
 }>) {
   return (
     <>
+      <ServiceJsonLd
+        name="Gala Production"
+        description={metadata.description as string}
+        path="/events/galas"
+        capabilities={GalasEventTypeOfferings.map((offering) => offering.headline)}
+      />
       <FaqJsonLd faqs={Galasfaqs} />
       <BreadcrumbJsonLd
         items={[

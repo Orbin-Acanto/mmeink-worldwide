@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { ThemedEventsFAQ } from "@/data";
+import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from "@/components/seo/JsonLd";
+import { ThemedEventsFAQ, ThemedEventsEventTypeOfferings } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Themed Event Design & Production | MME Worldwide",
-  description: "Themed event production. We choreograph the guest experience from arrival through departure, with custom scenic, props, and décor carrying one concept through the entire environment.",
+  title: "Themed & Immersive Event Production NYC | MME Worldwide",
+  description:
+    "Themed and immersive event production in New York. Custom scenery, props, lighting, and performers that carry one concept from the entrance to the last song.",
   path: "/events/themed-events",
   keywords: [
     "themed event production",
@@ -26,6 +27,12 @@ export default function EventThemedEventsPageLayout({
 }>) {
   return (
     <>
+      <ServiceJsonLd
+        name="Themed and Immersive Event Production"
+        description={metadata.description as string}
+        path="/events/themed-events"
+        capabilities={ThemedEventsEventTypeOfferings.map((offering) => offering.headline)}
+      />
       <FaqJsonLd faqs={ThemedEventsFAQ} />
       <BreadcrumbJsonLd
         items={[

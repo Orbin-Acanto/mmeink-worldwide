@@ -9,9 +9,9 @@ import { EventManagementData, LogisticsFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Event Logistics, Event Management & Storage | MME Worldwide",
+  title: "Event Management & Logistics Company NYC | MME Worldwide",
   description:
-    "Event management and logistics under one team. Planning and budget control, venue and vendor coordination, run of show and show calling, on site management, white glove delivery, dedicated trucking, warehousing, crating, installation, and strike.",
+    "Event management company in New York. Planning, budgets, vendors, show calling, and on site management, plus white glove delivery, trucking, and storage.",
   path: "/services/logistics",
   keywords: [
     "event management company",

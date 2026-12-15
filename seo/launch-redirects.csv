@@ -1,0 +1,215 @@
+old_url,old_status,in_old_sitemap,old_title,new_url,action,note
+https://www.mmeink.com/about-us.html,200,yes,About Us | MMEink NYC,https://www.mmeink.com/about,in next.config.ts,
+https://www.mmeink.com/clients.html,200,yes,Clients | MMEink NYC,https://www.mmeink.com/work,in next.config.ts,Old page heading is Our Work
+https://www.mmeink.com/contact-us.html,200,yes,Contact Us About Event Planning and Hospitality | MMEink NYC,https://www.mmeink.com/contact,in next.config.ts,
+https://www.mmeink.com/demo-reel.html,200,yes,Demo Reel | MMEink NYC,https://www.mmeink.com/about/sizzle-reel,in next.config.ts,
+https://www.mmeink.com/engagement.html,200,yes,Engagement Services and Event Technology - Consumer Marketing | MMEink NYC,https://www.mmeink.com/events/brand-activations,in next.config.ts,
+https://www.mmeink.com/engagement/digital-engagement.html,200,yes,Digital Engagement Marketing | MMEink NYC,https://www.mmeink.com/services/entertainment,in next.config.ts,New page covers interactive technology and photo activations
+https://www.mmeink.com/engagement/experiential-marketing.html,200,yes,Experiential Marketing Company | MMEink NYC,https://www.mmeink.com/events/brand-activations,in next.config.ts,
+https://www.mmeink.com/entertainment.html,200,yes,Event Entertainment and Planning Services | MMEink NYC,https://www.mmeink.com/services/entertainment,in next.config.ts,
+https://www.mmeink.com/entertainment/dj-performances.html,200,yes,DJ Event Performances | MMEink NYC,https://www.mmeink.com/services/musical-entertainment,in next.config.ts,
+https://www.mmeink.com/entertainment/live-music.html,200,yes,Live Event Music | MMEink NYC,https://www.mmeink.com/services/musical-entertainment,in next.config.ts,
+https://www.mmeink.com/entertainment/novelty-entertainment.html,200,yes,Novelty Entertainment Rentals | MMEink NYC,https://www.mmeink.com/services/entertainment,in next.config.ts,"Casino tables, arcade and photo activities"
+https://www.mmeink.com/entertainment/performers.html,200,yes,Event Performers & Entertainers | MMEink NYC,https://www.mmeink.com/services/specialty-entertainment,in next.config.ts,
+https://www.mmeink.com/entertainment/speakers-celebrities.html,200,yes,Entertainment Services | MMEink NYC,https://www.mmeink.com/services/musical-entertainment,in next.config.ts,New page has a celebrity talent division. Guest speakers are not mentioned on the new site
+https://www.mmeink.com/gallery/gallery-event-technology.html,200,yes,Event Technology and Engagement Gallery | MMEink NYC,https://www.mmeink.com/work,in next.config.ts,
+https://www.mmeink.com/gallery/gallery-hospitality-event-management.html,200,yes,Hospitality and Event Management Gallery | MMEink NYC,https://www.mmeink.com/work,in next.config.ts,
+https://www.mmeink.com/gallery/gallery-meetings-and-events.html,200,yes,Meetings & Events Gallery | MMEink NYC,https://www.mmeink.com/work,in next.config.ts,
+https://www.mmeink.com/gallery/gallery-rentals.html,200,yes,"Decor, Prop and Interactive Rentals Gallery | MMEink NYC",https://www.mmeink.com/services/rentals,in next.config.ts,
+https://www.mmeink.com/holiday-events.html,200,yes,Seasonal & Holiday Events and Corporate Party Planning | MMEink NYC,https://www.mmeink.com/events/seasonal-events,in next.config.ts,
+https://www.mmeink.com/hospitality/our-properties.html,200,yes,Event Venues and Meeting Spaces - MMEink New York,https://www.mmeink.com/about/venues,in next.config.ts,
+https://www.mmeink.com/meetings-and-events.html,200,yes,Meeting and Corporate Event Planning | MMEink New York,https://www.mmeink.com/events/corporate-events,in next.config.ts,
+https://www.mmeink.com/meetings-and-events/av-staging.html,200,yes,Audio Visual & Staging Event Services | MMEink NYC,https://www.mmeink.com/services/audio-visual,in next.config.ts,Staging also has its own page at /services/staging
+https://www.mmeink.com/meetings-and-events/custom-fabrication.html,200,yes,Custom Fabrication and Staging | MMEink NYC,https://www.mmeink.com/services/custom-fabrication,in next.config.ts,
+https://www.mmeink.com/meetings-and-events/event-design.html,200,yes,"Event Design, Decor and Planning | MMEink NYC",https://www.mmeink.com/services/design-decor,in next.config.ts,
+https://www.mmeink.com/meetings-and-events/event-lighting.html,200,yes,Event Lighting Services | MMEink NYC,https://www.mmeink.com/services/lighting,in next.config.ts,
+https://www.mmeink.com/meetings-and-events/event-production.html,200,yes,Event Production Company | MMEink NYC,https://www.mmeink.com/services,in next.config.ts,Old page is an overview of production services
+https://www.mmeink.com/meetings-and-events/floral-design.html,200,yes,Floral Design for Events and Weddings | MMEink NYC,https://www.mmeink.com/services/design-decor,in next.config.ts,Floral design is listed on the new page
+https://www.mmeink.com/meetings-and-events/trade-show-booths.html,200,yes,Custom Trade Show Booths | MMEink NYC,https://www.mmeink.com/events/exhibits-trade-shows,in next.config.ts,
+https://www.mmeink.com/mmeink-brochure.html,200,yes,,https://www.mmeink.com/about/brochure,in next.config.ts,
+https://www.mmeink.com/rentals.html,200,yes,"Event Rentals in New York | Lounge Furniture, Props & Games | MMEink",https://www.mmeink.com/services/rentals,in next.config.ts,
+https://www.mmeink.com/about_us.html,200,no,About Us | MMEink NYC,https://www.mmeink.com/about,in next.config.ts,Old spelling
+https://www.mmeink.com/blog/about-us/,200,blog sitemap,About Us - MMEink Blog,https://www.mmeink.com/about,in next.config.ts,Standing page on the old blog
+https://www.mmeink.com/blog/brochure/,200,blog sitemap,Brochure - MMEink Blog,https://www.mmeink.com/about/brochure,in next.config.ts,Standing page on the old blog
+https://www.mmeink.com/blog/demo-reel/,200,blog sitemap,Demo Reel - MMEink Blog,https://www.mmeink.com/about/sizzle-reel,in next.config.ts,Standing page on the old blog
+https://www.mmeink.com/blog/our-clients/,200,blog sitemap,Our Clients - MMEink Blog,https://www.mmeink.com/work,in next.config.ts,Standing page on the old blog
+https://www.mmeink.com/contact_us.html,200,no,Contact Us About Event Planning and Hospitality | MMEink NYC,https://www.mmeink.com/contact,in next.config.ts,Old spelling
+https://www.mmeink.com/demo_reel.html,200,no,Demo Reel | MMEink NYC,https://www.mmeink.com/about/sizzle-reel,in next.config.ts,Old spelling
+https://www.mmeink.com/events.html,200,no,Event Planning and Hospitality Services | MMEink New York,https://www.mmeink.com/events,in next.config.ts,Old site already sent this to its home page
+https://www.mmeink.com/holiday-decor-services.html,200,no,"Seasonal Holiday Decorating Services | Long Island, New York",https://www.mmeink.com/events/seasonal-events,in next.config.ts,"Old page also sold home and storefront decorating, which the new site does not mention"
+https://www.mmeink.com/holiday-event-brochure.html,200,no,,https://www.mmeink.com/events/seasonal-events,in next.config.ts,"Flip book only, no text on the page"
+https://www.mmeink.com/holiday-experiences.html,200,no,Luxury Corporate Holiday Experiences | MME Worldwide,https://www.mmeink.com/events/seasonal-events,in next.config.ts,
+https://www.mmeink.com/index.html,200,no,Event Planning and Hospitality Services | MMEink New York,https://www.mmeink.com/,in next.config.ts,
+https://www.mmeink.com/meetings-and-events/av_staging.html,200,no,Audio Visual & Staging Event Services | MMEink NYC,https://www.mmeink.com/services/audio-visual,in next.config.ts,Old spelling
+https://www.mmeink.com/meetings-and-events/custom_fabrication.html,200,no,Custom Fabrication and Staging | MMEink NYC,https://www.mmeink.com/services/custom-fabrication,in next.config.ts,Old spelling
+https://www.mmeink.com/meetings-and-events/event_design.html,200,no,"Event Design, Decor and Planning | MMEink NYC",https://www.mmeink.com/services/design-decor,in next.config.ts,Old spelling
+https://www.mmeink.com/meetings-and-events/lighting.html,200,no,Event Lighting Services | MMEink NYC,https://www.mmeink.com/services/lighting,in next.config.ts,Old spelling
+https://www.mmeink.com/meetings-and-events/virtual-event-production.html,200,no,Virtual Event Production Company | MMEink NYC,https://www.mmeink.com/events/virtual-hybrid-events,in next.config.ts,
+https://www.mmeink.com/meetings_and_events.html,200,no,Meeting and Corporate Event Planning | MMEink New York,https://www.mmeink.com/events/corporate-events,in next.config.ts,Old spelling
+https://www.mmeink.com/gallery/gallery-bar-bat-mitzvah.html,200,yes,Bar & Bat Mitzvah Gallery | MMEink NYC,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/gallery/gallery-milestone-celebrations.html,200,yes,Milestone Celebration Gallery | MMEink NYC,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/gallery/gallery-private-events.html,200,yes,Private Events Gallery | MMEink NYC,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/gallery/gallery-sweet-16.html,200,yes,Sweet 16 Gallery | MMEink NYC,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/gallery/gallery-wedding.html,200,yes,Wedding Gallery | MMEink NYC,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/mitzvah-brochure.html,200,yes,,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/private-events.html,200,yes,"Social Event Planning, Design and Management | MMEink New York",https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/private-events/bar-and-bat-mitzvahs.html,200,yes,Bar & Bat Mitzvah Planning and Rentals | MMEink New York,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/private-events/milestone-celebrations.html,200,yes,Event and Party Planning in New York | MMEink,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/private-events/sweet-16s.html,200,yes,"Sweet 16 Party Planning, Music, and Rentals | MMEink New York",https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/private-events/weddings.html,200,yes,Wedding Planning in New York | MMEink,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/wedding-brochure.html,200,yes,,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/pdf/MitvahCandle.pdf,200,no,,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/pdf/MitvahFormality.pdf,200,no,,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/pdf/MitvahMontage.pdf,200,no,,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/private_events.html,200,no,"Social Event Planning, Design and Management | MMEink New York",https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/weddings.html,200,no,Wedding Planning in New York | MMEink,https://www.mmeink.com/events/social-events,hold for Social Events,"Only fits Social Events, which is hidden from search today. Turn on once that page is public"
+https://www.mmeink.com/engagement/multimedia-services.html,200,yes,"Website Design, Graphic Design | MMEink NYC",https://www.mmeink.com/services/printing,owner decision,"Old page sold web design, video and SEO. Only the branded graphics part is on the new site"
+https://www.mmeink.com/faqs/events.html,200,yes,Event Planning and Hospitality FAQs | MMEink NYC,https://www.mmeink.com/about/venues,owner decision,Ten long answers about downtown Manhattan events. Worth moving to the new site in full
+https://www.mmeink.com/gallery/gallery-catering.html,200,yes,Meetings & Events Gallery | MMEink NYC,https://www.mmeink.com/work,owner decision,Catering was sold through a partner. The new site has no catering page
+https://www.mmeink.com/hospitality.html,200,yes,Hospitality Services and Event Planning | MMEink NYC,https://www.mmeink.com/about/venues,owner decision,Old page sold catering and venue management to venue owners. Is this still offered?
+https://www.mmeink.com/hospitality/destination-management.html,200,yes,Destination Management Services | MMEink NYC,https://www.mmeink.com/services/logistics,owner decision,The new page covers event management but not destination management
+https://www.mmeink.com/hospitality/event-catering.html,200,yes,Event Catering & Dining Services | MMEink NYC,https://www.mmeink.com/contact,owner decision,Catering was sold through a partner. The new site has no catering page
+https://www.mmeink.com/hospitality/executive-chef.html,200,yes,Event Catering & Dining Services | MMEink NYC,https://www.mmeink.com/contact,owner decision,Catering was sold through a partner. The new site has no catering page
+https://www.mmeink.com/hospitality/pillars.html,200,yes,Pillars Event Space - Featured Event Venue NYC,https://www.mmeink.com/about/venues,owner decision,Pillars is not one of the venues on the new page. Is it still a partner?
+https://www.mmeink.com/hospitality/venue-management.html,200,yes,Venue Management Services | MMEink NYC,https://www.mmeink.com/about/venues,owner decision,Old page sold venue management to venue owners. Is this still offered?
+https://www.mmeink.com/mme-franchise-opportunities.html,200,yes,Event Company Franchise Opportunities | MMEink New York,,owner decision,No franchise page on the new site. Is this still offered?
+https://www.mmeink.com/summer-events/summer-catering.html,200,yes,Summer Event Catering & Barbeques | MMEink New York,https://www.mmeink.com/contact,owner decision,Catering was sold through a partner. The new site has no catering page
+https://www.mmeink.com/summer-events/summer-events.html,200,yes,"Summer Event Planning, Design and Rentals | MMEink New York",https://www.mmeink.com/events/corporate-events,owner decision,The new site never mentions summer events. A short summer section or page would be the right target
+https://www.mmeink.com/summer-events/summer-outings.html,200,yes,Summer Outings and Corporate Picnics | MMEink New York,https://www.mmeink.com/events/corporate-events,owner decision,The new site never mentions summer events. A short summer section or page would be the right target
+https://www.mmeink.com/summer-events/team-building.html,200,yes,Corporate Team Building Events | MMEink New York,https://www.mmeink.com/events/corporate-events,owner decision,Team building is not mentioned on the new site
+https://www.mmeink.com/blog,200,no,MMEink Blog - MMEink events and showcases,https://www.mmeink.com/work,owner decision,The new site has no blog. Best choice is to move the posts
+https://www.mmeink.com/blog/,200,no,MMEink Blog - MMEink events and showcases,https://www.mmeink.com/work,owner decision,The new site has no blog. Best choice is to move the posts
+https://www.mmeink.com/blog/2012/09/barack-obama-joins-jay-z-and-beyonce-for-fundraiser-at-4040-club-mmeink-set-the-stage/,not fetched,blog sitemap,,https://www.mmeink.com/events/galas,owner decision,Post about a gala or fundraiser
+https://www.mmeink.com/blog/2012/09/fashion-night-out-lord-taylor-was-a-huge-success/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2012/09/the-real-housewives-of-new-york-reunion-comes-to-the-museum-of-american-finance/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2012/10/att-unwrapped-comes-to-nyc-tonight-october-4-2012-at-the-rivington-hotel/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2012/10/buddy-media-salesforce-event/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2012/10/sweet-low-street-team-giveaway-contest/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2012/11/mmeink-rolls-out-its-media-booth-for-rolling-rock/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2012/12/google-holiday-event/,not fetched,blog sitemap,,https://www.mmeink.com/events/seasonal-events,owner decision,Holiday post
+https://www.mmeink.com/blog/2013/01/stella-mccartneys-window-party/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2013/02/salesforce-buddy-media-a-mmeink-experience/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2013/02/slam-dunk-for-adidas-at-footlockers-national-conference/,not fetched,blog sitemap,,https://www.mmeink.com/events/corporate-events,owner decision,Post about a conference or company meeting
+https://www.mmeink.com/blog/2013/03/samsung-partners-with-mmeink-for-its-spring-launch/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2013/03/sloan-kettering-2013-bunny-hop-at-fao-schwartz/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2013/05/287/,not fetched,blog sitemap,,,owner decision,Company news post with no matching page
+https://www.mmeink.com/blog/2013/07/doac-kick-starts-its-tour-with-mmeink/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2013/08/tommy-hilfiger-summer-outing/,not fetched,blog sitemap,,https://www.mmeink.com/events/corporate-events,owner decision,Summer outing post. The new site does not mention summer events
+https://www.mmeink.com/blog/2013/08/top-5-list-event-or-brand-activation/,not fetched,blog sitemap,,https://www.mmeink.com/events/brand-activations,owner decision,Post about brand activations
+https://www.mmeink.com/blog/2013/10/mmeink-celebrates-with-swiss-re-in-nyc/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2013/10/seo-leader-partnters-with-mmeink/,not fetched,blog sitemap,,,owner decision,Company news post with no matching page
+https://www.mmeink.com/blog/2013/11/super-bowl-48/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2013/12/lij-north-shore-hospital-partners-with-mmeink-a-record-fundraiser/,not fetched,blog sitemap,,https://www.mmeink.com/events/galas,owner decision,Post about a gala or fundraiser
+https://www.mmeink.com/blog/2013/12/mmeink-transforms-news-corp/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2013/12/simpson-thacher/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/01/the-right-answer/,not fetched,blog sitemap,,,owner decision,Company news post with no matching page
+https://www.mmeink.com/blog/2014/03/gazprom-at-the-plaze-hotel-with-mmeink/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/03/wall-streets-best-kept-secret/,not fetched,blog sitemap,,https://www.mmeink.com/about/venues,owner decision,Post about an event venue
+https://www.mmeink.com/blog/2014/05/mmeink-and-the-18th-annual-webby-awards/,not fetched,blog sitemap,,https://www.mmeink.com/events/galas,owner decision,Post about a gala or fundraiser
+https://www.mmeink.com/blog/2014/06/antwerp-world-diamond-centre-awdc-on-south-beach-and-in-the-hollywood-hills-with-mmeink/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/06/james-beard-the-vermillion-and-mmeink-partner/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/06/samsungs-hope-for-children-gala/,not fetched,blog sitemap,,https://www.mmeink.com/events/galas,owner decision,Post about a gala or fundraiser
+https://www.mmeink.com/blog/2014/06/the-dream-hotel-photoshoot/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/07/att-takes-to-new-york-cities-meat-packing-district/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/07/ocean-drive-swimsuit-2014-event-at-the-delano/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/08/holiday-party/,not fetched,blog sitemap,,https://www.mmeink.com/events/seasonal-events,owner decision,Holiday post
+https://www.mmeink.com/blog/2014/10/the-global-party-the-shelborne-grand-wyndam-south-beach/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/12/a-new-look-for-kaye-scholer-llp/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2014/12/triangle-walks-project/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2015/03/introducing-asics-quantum-360-2/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2015/03/us-foods-at-citi-field/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2015/04/awdc-in-nyc/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2015/04/mmeink-south/,not fetched,blog sitemap,,https://www.mmeink.com/about,owner decision,Company news about the South Florida office
+https://www.mmeink.com/blog/2015/04/new-yorks-premiere-rental-house/,not fetched,blog sitemap,,https://www.mmeink.com/services/rentals,owner decision,Post about rentals
+https://www.mmeink.com/blog/2015/05/up-front-with-mmeink/,not fetched,blog sitemap,,,owner decision,Company news post with no matching page
+https://www.mmeink.com/blog/2015/06/att-comes-to-nycs-standard-hotel/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2015/06/the-rustic-collection-is-here/,not fetched,blog sitemap,,https://www.mmeink.com/services/rentals,owner decision,Post about rentals
+https://www.mmeink.com/blog/2015/07/broad-street-ballroom-partners-with-mmeink/,not fetched,blog sitemap,,https://www.mmeink.com/about/venues,owner decision,Post about an event venue
+https://www.mmeink.com/blog/2015/07/la-fine-opens/,not fetched,blog sitemap,,,owner decision,Catering post. The new site has no catering page
+https://www.mmeink.com/blog/2015/08/coney-island-comes-to-nyc-law-firm-offices/,not fetched,blog sitemap,,https://www.mmeink.com/events/themed-events,owner decision,Post about a themed event
+https://www.mmeink.com/blog/2015/09/art-basel-miami-beach-2015/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2015/10/e-marketer-attention-2015-conference/,not fetched,blog sitemap,,https://www.mmeink.com/events/corporate-events,owner decision,Post about a conference or company meeting
+https://www.mmeink.com/blog/2015/10/event-rentals-and-decor-exclusively-at-mmeink/,not fetched,blog sitemap,,https://www.mmeink.com/services/rentals,owner decision,Post about rentals
+https://www.mmeink.com/blog/2015/10/get-ready-for-the-holidays-with-the-experts-in-the-event-industry/,not fetched,blog sitemap,,https://www.mmeink.com/events/seasonal-events,owner decision,Holiday post
+https://www.mmeink.com/blog/2015/10/treat-yourself-to-culinary-delights-with-our-off-premise-catering-hospitality-for-your-next-holiday-event-beware-drooling-may-occur/,not fetched,blog sitemap,,https://www.mmeink.com/events/seasonal-events,owner decision,Holiday post
+https://www.mmeink.com/blog/2016/02/a-hit-for-havas/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2016/03/2016-summer-event-planning-top-ten-list/,not fetched,blog sitemap,,https://www.mmeink.com/events/corporate-events,owner decision,Summer outing post. The new site does not mention summer events
+https://www.mmeink.com/blog/2016/07/corporate-wild-wild-west-themed-event/,not fetched,blog sitemap,,https://www.mmeink.com/events/themed-events,owner decision,Post about a themed event
+https://www.mmeink.com/blog/2016/07/top-5-themes-for-your-companys-holiday-party/,not fetched,blog sitemap,,https://www.mmeink.com/events/seasonal-events,owner decision,Holiday post
+https://www.mmeink.com/blog/2016/09/fis-town-hall/,not fetched,blog sitemap,,https://www.mmeink.com/events/corporate-events,owner decision,Post about a conference or company meeting
+https://www.mmeink.com/blog/2016/10/2016-virtuosity-conference/,not fetched,blog sitemap,,https://www.mmeink.com/events/corporate-events,owner decision,Post about a conference or company meeting
+https://www.mmeink.com/blog/2016/10/sulwhasoos-50-years-of-ginseng-event/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2016/11/emarketer-attention-2016-conference/,not fetched,blog sitemap,,https://www.mmeink.com/events/corporate-events,owner decision,Post about a conference or company meeting
+https://www.mmeink.com/blog/2016/11/fintech-2020-conference/,not fetched,blog sitemap,,https://www.mmeink.com/events/corporate-events,owner decision,Post about a conference or company meeting
+https://www.mmeink.com/blog/2016/12/kaye-scholers-last-boogie/,200,blog sitemap,Kaye Scholer's Last Boogie - MMEink Blog,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/2017/11/studio-museum-harlem-fundraising-gala/,200,blog sitemap,Studio Museum in Harlem Fundraising Gala - MMEink Blog,https://www.mmeink.com/events/galas,owner decision,Post about a gala or fundraiser
+https://www.mmeink.com/blog/2018/10/9-wedding-trends-for-2019/,200,blog sitemap,9 Wedding Trends for 2019 - MMEink Blog,https://www.mmeink.com/events/social-events,owner decision,Wedding post. Hold until Social Events is public
+https://www.mmeink.com/blog/2018/10/bam-gala-event-2018/,200,blog sitemap,BAM Gala Event | 2018 - MMEink Blog,https://www.mmeink.com/events/galas,owner decision,Post about a gala or fundraiser
+https://www.mmeink.com/blog/2018/10/brooklyn-cruise-terminal-event-space-pier-12/,200,blog sitemap,Brooklyn Cruise Terminal Event Space – Pier 12 - MMEink Blog,https://www.mmeink.com/about/venues,owner decision,Post about an event venue
+https://www.mmeink.com/blog/2018/10/landmark-on-the-park-a-unique-manhattan-event-venue/,200,blog sitemap,Landmark on the Park | A Unique Manhattan Event Venue - MMEink Blog,https://www.mmeink.com/about/venues,owner decision,Post about an event venue
+https://www.mmeink.com/blog/2018/10/museum-of-american-finance-event-venue/,200,blog sitemap,Museum of American Finance Event Venue - MMEink Blog,https://www.mmeink.com/about/venues,owner decision,Post about an event venue
+https://www.mmeink.com/blog/2018/10/punto-four-spaces-three-levels-endless-possibilities/,200,blog sitemap,Punto | Four Spaces. Three Levels. Endless Possibilities. - MMEink Blog,https://www.mmeink.com/about/venues,owner decision,Post about an event venue
+https://www.mmeink.com/blog/2018/10/punto-space-hosts-johnnie-walkers-release-of-their-game-of-thrones-inspired-whiskey-white-walker/,200,blog sitemap,"Punto Space Hosts Johnnie Walker’s Release of Their Game of Thrones Inspired Whiskey, White Walker - MMEink Blog",https://www.mmeink.com/about/venues,owner decision,Post about an event venue
+https://www.mmeink.com/blog/2018/11/team-ultra-returns-to-landmark-on-the-park/,200,blog sitemap,Team Ultra Returns to Landmark on the Park - MMEink Blog,https://www.mmeink.com/about/venues,owner decision,Post about an event venue
+https://www.mmeink.com/blog/author/joe_t/,200,no,"Joe_T, Author at MMEink Blog",https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/author/joe_t/page/2/,200,no,"Joe_T, Author at MMEink Blog - Page 2 of 8",https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/blog/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Old blog index copy
+https://www.mmeink.com/blog/category/branded-campaigns/,200,no,Branded Campaigns Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/corporate/,200,no,Corporate Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/destination-management/,200,no,Destination Management Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/event-production/,200,no,Event Production Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/holiday-party/,200,no,Holiday Party Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/hospitality/,200,no,Hospitality Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/interactive-technology/,200,no,Interactive Technology Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/networking-event/,200,no,Networking Event Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/product-launch/,200,no,Product Launch Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/promotional-events/,200,no,Promotional Events Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/props/,200,no,Props Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/street-level-marketing/,200,no,Street Level marketing Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/uncategorized/,200,no,Uncategorized Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/category/weddings/,200,no,Weddings Archives - MMEink Blog,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/clients/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Standing page on the old blog
+https://www.mmeink.com/blog/contact-us/,not fetched,blog sitemap,,https://www.mmeink.com/contact,owner decision,Standing page on the old blog
+https://www.mmeink.com/blog/page/2/,200,no,MMEink Blog - Page 2 of 8 - MMEink events and showcases,https://www.mmeink.com/work,owner decision,Blog archive page. Follows the decision on the blog
+https://www.mmeink.com/blog/sample-page/,not fetched,blog sitemap,,,owner decision,WordPress sample page. Let it 404
+https://www.mmeink.com/blog/services/,not fetched,blog sitemap,,https://www.mmeink.com/services,owner decision,Standing page on the old blog
+https://www.mmeink.com/blog/swiss-re-2/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/blog/swiss-re/,not fetched,blog sitemap,,https://www.mmeink.com/work,owner decision,Post about one client event
+https://www.mmeink.com/hospitality/event_catering.html,200,no,Event Catering & Dining Services | MMEink NYC,https://www.mmeink.com/contact,owner decision,Catering was sold through a partner. The new site has no catering page
+https://www.mmeink.com/outdoor-events.html,200,no,,https://www.mmeink.com/events/corporate-events,owner decision,Flip book only. No outdoor events page on the new site
+https://www.mmeink.com/pdf/pillars-floor-plan.pdf,200,no,,https://www.mmeink.com/about/venues,owner decision,Pillars is not one of the venues on the new page
+https://www.mmeink.com/privacy-policy.html,200,no,Privacy Policy | MMEink NYC,,owner decision,"The new site has no privacy policy. Publish one, then redirect here to it"
+https://www.mmeink.com/terms-condition.html,200,no,Terms & Condition | MMEink NYC,,owner decision,"The new site has no terms page. Publish one, then redirect here to it"
+https://www.mmeink.com/,200,yes,Event Planning and Hospitality Services | MMEink New York,https://www.mmeink.com/,no redirect needed,"Same address on both sites, nothing to redirect"
+https://www.mmeink.com/48wall-brochure.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/about-48wall.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/bar-bat-mitzvahs.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/blog/page.xml,200,no,,,no redirect needed,Old blog sitemap file
+https://www.mmeink.com/blog/post.xml,200,no,,,no redirect needed,Old blog sitemap file
+https://www.mmeink.com/blog/site.xml,200,no,,,no redirect needed,Old blog sitemap file
+https://www.mmeink.com/blog/sitemap.xml,200,no,,,no redirect needed,Old blog sitemap file
+https://www.mmeink.com/blog/sitemap_index.xml,200,no,MMEink Blog - MMEink events and showcases,,no redirect needed,Old blog sitemap file
+https://www.mmeink.com/blog/sitemap_index.xml/page/2/,404,no,Page not found - MMEink Blog,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/blog/taxonomy_category.xml,200,no,,,no redirect needed,Old blog sitemap file
+https://www.mmeink.com/blog/taxonomy_ngg_tag.xml,200,no,,,no redirect needed,Old blog sitemap file
+https://www.mmeink.com/blog/wp-sitemap.xml,404,no,Page not found - MMEink Blog,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/conferences.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/corporate-gallery.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/event-video.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/events-corporate.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/events-fashion-shows.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/events-floorplans.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/events-non-profit.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/events-private.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/gallery/holiday-decor-services.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/img/gallery/customFab19-5jpg,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/mitzvah-gallery.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/our-location.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/our-vendors.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/photo-galleries.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/rules-regulations.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/services-catering.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/services-production.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/services-rentals.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/services.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site
+https://www.mmeink.com/wedding-gallery.html,404,no,404 Page Not Found | MMEink NYC,,no redirect needed,Already a 404 on the old site

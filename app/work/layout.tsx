@@ -3,9 +3,9 @@ import { buildMetadata } from "@/lib/seo";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Our Work | Event Production Portfolio | MME Worldwide",
+  title: "Event Production Portfolio & Photos | MME Worldwide",
   description:
-    "A portfolio of events produced by MME Worldwide, spanning brand activations, product launches, conferences, galas, trade shows, and immersive brand environments for leading brands and agencies.",
+    "Photos of events produced by MME Worldwide: brand activations, product launches, conferences, galas, trade shows, and themed and holiday events.",
   path: "/work",
   keywords: [
     "event production portfolio",

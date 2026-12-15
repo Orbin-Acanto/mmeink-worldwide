@@ -9,8 +9,9 @@ import { DesignAndDecorFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Creative Event Design & Décor | MME Worldwide",
-  description: "Creative event design and décor. Event design, creative direction, custom décor, floral, lounge environments, tablescapes, draping, and immersive installations from mood board through final styling.",
+  title: "Event Design & Decor Company NYC | MME Worldwide",
+  description:
+    "Event design company in New York. Concept, custom décor, florals, lounge furniture, tablescapes, and draping, from the first mood board to final styling.",
   path: "/services/design-decor",
   keywords: [
       "event design company",

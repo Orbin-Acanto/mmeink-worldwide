@@ -36,11 +36,7 @@ export default function DigitalBrochurePage() {
 
         <div className="relative flex h-full items-center justify-center pt-28">
           <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-            >
+            <div className="animate-hero-rise">
               <span className="inline-block bg-purple px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-white sm:text-sm">
                 {brochure.eyebrow}
               </span>
@@ -59,7 +55,7 @@ export default function DigitalBrochurePage() {
               <p className="mx-auto mt-7 max-w-xl text-sm font-light leading-relaxed text-white/90 drop-shadow-lg sm:text-base md:text-lg">
                 {brochure.description}
               </p>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>

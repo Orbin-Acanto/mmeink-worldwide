@@ -27,6 +27,7 @@ export default function MusicalEntertainmentServicePage() {
       <WorkHero
         videoSrc="/services/musical-entertainment/hero/hero-video.mp4"
         posterSrc="/services/musical-entertainment/hero/hero-video-poster.jpg"
+        kicker="Live Bands & DJs for Events"
         title="Set the Tone."
         highlightedWord="Create the Moment."
         stackHeadline
@@ -72,7 +73,7 @@ export default function MusicalEntertainmentServicePage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={MusicalEntertainmentFAQ} />
+      <FAQ title="Live Music Questions" faqs={MusicalEntertainmentFAQ} />
     </div>
   );
 }

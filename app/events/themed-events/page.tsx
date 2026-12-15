@@ -20,10 +20,13 @@ export default function EventThemedEventsPage() {
       <EventTypeHero
         image="/events/themed-events/hero/hero-02.jpg"
         focus="90% center"
-        title="Themed Events"
+        title="Themed & Immersive Events"
         subtitle="One concept, carried through every detail"
       />
-      <WhatWeDoSection offerings={ThemedEventsEventTypeOfferings} />
+      <WhatWeDoSection
+        offerings={ThemedEventsEventTypeOfferings}
+        intro="MME Worldwide designs and builds themed and immersive events in New York. One concept runs through the entrance, the rooms, the food carts, and the photo moments."
+      />
       {/* <CaseStudiesSection caseStudies={ThemedEventsCaseStudiesData} /> */}
       <ImageGallerySection
         title="Themed Events"
@@ -41,7 +44,7 @@ export default function EventThemedEventsPage() {
         }}
       />
 
-      <FAQ faqs={ThemedEventsFAQ} />
+      <FAQ title="Themed Event Questions" faqs={ThemedEventsFAQ} />
     </div>
   );
 }

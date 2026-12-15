@@ -89,7 +89,7 @@ export default function AdditionalExperiences({
                   alt={projects[currentIndex].title}
                   fill
                   className="object-cover"
-                  priority
+                  sizes="100vw"
                 />
                 <div className="absolute inset-0 bg-linear-to-r from-black/70 via-black/40 to-black/70" />
               </div>

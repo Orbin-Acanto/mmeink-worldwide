@@ -1,10 +1,10 @@
 # MME Worldwide
 
-> MME Worldwide (also known as MMEink and MME Ink Worldwide) is a full service
-> event production and experiential marketing agency. Founded in 1995, with
-> offices in New York City, Long Island, and Miami, MME partners with brands and
-> agencies to design, fabricate, and produce live brand experiences under one
-> production partner.
+> MME Worldwide (also known as MMEink and MME Ink Worldwide) is an event
+> production company and experiential marketing agency in New York. Founded in
+> 1995, with offices in New York City, Long Island, and Miami, MME partners with
+> brands and agencies to design, fabricate, and produce live brand experiences
+> under one production partner.
 
 Contact: 1-877-885-0705 | info@mmeink.com
 Headquarters: 140 Florida St, Farmingdale, NY 11735
@@ -34,14 +34,45 @@ execution, and strike. Clients can engage a single service or the full stack.
 
 ## Event types produced
 
-- [Brand Activations](https://www.mmeink.com/events/brand-activations)
-- [Product Launches](https://www.mmeink.com/events/product-launches)
-- [Exhibitions & Trade Shows](https://www.mmeink.com/events/exhibits-trade-shows)
-- [Galas](https://www.mmeink.com/events/galas)
-- [Corporate Events and Conferences](https://www.mmeink.com/events/corporate-events)
-- [Themed Events](https://www.mmeink.com/events/themed-events)
-- [Seasonal Events](https://www.mmeink.com/events/seasonal-events)
-- [Virtual and Hybrid Events](https://www.mmeink.com/events/virtual-hybrid-events)
+- [Brand Activations](https://www.mmeink.com/events/brand-activations): Experiential marketing, pop ups, installations, and live brand experiences.
+- [Product Launches](https://www.mmeink.com/events/product-launches): Product reveals, media and influencer previews, and launch activations.
+- [Exhibitions & Trade Shows](https://www.mmeink.com/events/exhibits-trade-shows): Trade show booth design, fabrication, shipping, and installation, plus exhibitions and showrooms.
+- [Galas](https://www.mmeink.com/events/galas): Black tie dinners, nonprofit benefits, and award nights.
+- [Corporate Events and Conferences](https://www.mmeink.com/events/corporate-events): Conferences, meetings, summits, and company parties, planned and produced.
+- [Themed Events](https://www.mmeink.com/events/themed-events): Themed and immersive events with custom scenery, props, and lighting.
+- [Seasonal Events](https://www.mmeink.com/events/seasonal-events): Corporate holiday parties, winter installations, and seasonal activations.
+- [Virtual and Hybrid Events](https://www.mmeink.com/events/virtual-hybrid-events): Live streaming, virtual conferences, and hybrid events.
+
+## Event venue partners
+
+MME is a production partner for these venues, listed at
+[Event Venues](https://www.mmeink.com/about/venues):
+
+- Lower Manhattan: 48 Wall Street, 30 Wall Street, One Hanover, FiDi Mezzanine, 60 Pine
+- Midtown Manhattan: The Loft, Corporate Conference Center, Studios
+- Long Island: Artistry
+- Hudson Valley: The 1912, Poughkeepsie
+- Miami: Midtown Veranda
+
+## Common questions
+
+**What does an event production company do?** An event production company turns an
+event plan into the real thing. It handles design, staging, lighting, sound,
+video, fabrication, rentals, crew, and the run of show, then takes everything
+down. MME Worldwide offers all of these under one roof.
+
+**What affects the cost of event production?** Scope affects the cost more than
+anything else: guest count, venue, event length, staging and AV, custom builds,
+entertainment, and crew hours. Send the date, venue, and brief, and MME will
+reply with a line item budget.
+
+**How far in advance should I book?** Allow 3 to 6 months for a gala or a major
+event, 8 to 12 weeks for a conference, 10 to 16 weeks for a custom trade show
+booth, and 4 to 6 weeks for a virtual or hybrid event.
+
+**Can I hire MME for one service only?** Yes. You can book a single service, such
+as printing, lighting, or furniture rental, or have one team handle the whole
+event.
 
 ## Selected clients
 
@@ -59,6 +90,7 @@ Sweet'N Low, OpenText, Skullcandy, Tommy Hilfiger, Swiss Re, Havas Media.
 - [Event types](https://www.mmeink.com/events)
 - [Portfolio](https://www.mmeink.com/work)
 - [About](https://www.mmeink.com/about)
+- [Event venues](https://www.mmeink.com/about/venues)
 - [Sizzle reel](https://www.mmeink.com/about/sizzle-reel)
 - [Digital brochure](https://www.mmeink.com/about/brochure)
 - [Contact and proposal request](https://www.mmeink.com/contact)

@@ -25,7 +25,7 @@ export default function PropsServicePage() {
       <EventTypeHero
         image="/services/props/hero/hero.jpg"
         video="/services/props/hero/hero-video.mp4"
-        title="Props"
+        title="Event Prop Rentals"
         subtitle="Event props and scenic elements that transform a space into an experience"
       />
 
@@ -56,7 +56,7 @@ export default function PropsServicePage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={PropsFAQ} />
+      <FAQ title="Event Prop Rental Questions" faqs={PropsFAQ} />
     </div>
   );
 }

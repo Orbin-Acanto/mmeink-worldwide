@@ -25,7 +25,7 @@ export default function DesignDecorServicePage() {
       <WorkHero
         videoSrc="/services/design-decor/hero/hero-video.mp4"
         posterSrc="/services/design-decor/hero/hero-video-poster.jpg"
-        title="Design"
+        title="Event Design"
         highlightedWord="& Decor"
         subtitle="Creative design and décor that transforms spaces into immersive environments"
       />
@@ -56,7 +56,7 @@ export default function DesignDecorServicePage() {
         }}
       />
 
-      <FAQ faqs={DesignAndDecorFAQ} />
+      <FAQ title="Event Design Questions" faqs={DesignAndDecorFAQ} />
     </div>
   );
 }

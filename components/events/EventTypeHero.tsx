@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import HeroVideo from "@/components/media/HeroVideo";
 
 interface EventTypeHeroProps {
   image: string;
@@ -27,18 +28,14 @@ export default function EventTypeHero({
           src={image}
           alt={title}
           fill
-          priority
+          preload
           sizes="100vw"
           className="object-cover"
           style={{ objectPosition: focus }}
         />
         {video && (
-          <video
+          <HeroVideo
             src={video}
-            autoPlay
-            muted
-            loop
-            playsInline
             aria-hidden
             className="absolute inset-0 h-full w-full object-cover"
           />
@@ -48,12 +45,8 @@ export default function EventTypeHero({
 
       <div className="relative h-full flex items-center justify-center mt-18">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 md:px-12 lg:px-16 w-full text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-6 [text-shadow:0_4px_12px_rgb(0_0_0_/80%),0_2px_4px_rgb(0_0_0_/60%)]">
+          <div className="animate-hero-rise">
+            <h1 className="text-balance text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-6 [text-shadow:0_4px_12px_rgb(0_0_0_/80%),0_2px_4px_rgb(0_0_0_/60%)]">
               {title}
             </h1>
 
@@ -62,7 +55,7 @@ export default function EventTypeHero({
                 {subtitle}
               </p>
             )}
-          </motion.div>
+          </div>
         </div>
       </div>
 

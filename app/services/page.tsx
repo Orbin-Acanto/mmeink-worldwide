@@ -7,6 +7,7 @@ import { faqs, services, servicesFeaturedProjects } from "@/data";
 import AdditionalExperiences from "@/components/services/AdditionalExperiences";
 import WhyChooseUs from "@/components/services/WhyChooseUs";
 import FAQ from "@/components/FAQ";
+import { FaqJsonLd } from "@/components/seo/JsonLd";
 
 export default function ServicePage() {
   return (
@@ -14,9 +15,9 @@ export default function ServicePage() {
       <WorkHero
         videoSrc="/services/hero/hero-video.mp4"
         posterSrc="/services/hero/hero-video-poster.jpg"
-        title="Exceptional"
+        title="Event Production"
         highlightedWord="Services"
-        subtitle="Crafted with precision, delivered with passion"
+        subtitle="Thirteen services from one New York team, from custom fabrication and printing to audio visual, lighting, staging, and entertainment"
       />
       <WhyChooseUs />
       <ServicesOverviewSection
@@ -41,7 +42,8 @@ export default function ServicePage() {
         subtitle="A showcase of our most memorable events and experiences"
         autoPlayInterval={4000}
       />
-      <FAQ faqs={faqs} />
+      <FaqJsonLd faqs={faqs} />
+      <FAQ title="Event Production Service Questions" faqs={faqs} />
     </div>
   );
 }

@@ -9,8 +9,9 @@ import { AudioVisualFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Audio Visual & Event Technology Production | MME Worldwide",
-  description: "Corporate audio visual production and event technology. Sound systems, LED video walls, projection, presentation technology, live streaming, show calling, and on site engineering for conferences and launches.",
+  title: "AV Equipment & LED Video Wall Rental NYC | MME Worldwide",
+  description:
+    "Audio visual rental in NYC for corporate events: LED video walls, projection, sound systems, microphones, and live streaming, with technicians on site.",
   path: "/services/audio-visual",
   keywords: [
       "audio visual production",

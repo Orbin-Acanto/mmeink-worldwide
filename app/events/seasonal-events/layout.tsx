@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { SeasonalEventsFAQ } from "@/data";
+import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from "@/components/seo/JsonLd";
+import { SeasonalEventsFAQ, SeasonalEventsEventTypeOfferings } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Holiday & Seasonal Event Production | MME Worldwide",
-  description: "Holiday and seasonal event production. Seasonal décor, entertainment, and catering coordination, with reusable assets built for clients who run the same celebration every year.",
+  title: "Corporate Holiday Party Production NYC | MME Worldwide",
+  description:
+    "Corporate holiday party production in New York. Custom décor, winter sets, entertainment, and lighting, with builds that can be stored and used again.",
   path: "/events/seasonal-events",
   keywords: [
     "holiday party production",
@@ -26,6 +27,12 @@ export default function EventSeasonalEventsPageLayout({
 }>) {
   return (
     <>
+      <ServiceJsonLd
+        name="Corporate Holiday Party and Seasonal Event Production"
+        description={metadata.description as string}
+        path="/events/seasonal-events"
+        capabilities={SeasonalEventsEventTypeOfferings.map((offering) => offering.headline)}
+      />
       <FaqJsonLd faqs={SeasonalEventsFAQ} />
       <BreadcrumbJsonLd
         items={[

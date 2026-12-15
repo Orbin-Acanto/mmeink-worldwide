@@ -19,10 +19,13 @@ export default function EventVirtualHybridPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/virtual-hybrid-events/hero/hero.jpg"
-        title="Virtual & Hybrid Event"
+        title="Hybrid & Virtual Events"
         subtitle="Create lasting connections through memorable virtual experiences"
       />
-      <WhatWeDoSection offerings={VirtualHyrbidEventTypeOfferings} />
+      <WhatWeDoSection
+        offerings={VirtualHyrbidEventTypeOfferings}
+        intro="MME Worldwide produces hybrid and virtual events, with cameras, live streaming, sound, lighting, and staging run by one crew."
+      />
       <CaseStudiesSection caseStudies={VirtualHyrbidCaseStudiesData} />
       <ImageGallerySection
         title="Virtual & Hybrid Events"
@@ -40,7 +43,7 @@ export default function EventVirtualHybridPage() {
         }}
       />
 
-      <FAQ faqs={VirtualHyrbidfaqs} />
+      <FAQ title="Hybrid Event Questions" faqs={VirtualHyrbidfaqs} />
     </div>
   );
 }

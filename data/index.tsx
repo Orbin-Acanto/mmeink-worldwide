@@ -773,7 +773,7 @@ export const aboutHero = {
   titleHighlight: "Exceptional Experiences",
   titleTail: "for the World's Leading Brands",
   subtitle:
-    "Transforming Bold Visions into Iconic Experiences—Driven by Creativity, Expertise and Three Decades of Excellence.",
+    "Transforming Bold Visions into Iconic Experiences, Driven by Creativity, Expertise and Three Decades of Excellence.",
 };
 
 /* ------------------------------------------------------------------ */
@@ -1140,6 +1140,116 @@ export const faqs = [
   },
 ];
 
+export const homeFaqs = [
+  {
+    question: "What does an event production company do?",
+    answer:
+      "An event production company turns an event plan into the real thing. It handles design, staging, lighting, sound, video, fabrication, rentals, crew, and the run of show, then takes everything down. MME Worldwide offers all of these under one roof.",
+  },
+  {
+    question: "What affects the cost of event production?",
+    answer:
+      "Scope affects the cost more than anything else: guest count, venue, event length, staging and AV, custom builds, entertainment, and crew hours. Using existing inventory and starting early both help keep it down. Send us your date, venue, and brief and we will reply with a line item budget.",
+  },
+  {
+    question: "What is the difference between event planning and event production?",
+    answer:
+      "Event planning covers the schedule, budget, venue, vendors, and guest details. Event production covers what is built and run on the day: staging, lighting, sound, video, décor, and crew. MME Worldwide does both.",
+  },
+  {
+    question: "Where does MME Worldwide produce events?",
+    answer:
+      "MME Worldwide is based in New York and produces events in New York City, Long Island, Miami, New Jersey, and Connecticut, as well as nationwide and worldwide.",
+  },
+  {
+    question: "Can I hire MME Worldwide for one service only?",
+    answer:
+      "Yes. You can book a single service, such as printing, lighting, or furniture rental, or have one team handle the whole event.",
+  },
+];
+
+export const eventsFaqs = [
+  {
+    question: "What types of events does MME Worldwide produce?",
+    answer:
+      "MME Worldwide produces brand activations, product launches, trade shows and exhibitions, corporate events and conferences, galas, themed events, holiday and seasonal events, and virtual and hybrid events.",
+  },
+  {
+    question: "How far in advance should I book an event production company?",
+    answer:
+      "Allow 3 to 6 months for a gala or a major event, 8 to 12 weeks for a conference, 10 to 16 weeks for a custom trade show booth, and 4 to 6 weeks for a virtual or hybrid event. For a December holiday party, start in late summer. Shorter timelines are often possible, so ask.",
+  },
+  {
+    question: "Does MME Worldwide plan events or only produce them?",
+    answer:
+      "Both. We can plan the event with you from the first site visit, or step in as the production team for an event that is already planned.",
+  },
+  {
+    question: "Who runs the event on the day?",
+    answer:
+      "An MME event manager runs it on site with our crew. They call the show, manage the vendors, and supervise the load in and load out, so you have one person to speak to.",
+  },
+  {
+    question: "Do you produce events outside New York City?",
+    answer:
+      "Yes. We produce events on Long Island, in Miami, and nationwide. Our team travels, and builds can be shipped from one city to the next.",
+  },
+];
+
+export const aboutFaqs = [
+  {
+    question: "Is MMEink the same company as MME Worldwide?",
+    answer:
+      "Yes. MMEink, MME Ink, and MME Worldwide are the same company, an event production and experiential marketing agency founded in 1995.",
+  },
+  {
+    question: "Who founded MME Worldwide?",
+    answer:
+      "Denise Tardi founded MME Worldwide in 1995. She is the owner and president.",
+  },
+  {
+    question: "Where is MME Worldwide located?",
+    answer:
+      "MME Worldwide is headquartered at 140 Florida St, Farmingdale, NY 11735, on Long Island, and works across New York City, South Florida, and other markets.",
+  },
+];
+
+export const contactFaqs = [
+  {
+    question: "What should I send to get an event production quote?",
+    answer:
+      "Send the date, the venue, and the brief. A guest count and any floor plans or reference images help too. We will come back with an approach, a realistic budget, and the team who would run it.",
+  },
+  {
+    question: "How soon will MME Worldwide reply?",
+    answer:
+      "We reply within 24 hours. If your date is close, call 1-877-885-0705.",
+  },
+  {
+    question: "Can you take on an event at short notice?",
+    answer:
+      "Often, yes. It depends on the scope and what is available on your date, so tell us the deadline first and we will tell you honestly what fits.",
+  },
+];
+
+export const venuesFaqs = [
+  {
+    question: "Which event venues does MME Worldwide work with in New York City?",
+    answer:
+      "Our New York City venue partners are 48 Wall Street, 30 Wall Street, One Hanover, FiDi Mezzanine, and 60 Pine in Lower Manhattan, and The Loft, the Corporate Conference Center, and Studios in Midtown.",
+  },
+  {
+    question: "Does MME Worldwide have venues outside New York City?",
+    answer:
+      "Yes. Our partners include Artistry on Long Island, The 1912 in Poughkeepsie in the Hudson Valley, and Midtown Veranda, an open air rooftop in Miami.",
+  },
+  {
+    question: "What does venue production include?",
+    answer:
+      "It includes event logistics, AV, lighting, and staging. From load in through strike, our team coordinates the crew, the equipment, and the technical details.",
+  },
+];
+
 export const testimonials = [
   {
     id: "1",
@@ -1428,6 +1538,11 @@ export const ProductLaunchesImageGallery: GalleryImage[] = [
 
 export const ProductLaunchesFaqs = [
   {
+    question: "What are some good product launch event ideas?",
+    answer:
+      "A staged reveal, a hands on demo area, a press and influencer preview, and a branded pop up are four formats that work well. For an Adidas launch, MME combined illuminated product displays, branded courts, and interactive stations in one space.",
+  },
+  {
     question: "What types of product launches do you produce?",
     answer:
       "We produce product launches across technology, consumer goods, beauty, lifestyle, and corporate sectors, delivering experiences tailored to each brand and audience.",
@@ -1691,6 +1806,11 @@ export const ExhibitsTradeShowsImageGallery: GalleryImage[] = [
 ];
 
 export const ExhibitsTradeShowsFaqs = [
+  {
+    question: "Do you design and build trade show booths in New York?",
+    answer:
+      "Yes. MME Worldwide designs, engineers, and builds trade show booths in New York, then ships and installs them at shows across the country. We build island, peninsula, and inline booths.",
+  },
   {
     question: "What does MME Worldwide handle on an exhibit or an exhibition?",
     answer:
@@ -2044,6 +2164,21 @@ export const BrandActivationImageGallery: GalleryImage[] = [
 
 export const BrandActivationfaqs = [
   {
+    question: "What does an experiential marketing agency do?",
+    answer:
+      "An experiential marketing agency creates live experiences that let people see, touch, and use a brand, such as pop ups, demos, and interactive installations. MME designs the idea, fabricates it in house, and runs it on site.",
+  },
+  {
+    question: "What are some brand activation examples?",
+    answer:
+      "Examples from our work include a Persol pop up kiosk on the Brooklyn waterfront, an outdoor tasting bar for Clase Azul, and an illuminated arch installation for Skullcandy.",
+  },
+  {
+    question: "Do you design and build pop up shops in NYC?",
+    answer:
+      "Yes. We design, fabricate, and install pop up shops and retail activations in New York City, including counters, displays, signage, and lighting.",
+  },
+  {
     question: "What is a brand activation?",
     answer:
       "A brand activation is an experiential marketing initiative designed to engage audiences, build emotional connections, and bring your brand to life through immersive, interactive experiences.",
@@ -2294,6 +2429,11 @@ export const GalasImageGallery: GalleryImage[] = [
 
 export const Galasfaqs = [
   {
+    question: "What does a gala production company do?",
+    answer:
+      "A gala production company designs the evening and runs it: décor, lighting, sound, stage, entertainment, and the run of show. MME produces black tie dinners, nonprofit benefits, and award nights, and stays on site through breakdown.",
+  },
+  {
     question: "What types of galas do you produce?",
     answer:
       "We produce private, corporate, and nonprofit galas including black tie dinners, fundraising events, award ceremonies, and formal celebrations.",
@@ -2466,6 +2606,11 @@ export const VirtualHyrbidImageGallery: GalleryImage[] = [
 ];
 
 export const VirtualHyrbidfaqs = [
+  {
+    question: "What does a hybrid event production company do?",
+    answer:
+      "A hybrid event production company runs one event for two audiences, the guests in the room and the people watching online. MME handles the cameras, streaming, sound, lighting, and staging, plus live Q&A and polls for the remote audience.",
+  },
   {
     question: "What is the difference between virtual and hybrid events?",
     answer:
@@ -2711,6 +2856,11 @@ export const ConferenceImageGallery: GalleryImage[] = [
 
 export const ConferenceEventFAQ = [
   {
+    question: "What does a corporate event production company do?",
+    answer:
+      "A corporate event production company handles the creative and technical side of a business event: staging, audio visual, lighting, signage, schedule, and crew. MME also offers planning and on site management, so one team carries the event from brief to breakdown.",
+  },
+  {
     question: "What types of conferences do you support?",
     answer:
       "We support corporate conferences, executive meetings, annual summits, panel discussions, and multi day events across a wide range of industries.",
@@ -2950,6 +3100,16 @@ export const AudioVisualImageGallery = [
 ];
 
 export const AudioVisualFAQ = [
+  {
+    question: "Can I rent an LED video wall in NYC?",
+    answer:
+      "Yes. MME Worldwide rents LED video walls for events in New York City, along with projection, sound systems, and wireless microphones. We plan the wall around your venue and audience size, then our technicians install it, run it, and take it down.",
+  },
+  {
+    question: "What affects the cost of an LED wall rental?",
+    answer:
+      "The size of the wall, the number of days, the venue's load in and power, and whether you need technicians and content playback. Send us the date, the venue, and the stage layout and we will price it as its own line item.",
+  },
   {
     question: "What audio visual services do you provide?",
     answer:
@@ -3245,6 +3405,16 @@ export const CustomFabricationImageGallery: GalleryImage[] = [
 ];
 
 export const CustomFabricationFAQ = [
+  {
+    question: "Do you fabricate custom props in NYC?",
+    answer:
+      "Yes. Our shop builds custom props, scenic pieces, dimensional letters, branded bars, and kiosks for events in New York. Our print team can finish them with your artwork.",
+  },
+  {
+    question: "What is event fabrication?",
+    answer:
+      "Event fabrication is the design and building of physical pieces made for an event, such as stages, booths, bars, props, and photo moments. It differs from renting because each piece is made to your size, brand, and venue.",
+  },
   {
     question: "What does MMEink offer in custom fabrication?",
     answer:
@@ -3558,6 +3728,16 @@ export const RentalImageGallery = [
 
 export const RentalFAQ = [
   {
+    question: "Do you rent event furniture in NYC?",
+    answer:
+      "Yes. We rent lounge furniture, sofas, chairs, bars, bar stools, cocktail tables, and dining tables for events in New York City. Linens, red carpets, stanchions, and backdrops can go on the same order.",
+  },
+  {
+    question: "Do you rent casino tables and games?",
+    answer:
+      "Yes. We rent casino tables, roulette wheels, poker setups, arcade games, and giant lawn games. Professional dealers can be added for a full casino night.",
+  },
+  {
     question: "What types of equipment do you offer for rent?",
     answer:
       "We offer a wide range of professional event rentals including audio systems, lighting, LED video walls, staging, truss and rigging, DJ equipment, and live streaming solutions.",
@@ -3870,6 +4050,16 @@ export const DesignDecorImageGallery = [
 
 export const DesignAndDecorFAQ = [
   {
+    question: "What does an event design company do?",
+    answer:
+      "An event design company decides how an event will look and feel, then makes it happen. MME covers the concept, mood boards, furniture, florals, lighting, draping, and installation, so one team carries the idea into the room.",
+  },
+  {
+    question: "How is event design different from event planning?",
+    answer:
+      "Event design covers the look of the space. Event planning covers the schedule, budget, vendors, and guest logistics. MME does both, and you can hire us for one or the other.",
+  },
+  {
     question: "What does your design and décor service include?",
     answer:
       "Our design and décor services include concept development, space styling, furniture selection, lighting design, floral accents, and cohesive visual theming tailored to your event.",
@@ -4059,6 +4249,11 @@ export const LogisticsImageGallery = [
 ];
 
 export const LogisticsFAQ = [
+  {
+    question: "What does an event management company do?",
+    answer:
+      "An event management company runs the whole event: the schedule, budget, venue, vendors, permits, floor plan, and crew. At MME one event manager owns that plan from the first site visit to the final load out.",
+  },
   {
     question: "What does your logistics service include?",
     answer:
@@ -4345,6 +4540,16 @@ export const PrintingImageGallery: GalleryImage[] = [
 
 export const PrintingFAQ = [
   {
+    question: "Do you print step and repeat backdrops in NYC?",
+    answer:
+      "Yes. MME Worldwide prints step and repeat backdrops for events in New York City, then delivers and installs them at the venue. Our crew can also take them down when the event ends.",
+  },
+  {
+    question: "What is a step and repeat?",
+    answer:
+      "A step and repeat is a printed backdrop with logos repeated in a pattern, so every photo taken in front of it shows the brand. You will see them at red carpets, galas, press events, and sponsor entrances.",
+  },
+  {
     question: "What printing services do you offer in house?",
     answer:
       "We produce large format graphics, vinyl wraps, step and repeat backdrops, banners, rigid signage, fabric prints, and floor and window graphics, all printed and finished in our own facility.",
@@ -4531,6 +4736,16 @@ export const LightingImageGallery: GalleryImage[] = [
 
 export const LightingFAQ = [
   {
+    question: "What does an event lighting company do?",
+    answer:
+      "An event lighting company plans how a room is lit, supplies the fixtures, and runs them during the event. At MME that means a lighting plot and cue list, installation, programming, a technician on site, and strike.",
+  },
+  {
+    question: "Do you rent uplighting in NYC?",
+    answer:
+      "Yes. We rent uplighting, moving lights, LED fixtures, and stage lighting for events in New York City. Our crew delivers, places, and programs the fixtures, and the color can be set to match your brand.",
+  },
+  {
     question: "Do you provide lighting design or just equipment?",
     answer:
       "Both. Our designers develop a full lighting plot and cue list tailored to your venue and programme, then our crew installs, programmes, and operates it on site.",
@@ -4688,6 +4903,16 @@ export const StagingImageGallery: GalleryImage[] = [
 ];
 
 export const StagingFAQ = [
+  {
+    question: "Can I rent a stage in NYC?",
+    answer:
+      "Yes. MME Worldwide rents stages in New York City, from a single riser to multi level stages and runways. Our crew handles delivery, installation, ramps, railings, and strike.",
+  },
+  {
+    question: "What affects stage rental cost?",
+    answer:
+      "Size, height, ramps and railings, surface finishes, scenic pieces, and how long the crew has to load in. A standard platform is the simplest option. Builds that need engineering documents or extra install time cost more.",
+  },
   {
     question: "What size stages can you build?",
     answer:
@@ -4853,6 +5078,11 @@ export const ThemesImageGallery: GalleryImage[] = [
 
 export const ThemesFAQ = [
   {
+    question: "What are good corporate event themes for 2026 and 2027?",
+    answer:
+      "Havana Nights, a 1920s speakeasy, a Venetian masquerade, an enchanted garden, a vintage circus, and a 90s lounge all suit corporate events, and MME has produced each of them. The right choice depends on your guests, your brand, and the venue.",
+  },
+  {
     question: "Do you develop the theme or do we bring one?",
     answer:
       "Either works. Many clients arrive with a direction and we develop it into a full design; others hand us a brief and objectives, and our team originates the concept.",
@@ -5016,6 +5246,16 @@ export const PropsImageGallery: GalleryImage[] = [
 ];
 
 export const PropsFAQ = [
+  {
+    question: "Can I rent event props in NYC?",
+    answer:
+      "Yes. We rent event props in New York City from our own inventory, including holiday sets, oversized pieces, period props, and photo moments. If the piece you need does not exist, our shop can build it.",
+  },
+  {
+    question: "What themes do you have props for?",
+    answer:
+      "Our props cover winter and holiday scenes, Havana Nights, speakeasy and 1920s, Halloween, and western themes, among others. Tell us the theme and the date and we will tell you what is available.",
+  },
   {
     question: "Do you build props or rent them?",
     answer:
@@ -5286,6 +5526,11 @@ export const MusicalEntertainmentImageGallery: GalleryImage[] = [
 ];
 
 export const MusicalEntertainmentFAQ = [
+  {
+    question: "Do you provide live bands and DJs for corporate events in NYC?",
+    answer:
+      "Yes. MME Worldwide books live bands, DJs, vocalists, jazz ensembles, and string quartets for corporate events in New York City. Our team also handles the contracts, sound, staging, and lighting.",
+  },
   {
     question: "Do you book the talent or do we?",
     answer:
@@ -5983,6 +6228,21 @@ export const EntertainmentImageGallery: GalleryImage[] = Array.from(
 
 export const EntertainmentFAQ = [
   {
+    question: "Can I rent a casino night in NYC?",
+    answer:
+      "Yes. MME Worldwide produces casino nights in New York City with full size blackjack, roulette, craps, and poker tables, chips, and professional dealers. Setups run from three tables to a full casino floor, and play is for entertainment only.",
+  },
+  {
+    question: "What affects the cost of a casino night rental?",
+    answer:
+      "The number of tables and dealers, how long the play lasts, the décor around it, and whether you want prizes or a tournament. Tell us your guest count and we will suggest the right number of tables.",
+  },
+  {
+    question: "Do you rent photo booths and 360 video booths?",
+    answer:
+      "Yes. We offer open air and enclosed booths, vintage photo cabinets, 360 video, and green screen studios. Each one can carry your branding, with prints, instant sharing, and a gallery after the event.",
+  },
+  {
     question: "What kinds of entertainment do you provide?",
     answer:
       "Emcees, interactive performers, aerialists, dancers, magicians, comedians, celebrity talent, photo and 360 booths, and game tables, matched to your audience and format.",
@@ -6179,6 +6439,11 @@ export const ThemedEventsImageGallery: GalleryImage[] = [
 
 export const ThemedEventsFAQ = [
   {
+    question: "What is an immersive event?",
+    answer:
+      "An immersive event places guests inside a complete setting, so the scenery, lighting, props, performers, and food all tell the same story. It starts at the entrance and carries through every room.",
+  },
+  {
     question: "Do you design the theme from scratch?",
     answer:
       "We can. Many clients give us objectives and an audience, and our design team originates the concept and presents it through renderings.",
@@ -6320,6 +6585,16 @@ export const SeasonalEventsImageGallery: GalleryImage[] = [
 ];
 
 export const SeasonalEventsFAQ = [
+  {
+    question: "Do you produce corporate holiday parties in NYC?",
+    answer:
+      "Yes. MME Worldwide designs and produces corporate holiday parties in New York City, at a venue or in your own office. We handle the décor, entertainment, lighting, and catering coordination.",
+  },
+  {
+    question: "What are popular corporate holiday party themes?",
+    answer:
+      "Winter wonderland, a snowy ski scene with a hot cocoa cart, a New York street scene, a speakeasy, and a casino night all work well for a company holiday party. MME can build any of them with custom scenery and props.",
+  },
   {
     question: "When should we start planning a holiday event?",
     answer:
@@ -6741,6 +7016,11 @@ export const SpecialtyEntertainmentImageGallery: GalleryImage[] = Array.from(
 );
 
 export const SpecialtyEntertainmentFAQ = [
+  {
+    question: "Can I hire an aerialist for an event in NYC?",
+    answer:
+      "Yes. MME Worldwide casts aerialists, including silks and lyra artists, for events in New York City. We survey the venue first, because the act depends on rigging points, load capacity, and ceiling height.",
+  },
   {
     question: "What counts as specialty entertainment?",
     answer:

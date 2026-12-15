@@ -29,6 +29,7 @@ export default function Footer() {
     { name: "Galas", href: "/events/galas" },
     { name: "Themed Events", href: "/events/themed-events" },
     { name: "Seasonal Events", href: "/events/seasonal-events" },
+    { name: "Virtual & Hybrid Events", href: "/events/virtual-hybrid-events" },
   ];
 
   const services = [
@@ -43,12 +44,16 @@ export default function Footer() {
     { name: "Rentals", href: "/services/rentals" },
     { name: "Musical Entertainment", href: "/services/musical-entertainment" },
     { name: "Entertainment", href: "/services/entertainment" },
+    { name: "Specialty Entertainment", href: "/services/specialty-entertainment" },
     { name: "Logistics", href: "/services/logistics" },
   ];
 
   const company = [
     { name: "Our Work", href: "/work" },
     { name: "About Us", href: "/about" },
+    { name: "Venues", href: "/about/venues" },
+    { name: "Sizzle Reel", href: "/about/sizzle-reel" },
+    { name: "Brochure", href: "/about/brochure" },
     { name: "Contact", href: "/contact" },
   ];
 
@@ -126,7 +131,7 @@ export default function Footer() {
             <h4 className="text-sm font-bold uppercase tracking-wider text-purple mb-4">
               Services
             </h4>
-            <ul className="space-y-3 lg:space-y-0 lg:grid lg:grid-flow-col lg:grid-rows-6 lg:auto-cols-fr lg:gap-x-6 lg:gap-y-3">
+            <ul className="space-y-3 lg:space-y-0 lg:grid lg:grid-flow-col lg:grid-rows-7 lg:auto-cols-fr lg:gap-x-6 lg:gap-y-3">
               {services.map((item) => (
                 <li key={item.name}>
                   <Link

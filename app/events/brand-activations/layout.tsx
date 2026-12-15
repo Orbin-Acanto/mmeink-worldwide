@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { BrandActivationfaqs } from "@/data";
+import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from "@/components/seo/JsonLd";
+import { BrandActivationfaqs, BrandActivationEventTypeOfferings } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Brand Activation & Experiential Marketing | MME Worldwide",
-  description: "Brand activations and experiential marketing production. We design, fabricate, and produce immersive consumer activations, pop ups, and branded environments that connect audiences to brands.",
+  title: "Brand Activation & Experiential Marketing Agency NYC | MME",
+  description:
+    "Experiential marketing agency in NYC. MME Worldwide designs, fabricates, and runs brand activations, pop ups, and immersive brand experiences.",
   path: "/events/brand-activations",
   keywords: [
     "brand activation agency",
@@ -26,6 +27,12 @@ export default function BrandActivationsLayout({
 }>) {
   return (
     <>
+      <ServiceJsonLd
+        name="Brand Activation and Experiential Marketing"
+        description={metadata.description as string}
+        path="/events/brand-activations"
+        capabilities={BrandActivationEventTypeOfferings.map((offering) => offering.headline)}
+      />
       <FaqJsonLd faqs={BrandActivationfaqs} />
       <BreadcrumbJsonLd
         items={[

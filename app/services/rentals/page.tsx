@@ -25,7 +25,7 @@ export default function EventBrandActivationPage() {
       <EventTypeHero
         image="/services/rentals/hero/hero.jpg"
         video="/services/rentals/hero/hero-video.mp4"
-        title="Rentals"
+        title="Event & Furniture Rentals"
         subtitle="Curated event rentals that transform ordinary spaces into extraordinary environments"
       />
 
@@ -56,7 +56,7 @@ export default function EventBrandActivationPage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={RentalFAQ} />
+      <FAQ title="Event Rental Questions" faqs={RentalFAQ} />
     </div>
   );
 }

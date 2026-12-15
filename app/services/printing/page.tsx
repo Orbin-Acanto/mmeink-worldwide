@@ -25,7 +25,7 @@ export default function PrintingServicePage() {
       <WorkHero
         videoSrc="/services/printing/hero/hero-video.mp4"
         posterSrc="/services/printing/hero/hero-video-poster.jpg"
-        title="Printing"
+        title="Large Format Printing"
         highlightedWord="& Graphics"
         subtitle="Large format printing, custom signage, and branded graphics produced in house"
       />
@@ -57,7 +57,7 @@ export default function PrintingServicePage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={PrintingFAQ} />
+      <FAQ title="Event Printing Questions" faqs={PrintingFAQ} />
     </div>
   );
 }

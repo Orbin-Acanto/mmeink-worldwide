@@ -3,7 +3,14 @@ import EventDetailsSection from "@/components/project-details/EventDetailsSectio
 import ProjectAboutSection from "@/components/project-details/ProjectAboutSection";
 import RelatedProjectsSection from "@/components/project-details/RelatedProjectsSection";
 import WorkHero from "@/components/work/WorkHero";
+import type { Metadata } from "next";
 import { featuredSlides, RelatedProject } from "@/data";
+
+// Placeholder page with no real project in it yet, so search engines skip it.
+export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "/work/work-details" },
+};
 
 export default function WorkDetails() {
   return (

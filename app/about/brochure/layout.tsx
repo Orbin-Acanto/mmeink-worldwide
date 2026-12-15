@@ -6,7 +6,7 @@ import { brochure } from "@/data";
 export const metadata: Metadata = buildMetadata({
   title: "Digital Brochure & Capabilities Guide | MME Worldwide",
   description:
-    "Read the MME Worldwide digital brochure. Custom fabrication, large format printing, audio visual, lighting, staging, design and decor, props, rentals, entertainment, and logistics, with case studies and specifications. Download the PDF.",
+    "Read or download the MME Worldwide brochure: event production capabilities, case studies, and specifications in one PDF.",
   path: "/about/brochure",
   keywords: [
     "event production brochure",

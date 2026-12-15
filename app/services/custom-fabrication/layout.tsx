@@ -9,8 +9,9 @@ import { CustomFabricationFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Custom Fabrication for Brand Experiences | MME Worldwide",
-  description: "Custom event fabrication for brands and agencies. MME Worldwide designs, engineers, and builds experiential activations, trade show exhibits, pop ups, and branded environments from concept through installation.",
+  title: "Custom Event & Prop Fabrication NYC | MME Worldwide",
+  description:
+    "Custom event fabrication in New York. MME Worldwide designs, builds, and installs props, booths, pop ups, stages, and branded environments.",
   path: "/services/custom-fabrication",
   keywords: [
       "custom fabrication",

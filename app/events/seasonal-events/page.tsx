@@ -19,10 +19,13 @@ export default function EventSeasonalEventsPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/seasonal-events/hero/hero.jpeg"
-        title="Seasonal Events"
+        title="Holiday Parties & Seasonal Events"
         subtitle="Holiday and seasonal experiences, designed to return"
       />
-      <WhatWeDoSection offerings={SeasonalEventsEventTypeOfferings} />
+      <WhatWeDoSection
+        offerings={SeasonalEventsEventTypeOfferings}
+        intro="MME Worldwide produces corporate holiday parties and seasonal events in New York, with custom décor, entertainment, and sets that can be stored and used again next year."
+      />
       {/* <CaseStudiesSection caseStudies={SeasonalEventsCaseStudiesData} /> */}
       <ImageGallerySection
         title="Seasonal Events"
@@ -40,7 +43,7 @@ export default function EventSeasonalEventsPage() {
         }}
       />
 
-      <FAQ faqs={SeasonalEventsFAQ} />
+      <FAQ title="Holiday Party Questions" faqs={SeasonalEventsFAQ} />
     </div>
   );
 }

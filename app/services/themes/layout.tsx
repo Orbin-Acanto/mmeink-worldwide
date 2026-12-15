@@ -9,9 +9,9 @@ import { ThemesFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Corporate Event Themes & Immersive Experiences | MME Worldwide",
+  title: "Corporate Event Themes & Themed Decor NYC | MME Worldwide",
   description:
-    "Corporate event themes that turn gatherings into brand experiences. Custom scenic design, immersive décor, specialty props, branded environments, lighting, and floral, from concept through execution.",
+    "Corporate event themes designed and built in full, from Havana Nights to speakeasy and masquerade, with scenery, props, lighting, and entertainment.",
   path: "/services/themes",
   keywords: [
     "corporate event themes",

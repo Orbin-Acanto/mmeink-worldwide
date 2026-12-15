@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { ExhibitsTradeShowsFaqs } from "@/data";
+import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from "@/components/seo/JsonLd";
+import { ExhibitsTradeShowsFaqs, ExhibitsTradeShowsEventTypeOfferings } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Trade Show Exhibits, Exhibitions & Showrooms | MME Worldwide",
+  title: "Trade Show Booth Design & Build New York | MME Worldwide",
   description:
-    "Trade show exhibit and brand exhibition design, fabrication, and installation. Custom island, peninsula, and inline booths, showroom environments, immersive exhibits, show services coordination, drayage, and warehousing for travelling programmes.",
+    "Trade show booth design and fabrication in New York. Island, peninsula, and inline booths, exhibitions, and showrooms, shipped and installed nationwide.",
   path: "/events/exhibits-trade-shows",
   keywords: [
     "trade show exhibits",
@@ -33,6 +33,12 @@ export default function ExhibitsTradeShowsLayout({
 }>) {
   return (
     <>
+      <ServiceJsonLd
+        name="Trade Show Booth Design and Fabrication"
+        description={metadata.description as string}
+        path="/events/exhibits-trade-shows"
+        capabilities={ExhibitsTradeShowsEventTypeOfferings.map((offering) => offering.headline)}
+      />
       <FaqJsonLd faqs={ExhibitsTradeShowsFaqs} />
       <BreadcrumbJsonLd
         items={[

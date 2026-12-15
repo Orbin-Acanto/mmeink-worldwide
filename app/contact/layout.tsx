@@ -3,9 +3,9 @@ import { buildMetadata, BRAND, SITE_URL } from "@/lib/seo";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Contact MME Worldwide | Request a Proposal",
+  title: "Request an Event Production Quote | MME Worldwide",
   description:
-    "Request a proposal for your next event. Call 1-877-885-0705 or send us your brief. MME Worldwide produces corporate events, brand activations, and experiential campaigns nationwide.",
+    "Request a quote for your event. Call 1-877-885-0705 or send your date, venue, and brief, and MME Worldwide will reply within 24 hours.",
   path: "/contact",
   keywords: [
     "contact event production company",

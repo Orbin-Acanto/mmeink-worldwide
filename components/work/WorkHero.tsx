@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Play, Pause } from "lucide-react";
 import { useRef, useState } from "react";
 import Image from "next/image";
+import HeroVideo from "@/components/media/HeroVideo";
 
 interface WorkHeroProps {
   /** Path to an MP4 in `public/`. Omit while the film is still being cut. */
@@ -14,6 +15,8 @@ interface WorkHeroProps {
    * states its own requirement instead of borrowing another page's footage.
    */
   posterSrc?: string;
+  /** Small first line of the H1, used where the headline is a brand line. */
+  kicker?: string;
   title: string;
   highlightedWord: string;
   /** Optional line between the headline and the subtitle, set as a kicker. */
@@ -36,6 +39,7 @@ interface WorkHeroProps {
 export default function WorkHero({
   videoSrc,
   posterSrc,
+  kicker,
   title,
   highlightedWord,
   tagline,
@@ -46,7 +50,7 @@ export default function WorkHero({
   showVideoControls = true,
 }: WorkHeroProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [isPlaying, setIsPlaying] = useState(true);
+  const [isPlaying, setIsPlaying] = useState(false);
 
   const toggleVideo = () => {
     if (videoRef.current) {
@@ -55,33 +59,31 @@ export default function WorkHero({
       } else {
         videoRef.current.play();
       }
-      setIsPlaying(!isPlaying);
     }
   };
 
   return (
-    <section className="relative w-full h-screen min-h-[600px] overflow-hidden">
-      {videoSrc ? (
-        <video
-          ref={videoRef}
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster={posterSrc}
-          className="absolute inset-0 w-full h-full object-cover"
-        >
-          <source src={videoSrc} type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-      ) : (
+    <section className="relative w-full h-screen min-h-[600px] overflow-hidden bg-black">
+      {/* Low priority on purpose: the headline should paint before the picture. */}
+      {posterSrc && (
         <Image
-          src={posterSrc as string}
-          alt={`${title} ${highlightedWord}`}
+          src={posterSrc}
+          alt={videoSrc ? "" : `${title} ${highlightedWord}`}
           fill
-          priority
+          loading="eager"
+          fetchPriority="low"
           sizes="100vw"
           className="object-cover"
+        />
+      )}
+      {videoSrc && (
+        <HeroVideo
+          ref={videoRef}
+          src={videoSrc}
+          aria-hidden
+          onPlay={() => setIsPlaying(true)}
+          onPause={() => setIsPlaying(false)}
+          className="absolute inset-0 w-full h-full object-cover"
         />
       )}
 
@@ -89,12 +91,13 @@ export default function WorkHero({
 
       <div className="relative h-full flex items-center justify-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-6 [text-shadow:0_4px_12px_rgb(0_0_0_/80%),0_2px_4px_rgb(0_0_0_/60%)]">
+          <div className="animate-hero-rise">
+            <h1 className="text-balance text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-6 [text-shadow:0_4px_12px_rgb(0_0_0_/80%),0_2px_4px_rgb(0_0_0_/60%)]">
+              {kicker && (
+                <span className="block mb-4 text-sm sm:text-base md:text-lg font-semibold tracking-[0.2em] text-white/90">
+                  {kicker}{" "}
+                </span>
+              )}
               {title}
               {stackHeadline ? null : " "}
               <span
@@ -115,7 +118,7 @@ export default function WorkHero({
             <p className="text-base sm:text-lg md:text-xl text-white font-light max-w-4xl mx-auto leading-relaxed [text-shadow:0_2px_8px_rgb(0_0_0_/80%),0_1px_3px_rgb(0_0_0_/60%)] px-4">
               {subtitle}
             </p>
-          </motion.div>
+          </div>
         </div>
       </div>
 

@@ -4,9 +4,9 @@ import ServicesIndexJsonLd from "@/components/seo/ServicesIndexJsonLd";
 import { services } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Event Production Services | MME Worldwide",
+  title: "Event Production Services in New York | MME Worldwide",
   description:
-    "Twelve event production services under one partner: custom fabrication, large format printing, audio visual, lighting, staging, design and décor, themes, props, rentals, music, entertainment, and logistics.",
+    "Thirteen event production services from one New York team: fabrication, printing, AV, lighting, staging, décor, props, rentals, entertainment, and logistics.",
   path: "/services",
   keywords: [
     "event production services",

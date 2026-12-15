@@ -2,13 +2,14 @@
 
 import EventIntroSection from "@/components/events/EventIntroSection";
 import FAQ from "@/components/FAQ";
+import { FaqJsonLd } from "@/components/seo/JsonLd";
 import ServicesOverviewSection from "@/components/services/ServicesOverviewSection";
 import TestimonialsSection from "@/components/TestimonialsSection.tsx";
 import WorkHero from "@/components/work/WorkHero";
 import {
   events,
+  eventsFaqs,
   eventsMarqueeProjects,
-  faqs,
   testimonials,
 } from "@/data";
 import HomeCTA from "@/sections/HomeCTA";
@@ -20,6 +21,7 @@ export default function EventPage() {
       <WorkHero
         videoSrc="/events/hero/hero-video.mp4"
         posterSrc="/events/hero/hero-video-poster.jpg"
+        kicker="Corporate & Live Event Production"
         title="Every Event"
         highlightedWord="An Experience"
         subtitle="Three decades of unforgettable events, exceptional experiences, and lasting impressions"
@@ -48,7 +50,8 @@ export default function EventPage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={faqs} />
+      <FaqJsonLd faqs={eventsFaqs} />
+      <FAQ title="Event Production Questions" faqs={eventsFaqs} />
     </div>
   );
 }

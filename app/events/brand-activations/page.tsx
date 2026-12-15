@@ -18,10 +18,13 @@ export default function EventBrandActivationPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/brand-activations/hero/hero.jpg"
-        title="Brand Activations"
+        title="Brand Activations & Experiential Marketing"
         subtitle="Immersive experiences that bring your brand to life"
       />
-      <WhatWeDoSection offerings={BrandActivationEventTypeOfferings} />
+      <WhatWeDoSection
+        offerings={BrandActivationEventTypeOfferings}
+        intro="MME Worldwide is an experiential marketing and brand activation agency in New York. We design, fabricate, and run pop ups, installations, and live brand experiences."
+      />
       <CaseStudiesSection caseStudies={BrandActivationCaseStudiesData} />
       <ImageGallerySection
         title="Brand Activation"
@@ -39,7 +42,7 @@ export default function EventBrandActivationPage() {
         }}
       />
 
-      <FAQ faqs={BrandActivationfaqs} />
+      <FAQ title="Brand Activation Questions" faqs={BrandActivationfaqs} />
     </div>
   );
 }

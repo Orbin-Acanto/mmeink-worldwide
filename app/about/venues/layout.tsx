@@ -5,7 +5,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = buildMetadata({
   title: "Event Venues & Venue Production Partner | MME Worldwide",
   description:
-    "MME Worldwide partners with event venues across the United States to deliver full service event logistics, production, AV, lighting, and staging. Explore our distinguished event venues in New York City, Long Island, the Hudson Valley, and Miami.",
+    "MME Worldwide is a production partner for event venues in New York City, Long Island, the Hudson Valley, and Miami. See the venues and what we handle.",
   path: "/about/venues",
   keywords: [
     "event venue production partner",

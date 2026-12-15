@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { ProductLaunchesFaqs } from "@/data";
+import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from "@/components/seo/JsonLd";
+import { ProductLaunchesFaqs, ProductLaunchesEventTypeOfferings } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Product Launch Event Production | MME Worldwide",
-  description: "Product launch production. Reveal moments, custom fabrication, staging, audio visual, and press ready environments designed to put a new product in front of the right audience.",
+  title: "Product Launch Event Company NYC | MME Worldwide",
+  description:
+    "Product launch event production in New York. Reveal moments, custom builds, staging, and audio visual for press, influencer, and corporate launches.",
   path: "/events/product-launches",
   keywords: [
     "product launch event",
@@ -26,6 +27,12 @@ export default function ProductLaunchesLayout({
 }>) {
   return (
     <>
+      <ServiceJsonLd
+        name="Product Launch Event Production"
+        description={metadata.description as string}
+        path="/events/product-launches"
+        capabilities={ProductLaunchesEventTypeOfferings.map((offering) => offering.headline)}
+      />
       <FaqJsonLd faqs={ProductLaunchesFaqs} />
       <BreadcrumbJsonLd
         items={[

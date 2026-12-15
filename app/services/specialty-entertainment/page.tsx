@@ -28,6 +28,7 @@ export default function SpecialtyEntertainmentServicePage() {
       <WorkHero
         videoSrc="/services/specialty-entertainment/hero/hero-video.mp4"
         posterSrc="/services/specialty-entertainment/hero/hero-video-poster.jpg"
+        kicker="Event Performers for Hire"
         title="Specialty"
         highlightedWord="Entertainment"
         subtitle="Extraordinary talent. Unexpected moments. Unforgettable experiences."
@@ -74,7 +75,7 @@ export default function SpecialtyEntertainmentServicePage() {
         }}
       />
 
-      <FAQ faqs={SpecialtyEntertainmentFAQ} />
+      <FAQ title="Event Performer Questions" faqs={SpecialtyEntertainmentFAQ} />
     </div>
   );
 }

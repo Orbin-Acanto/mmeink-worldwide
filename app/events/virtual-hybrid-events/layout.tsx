@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
-import { VirtualHyrbidfaqs } from "@/data";
+import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from "@/components/seo/JsonLd";
+import { VirtualHyrbidfaqs, VirtualHyrbidEventTypeOfferings } from "@/data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Virtual & Hybrid Event Production | MME Worldwide",
-  description: "Virtual and hybrid event production. Broadcast quality streaming, studio staging, presenter support, and audience engagement tools so remote and in room attendees share one experience.",
+  title: "Hybrid & Virtual Event Production Company | MME Worldwide",
+  description:
+    "Hybrid event production company in New York. Cameras, live streaming, staging, sound, and audience tools for one event that works in the room and online.",
   path: "/events/virtual-hybrid-events",
   keywords: [
     "virtual event production",
@@ -26,6 +27,12 @@ export default function VirtualHybridEventsLayout({
 }>) {
   return (
     <>
+      <ServiceJsonLd
+        name="Hybrid and Virtual Event Production"
+        description={metadata.description as string}
+        path="/events/virtual-hybrid-events"
+        capabilities={VirtualHyrbidEventTypeOfferings.map((offering) => offering.headline)}
+      />
       <FaqJsonLd faqs={VirtualHyrbidfaqs} />
       <BreadcrumbJsonLd
         items={[

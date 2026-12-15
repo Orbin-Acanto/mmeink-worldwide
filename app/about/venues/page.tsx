@@ -5,9 +5,11 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { MapPin } from "lucide-react";
 import WorkHero from "@/components/work/WorkHero";
-import VenueGrid from "@/components/venues/VenueGrid";
+import VenueGrid, { VenueGridView } from "@/components/venues/VenueGrid";
 import CTASection from "@/components/CTASection";
-import { locations, venues, venuesPage } from "@/data";
+import FAQ from "@/components/FAQ";
+import { FaqJsonLd } from "@/components/seo/JsonLd";
+import { locations, venues, venuesFaqs, venuesPage } from "@/data";
 import HomeCTA from "@/sections/HomeCTA";
 
 export default function VenuesPage() {
@@ -17,6 +19,7 @@ export default function VenuesPage() {
     <div className="min-h-screen bg-white">
       <WorkHero
         posterSrc={venuesPage.heroImage}
+        kicker="Event Venues in New York & Miami"
         title={venuesPage.title}
         highlightedWord={venuesPage.titleHighlight}
         subtitle={venuesPage.subtitle}
@@ -105,7 +108,17 @@ export default function VenuesPage() {
       </section>
 
       {/* The grid reads the open venue from the URL, which needs a Suspense boundary to prerender. */}
-      <Suspense fallback={<div className="min-h-screen" />}>
+      <Suspense
+        fallback={
+          <VenueGridView
+            label={venuesSection.label}
+            title={venuesSection.title}
+            titleHighlight={venuesSection.titleHighlight}
+            venues={venues}
+            venueFromUrl={null}
+          />
+        }
+      >
         <VenueGrid
           label={venuesSection.label}
           title={venuesSection.title}
@@ -120,6 +133,8 @@ export default function VenuesPage() {
           text: "Let's Create Together",
         }}
       />
+      <FaqJsonLd faqs={venuesFaqs} />
+      <FAQ title="Event Venue Questions" faqs={venuesFaqs} />
     </div>
   );
 }

@@ -35,15 +35,22 @@ const areaRank = (area: string) => {
  * venue in a new area adds its own tab. The open venue is kept in the URL
  * (?venue=60-pine), so a single venue can be linked to directly.
  */
-export default function VenueGrid({
+export default function VenueGrid(props: VenueGridProps) {
+  return (
+    <VenueGridView {...props} venueFromUrl={useSearchParams().get("venue")} />
+  );
+}
+
+/** The grid without the URL read, so the server can send every venue in the HTML. */
+export function VenueGridView({
   label,
   title,
   titleHighlight,
   venues,
-}: VenueGridProps) {
+  venueFromUrl,
+}: VenueGridProps & { venueFromUrl: string | null }) {
   const router = useRouter();
   const pathname = usePathname();
-  const venueFromUrl = useSearchParams().get("venue");
   const [area, setArea] = useState("All");
 
   const areas = useMemo(

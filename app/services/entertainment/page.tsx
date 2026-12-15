@@ -27,6 +27,7 @@ export default function EntertainmentServicePage() {
       <WorkHero
         videoSrc="/services/entertainment/hero/hero-video.mp4"
         posterSrc="/services/entertainment/hero/hero-video-poster.jpg"
+        kicker="Corporate Event Entertainment"
         title="Experience the"
         highlightedWord="Extraordinary."
         tagline="Entertainment. Performance. Play. Technology. Connection."
@@ -76,7 +77,7 @@ export default function EntertainmentServicePage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={EntertainmentFAQ} />
+      <FAQ title="Event Entertainment Questions" faqs={EntertainmentFAQ} />
     </div>
   );
 }

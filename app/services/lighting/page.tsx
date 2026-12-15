@@ -25,8 +25,8 @@ export default function LightingServicePage() {
       <WorkHero
         videoSrc="/services/lighting/hero/hero-video.mp4"
         posterSrc="/services/lighting/hero/hero-video-poster.jpg"
-        title="Lighting"
-        highlightedWord="Design"
+        title="Event Lighting"
+        highlightedWord="Design & Rental"
         subtitle="Lighting design that creates emotion, defines atmosphere, and transforms the space"
       />
 
@@ -57,7 +57,7 @@ export default function LightingServicePage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={LightingFAQ} />
+      <FAQ title="Event Lighting Questions" faqs={LightingFAQ} />
     </div>
   );
 }

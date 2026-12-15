@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import HeroVideo from "@/components/media/HeroVideo";
 import VideoFrame from "@/components/media/VideoFrame";
 import FAQ from "@/components/FAQ";
 import HomeCTA from "@/sections/HomeCTA";
@@ -22,14 +23,9 @@ export default function SizzleReelPage() {
           sizes="100vw"
           className="object-cover"
         />
-        <video
+        <HeroVideo
           src={sizzleReel.heroVideo}
-          poster={sizzleReel.heroImage}
-          autoPlay
-          muted
-          loop
-          playsInline
-          aria-hidden="true"
+          aria-hidden
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-black/55" />
@@ -37,12 +33,7 @@ export default function SizzleReelPage() {
         <div className="absolute inset-0 bg-linear-to-r from-purple/25 via-transparent to-cyan/20" />
 
         <div className="relative flex h-full items-center justify-center px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="mx-auto max-w-4xl text-center"
-          >
+          <div className="mx-auto max-w-4xl text-center animate-hero-rise">
             <span className="inline-block bg-purple px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-white sm:text-sm">
               {sizzleReel.eyebrow}
             </span>
@@ -62,7 +53,7 @@ export default function SizzleReelPage() {
             <p className="mt-7 text-sm font-light uppercase tracking-[0.2em] text-white/90 drop-shadow-lg sm:text-base md:text-lg">
               {sizzleReel.subtitle}
             </p>
-          </motion.div>
+          </div>
         </div>
 
         {/* Scroll cue */}

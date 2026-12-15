@@ -23,6 +23,7 @@ export default function ServiceIntro({
   const {
     eyebrow,
     headline,
+    lead,
     paragraphs,
     blocks,
     closing,
@@ -62,6 +63,9 @@ export default function ServiceIntro({
               transition={{ delay: 0.15, duration: 0.6 }}
               className="mt-8 space-y-6"
             >
+              <p className="text-base sm:text-lg font-medium text-black leading-relaxed">
+                {lead}
+              </p>
               {paragraphs.map((paragraph) => (
                 <p
                   key={paragraph.slice(0, 48)}

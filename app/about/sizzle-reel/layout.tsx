@@ -6,7 +6,7 @@ import { sizzleReel } from "@/data";
 export const metadata: Metadata = buildMetadata({
   title: "Event Production Sizzle Reel | MME Worldwide",
   description:
-    "Watch the MME Worldwide sizzle reel. Three decades of galas, product launches, brand activations, conferences, and trade show exhibits produced across New York City, Long Island, and Miami.",
+    "Watch the MME Worldwide sizzle reel: galas, product launches, brand activations, conferences, and trade shows produced by our own teams.",
   path: "/about/sizzle-reel",
   keywords: [
     "event production sizzle reel",

@@ -9,8 +9,9 @@ import { EntertainmentFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Event Entertainment & Interactive Experiences | MME Worldwide",
-  description: "Event entertainment and interactive experiences. Specialty performers, aerialists, magicians, 360 photo booths, AI photo experiences, casino nights, carnival and arcade games, VR, and team building.",
+  title: "Casino Night & Corporate Entertainment NYC | MME Worldwide",
+  description:
+    "Corporate event entertainment in NYC: casino night rentals with dealers, photo booths, 360 video, arcade and carnival games, VR, and live performers.",
   path: "/services/entertainment",
   keywords: [
       "event entertainment",

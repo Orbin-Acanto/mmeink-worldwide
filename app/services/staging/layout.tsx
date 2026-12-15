@@ -9,8 +9,9 @@ import { StagingFAQ } from "@/data";
 import { serviceIntros } from "@/data/serviceIntros";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Event Staging & Scenic Production | MME Worldwide",
-  description: "Custom event staging and scenic production. Branded stage sets, presentation platforms, runways, risers, LED integrated staging, and scenic fabrication engineered for the room and the run of show.",
+  title: "Stage Rental NYC & Custom Event Staging | MME Worldwide",
+  description:
+    "Stage rental in NYC for conferences, galas, and launches. Risers, stage platforms, runways, and branded stage sets, delivered, installed, and struck.",
   path: "/services/staging",
   keywords: [
       "event staging",

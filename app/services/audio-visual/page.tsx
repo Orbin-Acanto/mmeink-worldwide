@@ -25,8 +25,8 @@ export default function AudioVisualServicePage() {
       <WorkHero
         videoSrc="/services/audio-visual/hero/hero-video.mp4"
         posterSrc="/services/audio-visual/hero/hero-video-poster.jpg"
-        title="Audio"
-        highlightedWord="Visual"
+        title="Audio Visual"
+        highlightedWord="Rental & Production"
         subtitle="Audio visual and event technology designed around your message"
       />
 
@@ -56,7 +56,7 @@ export default function AudioVisualServicePage() {
         }}
       />
 
-      <FAQ faqs={AudioVisualFAQ} />
+      <FAQ title="Audio Visual Rental Questions" faqs={AudioVisualFAQ} />
     </div>
   );
 }

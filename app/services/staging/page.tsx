@@ -25,8 +25,8 @@ export default function StagingServicePage() {
       <WorkHero
         videoSrc="/services/staging/hero/hero-video.mp4"
         posterSrc="/services/staging/hero/hero-video-poster.jpg"
-        title="Staging"
-        highlightedWord="& Scenic"
+        title="Stage Rental"
+        highlightedWord="& Scenic Production"
         subtitle="Staging and scenic production designed around your brand, audience, and objectives"
       />
 
@@ -57,7 +57,7 @@ export default function StagingServicePage() {
           href: "/contact",
         }}
       />
-      <FAQ faqs={StagingFAQ} />
+      <FAQ title="Stage Rental Questions" faqs={StagingFAQ} />
     </div>
   );
 }

@@ -1,6 +1,57 @@
 import type { NextConfig } from "next";
 import { withBotId } from "botid/next/config";
 
+// Old www.mmeink.com pages and their new homes. Full map with notes: seo/launch-redirects.csv
+const launchRedirects: [string, string][] = [
+  ["/about-us.html",                                      "/about"],
+  ["/about_us.html",                                      "/about"],
+  ["/blog/about-us",                                      "/about"],
+  ["/blog/brochure",                                      "/about/brochure"],
+  ["/blog/demo-reel",                                     "/about/sizzle-reel"],
+  ["/blog/our-clients",                                   "/work"],
+  ["/clients.html",                                       "/work"],
+  ["/contact-us.html",                                    "/contact"],
+  ["/contact_us.html",                                    "/contact"],
+  ["/demo-reel.html",                                     "/about/sizzle-reel"],
+  ["/demo_reel.html",                                     "/about/sizzle-reel"],
+  ["/engagement.html",                                    "/events/brand-activations"],
+  ["/engagement/digital-engagement.html",                 "/services/entertainment"],
+  ["/engagement/experiential-marketing.html",             "/events/brand-activations"],
+  ["/entertainment.html",                                 "/services/entertainment"],
+  ["/entertainment/dj-performances.html",                 "/services/musical-entertainment"],
+  ["/entertainment/live-music.html",                      "/services/musical-entertainment"],
+  ["/entertainment/novelty-entertainment.html",           "/services/entertainment"],
+  ["/entertainment/performers.html",                      "/services/specialty-entertainment"],
+  ["/entertainment/speakers-celebrities.html",            "/services/musical-entertainment"],
+  ["/events.html",                                        "/events"],
+  ["/gallery/gallery-event-technology.html",              "/work"],
+  ["/gallery/gallery-hospitality-event-management.html",  "/work"],
+  ["/gallery/gallery-meetings-and-events.html",           "/work"],
+  ["/gallery/gallery-rentals.html",                       "/services/rentals"],
+  ["/holiday-decor-services.html",                        "/events/seasonal-events"],
+  ["/holiday-event-brochure.html",                        "/events/seasonal-events"],
+  ["/holiday-events.html",                                "/events/seasonal-events"],
+  ["/holiday-experiences.html",                           "/events/seasonal-events"],
+  ["/hospitality/our-properties.html",                    "/about/venues"],
+  ["/index.html",                                         "/"],
+  ["/meetings-and-events.html",                           "/events/corporate-events"],
+  ["/meetings-and-events/av-staging.html",                "/services/audio-visual"],
+  ["/meetings-and-events/av_staging.html",                "/services/audio-visual"],
+  ["/meetings-and-events/custom-fabrication.html",        "/services/custom-fabrication"],
+  ["/meetings-and-events/custom_fabrication.html",        "/services/custom-fabrication"],
+  ["/meetings-and-events/event-design.html",              "/services/design-decor"],
+  ["/meetings-and-events/event-lighting.html",            "/services/lighting"],
+  ["/meetings-and-events/event-production.html",          "/services"],
+  ["/meetings-and-events/event_design.html",              "/services/design-decor"],
+  ["/meetings-and-events/floral-design.html",             "/services/design-decor"],
+  ["/meetings-and-events/lighting.html",                  "/services/lighting"],
+  ["/meetings-and-events/trade-show-booths.html",         "/events/exhibits-trade-shows"],
+  ["/meetings-and-events/virtual-event-production.html",  "/events/virtual-hybrid-events"],
+  ["/meetings_and_events.html",                           "/events/corporate-events"],
+  ["/mmeink-brochure.html",                               "/about/brochure"],
+  ["/rentals.html",                                       "/services/rentals"],
+];
+
 const nextConfig: NextConfig = {
   images: {
     // Every image is served from `public/`, so the optimiser needs no remote
@@ -17,6 +68,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/events/conferences-meetings", destination: "/events/corporate-events", permanent: true },
       { source: "/events/award-dinners", destination: "/events/galas", permanent: true },
+      ...launchRedirects.map(([source, destination]) => ({ source, destination, permanent: true })),
     ];
   },
   async headers() {

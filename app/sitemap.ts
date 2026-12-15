@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 import { events, services } from "@/data";
 
+// Set this to the day page content last changed, never to the build time.
+const lastModified = "2026-12-14";
+
 /**
  * Generated from the same arrays that render the navigation, so a new service
  * or event type appears in the sitemap automatically.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-
   const staticRoutes: MetadataRoute.Sitemap = (
     [
       { url: `${SITE_URL}/`, priority: 1, changeFrequency: "weekly" },

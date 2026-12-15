@@ -271,7 +271,6 @@ function CaseStudyCard({
                 fill
                 className="object-cover"
                 sizes="(max-width: 1280px) 100vw, 1280px"
-                priority={index === 0 && currentImageIndex === 0}
               />
             </motion.div>
           </AnimatePresence>

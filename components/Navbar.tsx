@@ -237,7 +237,7 @@ export default function Navbar() {
                     <div
                       className={`overflow-hidden transition-all duration-300 ${
                         openDropdown === item.name
-                          ? "max-h-96 opacity-100 mb-2"
+                          ? "max-h-[48rem] opacity-100 mb-2"
                           : "max-h-0 opacity-0"
                       }`}
                     >
