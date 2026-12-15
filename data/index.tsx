@@ -1254,7 +1254,7 @@ export const ProductLaunchesEventTypeOfferings = [
     headline: "Corporate Product Announcements",
     description:
       "Deliver polished, professional product announcements for internal teams, partners, or clients. We manage staging, AV, and production to ensure your message is clear, confident, and impactful.",
-    image: "/events/product-launches/what-we-do/offering-03.jpeg",
+    image: "/events/product-launches/what-we-do/offering-03.jpg",
   },
   {
     id: "4",
@@ -1262,7 +1262,7 @@ export const ProductLaunchesEventTypeOfferings = [
     headline: "Experiential Launch Activations",
     description:
       "Transform your launch into an interactive experience. From hands on demos to immersive brand environments, we create activations that drive engagement and lasting impressions.",
-    image: "/events/product-launches/what-we-do/offering-04.jpeg",
+    image: "/events/product-launches/what-we-do/offering-04.jpg",
   },
 ];
 
@@ -2350,7 +2350,7 @@ export const VirtualHyrbidEventTypeOfferings = [
     headline: "Live Streaming & Broadcasts",
     description:
       "Deliver professional live streams with broadcast quality video, sound, and lighting. We support product announcements, panels, town halls, and special events with reliable streaming solutions.",
-    image: "/events/virtual-hybrid-events/what-we-do/offering-03.jpg",
+    image: "/events/virtual-hybrid-events/what-we-do/offering-03.jpeg",
   },
   {
     id: "4",
@@ -2358,7 +2358,7 @@ export const VirtualHyrbidEventTypeOfferings = [
     headline: "Digital Engagement Experiences",
     description:
       "Enhance virtual participation with interactive features such as live Q&A, polls, moderated chat, and branded digital environments designed to keep audiences engaged throughout the event.",
-    image: "/events/virtual-hybrid-events/what-we-do/offering-04.jpg",
+    image: "/events/virtual-hybrid-events/what-we-do/offering-04.jpeg",
   },
 ];
 
