@@ -51,6 +51,7 @@ const NAMES = {
 const RATIOS = {
   hero: "16x9", "case-study": "16x9", gallery: "4x3", "what-we-do": "4x3", "what-we-offer": "3x2", "index/cards": "1x1",
   "featured-work": "3x4", slides: "4x5", related: "4x3", reel: "16x9", difference: "16x9",
+  celebrations: "4x3",
 };
 const title = (s) => NAMES[s] ?? s.split("-").map((w) => w[0].toUpperCase() + w.slice(1)).join(" ");
 const label = (s) => title(s) + (RATIOS[s] ? ` (${RATIOS[s]})` : "");
@@ -66,8 +67,14 @@ const site = walk("public").map((f) => f.slice(6)).filter((f) => !/\.(txt|DS_Sto
 const want = new Map();
 for (const f of site) if (!missing.has(f)) want.set(`${folderOf(f)}/${path.posix.basename(f)}`, `public${f}`);
 
+// A placeholder that no page shows is not worth asking the designer for.
+const code = data + ["app", "components", "sections"].flatMap(walk).filter((f) => /\.tsx?$/.test(f)).map((f) => fs.readFileSync(f, "utf8")).join("\n");
+const shown = (m) => code.includes(m.target) || code.includes(m.target.replace(/\d+\.png$/, "${number}.png"));
+const gcd = (a, b) => (b ? gcd(b, a % b) : a);
+
 const notes = new Map();
 for (const m of missing.values()) {
+  if (!shown(m)) continue;
   const dir = `${folderOf(m.target)} NEEDED`;
   if (!notes.has(dir)) notes.set(dir, []);
   const at = data.indexOf(`"${m.target}"`);
@@ -77,7 +84,7 @@ for (const m of missing.values()) {
 }
 for (const [dir, list] of notes) {
   const video = list.some((m) => /video/.test(m.target));
-  const ratio = dir.match(/\((\d+)x(\d+)\)/);
+  const part = gcd(list[0].width, list[0].height);
   const lines = list.map((m) => {
     const base = path.posix.basename(m.target, ".png");
     if (video) return "  hero-video.mp4";
@@ -85,9 +92,9 @@ for (const [dir, list] of notes) {
   });
   notes.set(dir, [
     "WHAT GOES IN THIS FOLDER",
-    `${dir.replace(/ \(\d+x\d+\) NEEDED$/, "").split("/").join(" / ")}`, "",
+    `${dir.replace(/( \(\d+x\d+\))? NEEDED$/, "").split("/").join(" / ")}`, "",
     `How many: ${list.length} ${video ? "video" : list.length > 1 ? "photos" : "photo"}`,
-    `Aspect ratio: ${ratio[1]}:${ratio[2]}. Please stick to this ratio exactly.`,
+    `Aspect ratio: ${list[0].width / part}:${list[0].height / part}. Please stick to this ratio exactly.`,
     `Size: ${list[0].width} x ${list[0].height} pixels or larger. Any high quality size at this ratio is fine.`,
     video ? "Format: MP4, no sound, 20 to 40 seconds." : "Format: JPG or PNG.",
     ...(/Case Study/.test(dir) ? ["Use one real project for all the photos, and tell us the client and project name."] : []),

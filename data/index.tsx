@@ -1254,7 +1254,7 @@ export const ProductLaunchesEventTypeOfferings = [
     headline: "Corporate Product Announcements",
     description:
       "Deliver polished, professional product announcements for internal teams, partners, or clients. We manage staging, AV, and production to ensure your message is clear, confident, and impactful.",
-    image: "/events/product-launches/what-we-do/offering-03.jpg",
+    image: "/events/product-launches/what-we-do/offering-03.jpeg",
   },
   {
     id: "4",
@@ -1262,7 +1262,7 @@ export const ProductLaunchesEventTypeOfferings = [
     headline: "Experiential Launch Activations",
     description:
       "Transform your launch into an interactive experience. From hands on demos to immersive brand environments, we create activations that drive engagement and lasting impressions.",
-    image: "/events/product-launches/what-we-do/offering-04.jpg",
+    image: "/events/product-launches/what-we-do/offering-04.jpeg",
   },
 ];
 
@@ -2390,173 +2390,78 @@ export const VirtualHyrbidCaseStudiesData = [
 export const VirtualHyrbidImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/virtual-hybrid-events/gallery/gallery-01.jpg",
-    alt: "Broadcast studio built for a virtual conference",
+    src: "/events/virtual-hybrid-events/gallery/gallery-01.jpeg",
+    alt: "DJ booth beside a costumed superhero on a themed studio set",
   },
   {
     id: "2",
-    src: "/events/virtual-hybrid-events/gallery/gallery-02.jpg",
-    alt: "Control room monitoring a live streamed corporate event",
+    src: "/events/virtual-hybrid-events/gallery/gallery-02.jpeg",
+    alt: "Green screen studio with presenters and a camera crew",
   },
   {
     id: "3",
-    src: "/events/virtual-hybrid-events/gallery/gallery-03.jpg",
-    alt: "LED wall backdrop set for a hybrid keynote",
+    src: "/events/virtual-hybrid-events/gallery/gallery-03.jpeg",
+    alt: "Full ballroom watching a keynote on a large screen",
   },
   {
     id: "4",
-    src: "/events/virtual-hybrid-events/gallery/gallery-04.jpg",
-    alt: "Camera operator covering a panel for a remote audience",
+    src: "/events/virtual-hybrid-events/gallery/gallery-04.jpeg",
+    alt: "Studio camera and monitors in front of a fitness themed backdrop",
   },
   {
     id: "5",
-    src: "/events/virtual-hybrid-events/gallery/gallery-05.jpg",
-    alt: "Presenter delivering to camera on a studio set",
+    src: "/events/virtual-hybrid-events/gallery/gallery-05.jpeg",
+    alt: "Operator running a live broadcast from a studio desk",
   },
   {
     id: "6",
-    src: "/events/virtual-hybrid-events/gallery/gallery-06.jpg",
-    alt: "Remote speaker joining a hybrid panel on screen",
+    src: "/events/virtual-hybrid-events/gallery/gallery-06.jpeg",
+    alt: "Underwater themed set with a live streaming control table",
   },
   {
     id: "7",
-    src: "/events/virtual-hybrid-events/gallery/gallery-07.jpg",
-    alt: "Vision mixer and switcher running a live stream",
+    src: "/events/virtual-hybrid-events/gallery/gallery-07.jpeg",
+    alt: "Keynote speaker on an LED wall in front of a seated audience",
   },
   {
     id: "8",
-    src: "/events/virtual-hybrid-events/gallery/gallery-08.jpg",
-    alt: "Audio engineer mixing a broadcast feed",
+    src: "/events/virtual-hybrid-events/gallery/gallery-08.jpeg",
+    alt: "Camera crew filming a mermaid performer on an undersea set",
   },
   {
     id: "9",
-    src: "/events/virtual-hybrid-events/gallery/gallery-09.jpg",
-    alt: "Teleprompter set up for a virtual presentation",
+    src: "/events/virtual-hybrid-events/gallery/gallery-09.jpeg",
+    alt: "Broadcast camera covering a ballroom general session",
   },
   {
     id: "10",
-    src: "/events/virtual-hybrid-events/gallery/gallery-10.jpg",
-    alt: "Lighting rig built for a broadcast studio set",
+    src: "/events/virtual-hybrid-events/gallery/gallery-10.jpeg",
+    alt: "Small studio with a camera, lights and a whiteboard for remote presenters",
   },
   {
     id: "11",
-    src: "/events/virtual-hybrid-events/gallery/gallery-11.jpg",
-    alt: "Hybrid event audience with remote attendees shown on screen",
+    src: "/events/virtual-hybrid-events/gallery/gallery-11.jpeg",
+    alt: "Presenter rehearsing on a studio set surrounded by cameras",
   },
   {
     id: "12",
-    src: "/events/virtual-hybrid-events/gallery/gallery-12.jpg",
-    alt: "Green screen studio set for a virtual product launch",
+    src: "/events/virtual-hybrid-events/gallery/gallery-12.jpeg",
+    alt: "Technician running live graphics beside a costumed performer",
   },
   {
     id: "13",
-    src: "/events/virtual-hybrid-events/gallery/gallery-13.jpg",
-    alt: "Multi camera position covering a hybrid conference stage",
+    src: "/events/virtual-hybrid-events/gallery/gallery-13.jpeg",
+    alt: "Two camera studio set ready for a live broadcast",
   },
   {
     id: "14",
-    src: "/events/virtual-hybrid-events/gallery/gallery-14.jpg",
-    alt: "Streaming encoder and network rack at an event",
+    src: "/events/virtual-hybrid-events/gallery/gallery-14.jpeg",
+    alt: "Host on set beside a screen for a virtual birthday celebration",
   },
   {
     id: "15",
-    src: "/events/virtual-hybrid-events/gallery/gallery-15.jpg",
-    alt: "Confidence monitors placed for a virtual presenter",
-  },
-  {
-    id: "16",
-    src: "/events/virtual-hybrid-events/gallery/gallery-16.jpg",
-    alt: "Studio set dressing for a corporate broadcast",
-  },
-  {
-    id: "17",
-    src: "/events/virtual-hybrid-events/gallery/gallery-17.jpg",
-    alt: "Rehearsal running against a hybrid event run of show",
-  },
-  {
-    id: "18",
-    src: "/events/virtual-hybrid-events/gallery/gallery-18.jpg",
-    alt: "Registration and stream access desk at a hybrid event",
-  },
-  {
-    id: "19",
-    src: "/events/virtual-hybrid-events/gallery/gallery-19.jpg",
-    alt: "Live chat and question moderation station",
-  },
-  {
-    id: "20",
-    src: "/events/virtual-hybrid-events/gallery/gallery-20.jpg",
-    alt: "Branded graphics overlaid on a broadcast feed",
-  },
-  {
-    id: "21",
-    src: "/events/virtual-hybrid-events/gallery/gallery-21.jpg",
-    alt: "Break out session streamed from a smaller studio",
-  },
-  {
-    id: "22",
-    src: "/events/virtual-hybrid-events/gallery/gallery-22.jpg",
-    alt: "Remote panel of speakers displayed on a stage screen",
-  },
-  {
-    id: "23",
-    src: "/events/virtual-hybrid-events/gallery/gallery-23.jpg",
-    alt: "Hybrid event floor with cameras and in person delegates",
-  },
-  {
-    id: "24",
-    src: "/events/virtual-hybrid-events/gallery/gallery-24.jpg",
-    alt: "Playback operator cueing video content into a stream",
-  },
-  {
-    id: "25",
-    src: "/events/virtual-hybrid-events/gallery/gallery-25.jpg",
-    alt: "Presenter briefing before a virtual session",
-  },
-  {
-    id: "26",
-    src: "/events/virtual-hybrid-events/gallery/gallery-26.jpg",
-    alt: "Studio floor manager cueing a live broadcast",
-  },
-  {
-    id: "27",
-    src: "/events/virtual-hybrid-events/gallery/gallery-27.jpg",
-    alt: "Redundant internet and power provisioned for a live stream",
-  },
-  {
-    id: "28",
-    src: "/events/virtual-hybrid-events/gallery/gallery-28.jpg",
-    alt: "Virtual event platform open on a laptop",
-  },
-  {
-    id: "29",
-    src: "/events/virtual-hybrid-events/gallery/gallery-29.jpg",
-    alt: "Hybrid stage set to read both in the room and on camera",
-  },
-  {
-    id: "30",
-    src: "/events/virtual-hybrid-events/gallery/gallery-30.jpg",
-    alt: "Interpreter position supporting a multilingual broadcast",
-  },
-  {
-    id: "31",
-    src: "/events/virtual-hybrid-events/gallery/gallery-31.jpg",
-    alt: "Recorded conference sessions being edited after the event",
-  },
-  {
-    id: "32",
-    src: "/events/virtual-hybrid-events/gallery/gallery-32.jpg",
-    alt: "Audience reaction wall shown to a presenter on stage",
-  },
-  {
-    id: "33",
-    src: "/events/virtual-hybrid-events/gallery/gallery-33.jpg",
-    alt: "Sponsor branding integrated into a virtual event set",
-  },
-  {
-    id: "34",
-    src: "/events/virtual-hybrid-events/gallery/gallery-34.jpg",
-    alt: "Wide view of a hybrid event studio in production",
+    src: "/events/virtual-hybrid-events/gallery/gallery-15.jpeg",
+    alt: "Presenter at a podium while an operator runs the stream",
   },
 ];
 
@@ -5093,6 +4998,21 @@ export const PropsImageGallery: GalleryImage[] = [
     src: "/services/props/gallery/gallery-09.jpg",
     alt: "Western set with a wagon wheel and horse",
   },
+  {
+    id: "10",
+    src: "/services/props/gallery/gallery-10.jpg",
+    alt: "Lit winter arch with a ski chair bench, snow and frosted trees",
+  },
+  {
+    id: "11",
+    src: "/services/props/gallery/gallery-11.jpg",
+    alt: "Vintage circus set with a cannon, barrels, wagon wheels and a giant mallet",
+  },
+  {
+    id: "12",
+    src: "/services/props/gallery/gallery-12.jpg",
+    alt: "Bronze style figure reading on a park bench beside potted palms",
+  },
 ];
 
 export const PropsFAQ = [
@@ -6339,58 +6259,63 @@ export const SeasonalEventsCaseStudiesData = [
 export const SeasonalEventsImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/seasonal-events/gallery/gallery-01.jpg",
-    alt: "Day of the Dead bar display with painted skulls and marigolds",
+    src: "/events/seasonal-events/gallery/gallery-01.jpeg",
+    alt: "Winter party room with snowflake projections, a checkered dance floor and lit tables",
+  },
+  {
+    id: "2",
+    src: "/events/seasonal-events/gallery/gallery-02.jpeg",
+    alt: "Holiday photo backdrop behind frosted iron gates with lit trees and lampposts",
+  },
+  {
+    id: "3",
+    src: "/events/seasonal-events/gallery/gallery-03.jpeg",
+    alt: "Halloween party with skeletons and glowing pumpkin projections around a dance floor",
   },
   {
     id: "4",
-    src: "/events/seasonal-events/gallery/gallery-04.jpg",
-    alt: "Winter lounge seating with faux fur, plaid pillows and a mirrored deer",
+    src: "/events/seasonal-events/gallery/gallery-04.jpeg",
+    alt: "Blue winter wonderland lounge with white branch trees and a glowing bar",
   },
   {
     id: "5",
-    src: "/events/seasonal-events/gallery/gallery-05.jpg",
-    alt: "Halloween flower shop with man eating plants in an office lobby",
+    src: "/events/seasonal-events/gallery/gallery-05.jpeg",
+    alt: "Lobby dressed for the holidays with a Christmas tree, garland and nutcrackers",
   },
   {
     id: "6",
-    src: "/events/seasonal-events/gallery/gallery-06.jpg",
-    alt: "Halloween dinner with skeletons, candles and black linen",
-  },
-  {
-    id: "7",
-    src: "/events/seasonal-events/gallery/gallery-07.jpg",
+    src: "/events/seasonal-events/gallery/gallery-06.jpeg",
     alt: "Hot cocoa cart and ski gondola in a snowy holiday scene",
   },
   {
+    id: "7",
+    src: "/events/seasonal-events/gallery/gallery-07.jpeg",
+    alt: "Ski lodge photo moment with a chairlift bench, snow and wooden trail signs",
+  },
+  {
     id: "8",
-    src: "/events/seasonal-events/gallery/gallery-08.jpg",
-    alt: "Holiday entrance with lit stars, garland and a blue carpet",
+    src: "/events/seasonal-events/gallery/gallery-08.jpeg",
+    alt: "Winter park scene with a bench, frosted trees and a snow covered fountain",
   },
   {
     id: "9",
-    src: "/events/seasonal-events/gallery/gallery-09.jpg",
-    alt: "Winter lounge under a frosted pergola with a chandelier",
+    src: "/events/seasonal-events/gallery/gallery-09.jpeg",
+    alt: "Holiday entrance with lit stars, garland and a blue carpet",
   },
   {
     id: "10",
-    src: "/events/seasonal-events/gallery/gallery-10.jpg",
-    alt: "Holiday party bar with a lit reindeer and a snowflake projection",
+    src: "/events/seasonal-events/gallery/gallery-10.jpeg",
+    alt: "Holiday party bar with lit reindeer and a snowflake projection",
   },
   {
     id: "11",
-    src: "/events/seasonal-events/gallery/gallery-11.jpg",
-    alt: "Lobby dressed for the holidays with a Christmas tree and a menorah",
+    src: "/events/seasonal-events/gallery/gallery-11.jpeg",
+    alt: "Staircase wrapped in lit garland with golden reindeer at the entrance",
   },
   {
     id: "12",
-    src: "/events/seasonal-events/gallery/gallery-12.jpg",
-    alt: "Day of the Dead performers in painted makeup and floral crowns",
-  },
-  {
-    id: "13",
-    src: "/events/seasonal-events/gallery/gallery-13.jpg",
-    alt: "Rustic apple cider stand dressed with ivy and fall flowers",
+    src: "/events/seasonal-events/gallery/gallery-12.jpeg",
+    alt: "Warm apple cider stand dressed with ivy, pumpkins and fall flowers",
   },
 ];
 
