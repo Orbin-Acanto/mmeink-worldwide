@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import OfferClip from "@/components/services/OfferClip";
 import { Award, Users, Star } from "lucide-react";
 
 const badges = [
@@ -68,13 +69,21 @@ export default function AboutSection({
             transition={{ duration: 0.4, ease: "easeOut" }}
             className="relative w-full h-[260px] sm:h-[360px] md:h-[480px] lg:h-[540px] mt-8 md:mt-0"
           >
-            <Image
-              src={graphic}
-              alt={graphicAlt}
-              fill
-              className="object-cover"
-              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 50vw"
-            />
+            {/\.(mp4|webm)$/i.test(graphic) ? (
+              <OfferClip
+                src={graphic}
+                title={graphicAlt}
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+            ) : (
+              <Image
+                src={graphic}
+                alt={graphicAlt}
+                fill
+                className="object-cover"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 50vw"
+              />
+            )}
           </motion.div>
         </div>
       </div>
