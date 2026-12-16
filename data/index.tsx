@@ -1078,29 +1078,32 @@ export const eventsMarqueeProjects: Project[] = eventsMarquee.map(
   }
 );
 
-/**
- * Rotating showcase at the foot of the services overview page: eleven of the
- * eleven projects, each paired with its photo by project id. The photo files
- * run project-01 to project-11.
- */
-export const servicesFeaturedProjects: Project[] = (
-  [
-    ["1", "/services/featured-projects/project-01.png"],
-    ["2", "/services/featured-projects/project-02.png"],
-    ["3", "/services/featured-projects/project-03.png"],
-    ["4", "/services/featured-projects/project-04.png"],
-    ["5", "/services/featured-projects/project-05.png"],
-    ["6", "/services/featured-projects/project-06.png"],
-    ["7", "/services/featured-projects/project-07.png"],
-    ["8", "/services/featured-projects/project-08.jpg"],
-    ["9", "/services/featured-projects/project-09.jpg"],
-    ["10", "/services/featured-projects/project-10.png"],
-    ["11", "/services/featured-projects/project-11.png"],
-  ] as const
-).map(([id, image]) => ({
-  ...projects.find((project) => project.id === id)!,
-  image,
-}));
+/** Rotating showcase at the foot of the services overview page. */
+const servicesFeatured: [title: string, eventType: string, image: string][] = [
+  ["NYU Halloween Party", "Seasonal Event", "project-01.png"],
+  ["Winter Wonderland Lounge", "Holiday Party", "project-02.png"],
+  ["Cherry Blossom Lounge", "Cocktail Reception", "project-03.png"],
+  ["YSL Beauté Showroom", "Brand Activation", "project-04.png"],
+  ["Next Big Thing Clean Beauty", "Retail Activation", "project-05.png"],
+  ["Maëlys Liquid Collagen Launch", "Product Launch", "project-06.png"],
+  ["Nike LeBron XXIII Fit for a King", "Product Launch", "project-07.png"],
+  ["50/50 Women on Boards Global Summit 2024", "Conference", "project-08.jpg"],
+  ["Builder's Risk & Construction Symposium 2025", "Corporate Dinner", "project-09.jpg"],
+  ["Illuminated Gala Dinner", "Gala", "project-10.png"],
+  ["Samsung Smart TV Spring Event", "Product Launch", "project-11.png"],
+];
+
+export const servicesFeaturedProjects: Project[] = servicesFeatured.map(
+  ([title, eventType, image], index) => ({
+    id: `services-featured-${String(index + 1).padStart(2, "0")}`,
+    title,
+    venue: "",
+    eventType,
+    category: "",
+    image: `/services/featured-projects/${image}`,
+    href: "/work",
+  })
+);
 
 export const steps: Step[] = [
   {
