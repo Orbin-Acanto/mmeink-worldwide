@@ -7,3 +7,11 @@ export const ratelimit = new Ratelimit({
   analytics: true,
   prefix: "@upstash/ratelimit",
 });
+
+// Newsletter signups: a few per hour per network, counted apart from leads.
+export const subscribeRatelimit = new Ratelimit({
+  redis: Redis.fromEnv(),
+  limiter: Ratelimit.slidingWindow(5, "1 h"),
+  analytics: true,
+  prefix: "@upstash/ratelimit:subscribe",
+});
