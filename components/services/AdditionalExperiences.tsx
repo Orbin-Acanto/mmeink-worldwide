@@ -79,9 +79,8 @@ export default function AdditionalExperiences({
             transition={{ duration: 0.7 }}
             className="relative w-full h-full"
           >
-            <Link
-              href={projects[currentIndex].href}
-              className="absolute inset-0 z-10 cursor-pointer"
+            <div
+              className="absolute inset-0 z-10"
             >
               <div className="absolute inset-0">
                 <Image
@@ -115,7 +114,7 @@ export default function AdditionalExperiences({
                   </motion.div>
                 </div>
               </div>
-            </Link>
+            </div>
           </motion.div>
         </AnimatePresence>
 

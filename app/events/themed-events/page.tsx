@@ -20,7 +20,8 @@ export default function EventThemedEventsPage() {
       <EventTypeHero
         image="/events/themed-events/hero/hero-02.jpg"
         focus="90% center"
-        title="Themed & Immersive Events"
+        title="Themed &"
+        highlightedWord="Immersive Events"
         subtitle="One concept, carried through every detail"
       />
       <WhatWeDoSection

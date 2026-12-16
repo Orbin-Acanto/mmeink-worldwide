@@ -10,6 +10,8 @@ interface LandingHeroProps {
   /** Small first line of the H1, above the brand line. */
   kicker?: string;
   title?: string;
+  /** Words after the title, shown in the MME gradient. */
+  highlightedWord?: string;
   subtitle?: string;
   showCTA?: boolean;
   /**
@@ -31,12 +33,14 @@ interface LandingHeroProps {
 export default function LandingHero({
   kicker,
   title = "Creating Unforgettable Experiences",
+  highlightedWord,
   subtitle = "Premium event planning and production services that bring your vision to life",
   showCTA = true,
   embedUrl,
   videoSrc,
   posterSrc,
 }: LandingHeroProps) {
+  const fullTitle = highlightedWord ? `${title} ${highlightedWord}` : title;
   const [pageLoaded, setPageLoaded] = useState(false);
   const [instagram, facebook] = BRAND.social;
 
@@ -84,7 +88,7 @@ export default function LandingHero({
               }}
               allow="autoplay; fullscreen; picture-in-picture"
               className="pointer-events-none"
-              title={title}
+              title={fullTitle}
             />}
           </div>
         ) : videoSrc ? (
@@ -101,7 +105,7 @@ export default function LandingHero({
         ) : (
           <Image
             src={posterSrc}
-            alt={title}
+            alt={fullTitle}
             fill
             priority
             sizes="100vw"
@@ -156,6 +160,12 @@ export default function LandingHero({
               </span>
             )}
             {title}
+            {highlightedWord && (
+              <>
+                {" "}
+                <span className="hero-gradient">{highlightedWord}</span>
+              </>
+            )}
           </h1>
           <p className="hero-subheading-center">{subtitle}</p>
           <Button href="#about-us">Learn More</Button>

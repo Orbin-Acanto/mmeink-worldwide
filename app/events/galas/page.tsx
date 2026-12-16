@@ -19,7 +19,8 @@ export default function EventGalasPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/galas/hero/hero.jpg"
-        title="Gala Production"
+        title="Gala"
+        highlightedWord="Production"
         subtitle="Elegant, immersive galas designed to inspire and impress"
       />
       <WhatWeDoSection

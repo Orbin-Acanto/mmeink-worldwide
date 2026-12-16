@@ -19,7 +19,8 @@ export default function EventSocialEventsPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/social-events/hero/hero.png"
-        title="Social Events"
+        title="Social"
+        highlightedWord="Events"
         subtitle="Creating unforgettable celebrations for life's most meaningful moments."
       />
       <WhatWeDoSection offerings={SocialEventTypeOfferings} />

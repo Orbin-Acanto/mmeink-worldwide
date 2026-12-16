@@ -19,7 +19,8 @@ export default function EventProductLaunchesPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/product-launches/hero/hero.jpg"
-        title="Product Launch Events"
+        title="Product Launch"
+        highlightedWord="Events"
         subtitle="Create powerful first impressions that drive excitement, engagement, and impact"
       />
 

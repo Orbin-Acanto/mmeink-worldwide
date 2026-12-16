@@ -38,9 +38,9 @@ export default function SizzleReelPage() {
               {sizzleReel.eyebrow}
             </span>
 
-            <h1 className="mt-7 text-4xl font-bold uppercase tracking-tight text-white drop-shadow-2xl sm:text-5xl md:text-7xl lg:text-8xl">
+            <h1 className="mt-7 text-4xl font-bold uppercase tracking-tight text-white hero-title-shadow sm:text-5xl md:text-7xl lg:text-8xl">
               {sizzleReel.title}{" "}
-              <span className="gradient-text">{sizzleReel.titleHighlight}</span>
+              <span className="hero-gradient">{sizzleReel.titleHighlight}</span>
             </h1>
 
             <motion.div

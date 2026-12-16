@@ -92,7 +92,7 @@ export default function WorkHero({
       <div className="relative h-full flex items-center justify-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center">
           <div className="animate-hero-rise">
-            <h1 className="text-balance text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-6 [text-shadow:0_4px_12px_rgb(0_0_0_/80%),0_2px_4px_rgb(0_0_0_/60%)]">
+            <h1 className="text-balance text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-6 hero-title-shadow">
               {kicker && (
                 <span className="block mb-4 text-sm sm:text-base md:text-lg font-semibold tracking-[0.2em] text-white/90">
                   {kicker}{" "}
@@ -101,7 +101,7 @@ export default function WorkHero({
               {title}
               {stackHeadline ? null : " "}
               <span
-                className={`text-transparent bg-clip-text bg-linear-to-r from-purple-light via-cyan to-purple-light [text-shadow:none] drop-shadow-[0_2px_6px_rgb(0_0_0_/80%)]${
+                className={`hero-gradient${
                   stackHeadline ? " block" : ""
                 }`}
               >

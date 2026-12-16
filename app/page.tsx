@@ -22,7 +22,8 @@ export default function Home() {
     <>
       <LandingHero
         kicker="Event Production Company in New York"
-        title="Creating Unforgettable Experiences"
+        title="Creating"
+        highlightedWord="Unforgettable Experiences"
         subtitle="MME Worldwide plans, builds, and runs corporate events, brand activations, and live experiences in New York City and nationwide."
         embedUrl="https://player.vimeo.com/video/1041819066?h=07e5ac4551&background=1&autoplay=1&loop=1&muted=1&controls=0&title=0&byline=0&portrait=0"
         posterSrc="/home/hero/hero-video-poster.png"

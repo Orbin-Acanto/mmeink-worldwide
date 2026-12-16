@@ -19,7 +19,8 @@ export default function EventSeasonalEventsPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/seasonal-events/hero/hero.jpeg"
-        title="Holiday Parties & Seasonal Events"
+        title="Holiday Parties &"
+        highlightedWord="Seasonal Events"
         subtitle="Holiday and seasonal experiences, designed to return"
       />
       <WhatWeDoSection

@@ -690,7 +690,7 @@ export const team = [
     role: "President",
     bio: "Founder of MME Worldwide. For more than 30 years she has built the company around creativity, personalized service, and production capability under one roof.",
     avatar: "/about/team/denise-tardi.webp",
-    linkedin: "#",
+    linkedin: "",
     email: "dtardi@mmeink.com",
   },
   {
@@ -717,7 +717,7 @@ export const team = [
     role: "Director of Operations",
     bio: "Technical expert ensuring flawless execution of complex events with precision and care.",
     avatar: "/about/team/andrew-heaton.webp",
-    linkedin: "#",
+    linkedin: "",
     email: "aheaton@mmeink.com",
   },
   {
@@ -726,7 +726,7 @@ export const team = [
     role: "Director of Events & Production",
     bio: "Dedicated to building lasting partnerships and exceeding client expectations every time.",
     avatar: "/about/team/juan-fuentes.webp",
-    linkedin: "#",
+    linkedin: "",
     email: "jfuentes@mmeink.com",
   },
   {
@@ -735,7 +735,7 @@ export const team = [
     role: "Manager of Events & Production",
     bio: "Keeps events on schedule and on spec, managing production details from planning through load out.",
     avatar: "/about/team/andrea-palacio.webp",
-    linkedin: "#",
+    linkedin: "",
     email: "apalacio@mmeink.com",
   },
   {
@@ -744,7 +744,7 @@ export const team = [
     role: "Director of Creative Fabrication",
     bio: "Builds the sets, scenic, and custom pieces that turn a rendering into something guests can walk into.",
     avatar: "/about/team/herberto-deleon.webp",
-    linkedin: "#",
+    linkedin: "",
     email: "herberto@mmeink.com",
   },
 ];
@@ -798,15 +798,8 @@ export const timeline = [
     description:
       "Founded by Denise Tardi, MME began with a vision to transform the event and production industry through creativity, personalized service, and innovative production capabilities. What started in New York would become the foundation for decades of growth, creativity, and unforgettable experiences.",
     icon: <Award className="w-6 h-6" />,
-    /**
-     * The original Floral Park address. Left undefined until the photograph
-     * lands; the card renders the caption on its own rather than pointing at
-     * a file that is not there yet.
-     */
     image: undefined as string | undefined,
-    imageCaption: "40 Woodbine Court, Floral Park, New York" as
-      | string
-      | undefined,
+    imageCaption: undefined as string | undefined,
   },
   {
     year: "2005",
@@ -1210,7 +1203,7 @@ export const aboutFaqs = [
   {
     question: "Where is MME Worldwide located?",
     answer:
-      "MME Worldwide is headquartered at 140 Florida St, Farmingdale, NY 11735, on Long Island, and works across New York City, South Florida, and other markets.",
+      "MME Worldwide is headquartered in Farmingdale, NY on LI, and works across New York City, South Florida, and other markets.",
   },
 ];
 
@@ -3124,6 +3117,11 @@ export const AudioVisualFAQ = [
     question: "Can you handle hybrid or live streamed events?",
     answer:
       "Absolutely. We offer live streaming and hybrid event solutions, including cameras, switching, audio mixing, and virtual audience integration.",
+    link: {
+      text: "Take a look at our virtual and hybrid event experience",
+      label: "here",
+      href: "/events/virtual-hybrid-events",
+    },
   },
   {
     question: "Do you provide on site technical support during events?",
@@ -3406,14 +3404,14 @@ export const CustomFabricationImageGallery: GalleryImage[] = [
 
 export const CustomFabricationFAQ = [
   {
-    question: "Do you fabricate custom props in NYC?",
-    answer:
-      "Yes. Our shop builds custom props, scenic pieces, dimensional letters, branded bars, and kiosks for events in New York. Our print team can finish them with your artwork.",
-  },
-  {
     question: "What is event fabrication?",
     answer:
       "Event fabrication is the design and building of physical pieces made for an event, such as stages, booths, bars, props, and photo moments. It differs from renting because each piece is made to your size, brand, and venue.",
+  },
+  {
+    question: "Do you fabricate custom props in NYC?",
+    answer:
+      "Yes. Our shop builds custom props, scenic pieces, dimensional letters, branded bars, and kiosks for events in New York. Our print team can finish them with your artwork.",
   },
   {
     question: "What does MMEink offer in custom fabrication?",
@@ -7185,7 +7183,8 @@ export const brochurePages = Array.from({ length: 16 }, (_, index) => ({
 
 export const brochure = {
   eyebrow: "Digital Brochure",
-  title: "The Whole Operation, One Document",
+  title: "The Whole Operation,",
+  titleHighlight: "One Document",
   description:
     "Turn through our capabilities the way you would a printed brochure.",
   heroImage: "/about/brochure/hero/hero.jpg",

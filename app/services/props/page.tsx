@@ -25,7 +25,8 @@ export default function PropsServicePage() {
       <EventTypeHero
         image="/services/props/hero/hero.jpg"
         video="/services/props/hero/hero-video.mp4"
-        title="Event Prop Rentals"
+        title="Event Prop"
+        highlightedWord="Rentals"
         subtitle="Event props and scenic elements that transform a space into an experience"
       />
 

@@ -25,7 +25,8 @@ export default function EventBrandActivationPage() {
       <EventTypeHero
         image="/services/rentals/hero/hero.jpg"
         video="/services/rentals/hero/hero-video.mp4"
-        title="Event & Furniture Rentals"
+        title="Event &"
+        highlightedWord="Furniture Rentals"
         subtitle="Curated event rentals that transform ordinary spaces into extraordinary environments"
       />
 

@@ -74,14 +74,16 @@ export default function OurWorkMarqueSection({
               <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute inset-0 bg-linear-to-t from-black/20 via-transparent to-black/30 opacity-0 group-hover/card:opacity-100 transition-opacity duration-300" />
 
-              <Link
+
+              {/*Removing the link button for now, since it is not needed. If you want to add it back, you can uncomment the code below.*/}
+              {/* <Link
                 href={item.href}
                 className="absolute top-3 right-3 sm:top-4 sm:right-4 z-20"
               >
                 <button className="flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-black shadow-lg hover:-translate-y-0.5 transition-all">
                   <ArrowUpRight strokeWidth={2.4} className="h-4 w-4" />
                 </button>
-              </Link>
+              </Link> */}
 
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 z-10">
                 {item.eventType && (
@@ -97,11 +99,13 @@ export default function OurWorkMarqueSection({
                 </h3>
               </div>
 
-              <Link
+              {/*invisible link overlay being removed as well.*/}
+              {/* <Link
                 href={item.href}
                 className="absolute inset-0"
                 aria-hidden="true"
-              />
+              /> */}
+
             </motion.div>
           ))}
         </div>

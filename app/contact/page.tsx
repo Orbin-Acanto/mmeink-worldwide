@@ -248,10 +248,10 @@ export default function ContactPage() {
               <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-gray-500 uppercase mb-4">
                 Get in Touch
               </p>
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold uppercase text-white mb-6 tracking-tight drop-shadow-2xl">
+              <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold uppercase text-white mb-6 tracking-tight hero-title-shadow">
                 Let's Create
                 <br />
-                <span className="text-transparent bg-clip-text bg-linear-to-r from-purple via-cyan to-purple-light">
+                <span className="hero-gradient">
                   Something Amazing
                 </span>
               </h1>

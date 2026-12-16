@@ -19,7 +19,8 @@ export default function EventCorporateEventsPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/corporate-events/hero/hero.jpg"
-        title="Corporate Event Production"
+        title="Corporate Event"
+        highlightedWord="Production"
         subtitle="From conferences to team building, we create impactful experiences"
       />
       <WhatWeDoSection

@@ -41,8 +41,9 @@ export default function DigitalBrochurePage() {
                 {brochure.eyebrow}
               </span>
 
-              <h1 className="mt-6 text-3xl font-bold uppercase tracking-tight text-white drop-shadow-2xl sm:text-4xl md:text-6xl lg:text-7xl">
-                {brochure.title}
+              <h1 className="mt-6 text-3xl font-bold uppercase tracking-tight text-white hero-title-shadow sm:text-4xl md:text-6xl lg:text-7xl">
+                {brochure.title}{" "}
+                <span className="hero-gradient">{brochure.titleHighlight}</span>
               </h1>
 
               <motion.div

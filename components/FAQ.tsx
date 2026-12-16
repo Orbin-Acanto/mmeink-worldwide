@@ -3,10 +3,13 @@
 import { motion } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
 import { useState } from "react";
+import Link from "next/link";
 
 interface FAQItem {
   question: string;
   answer: string;
+  /** Optional sentence after the answer that ends in a link, e.g. "...here." */
+  link?: { text: string; label: string; href: string };
 }
 
 interface FAQProps {
@@ -86,6 +89,23 @@ export default function FAQ({
                 <div className="px-6 md:px-8 pb-5 md:pb-6">
                   <p className="text-sm md:text-base text-gray-600 leading-relaxed">
                     {faq.answer}
+                    {faq.link && (
+                      <>
+                        {" "}
+                        {faq.link.text}{" "}
+                        <Link
+                          href={faq.link.href}
+                          {...(faq.link.href.startsWith("http") && {
+                            target: "_blank",
+                            rel: "noopener noreferrer",
+                          })}
+                          className="font-semibold text-purple underline underline-offset-4 hover:text-purple-light transition-colors duration-300"
+                        >
+                          {faq.link.label}
+                        </Link>
+                        .
+                      </>
+                    )}
                   </p>
                 </div>
               </motion.div>

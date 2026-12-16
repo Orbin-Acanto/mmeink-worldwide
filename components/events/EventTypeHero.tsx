@@ -11,6 +11,8 @@ interface EventTypeHeroProps {
   /** Part of the still to keep in view when narrow screens crop it. */
   focus?: string;
   title: string;
+  /** Words after the title, shown in the MME gradient. */
+  highlightedWord?: string;
   subtitle?: string;
 }
 
@@ -19,14 +21,17 @@ export default function EventTypeHero({
   video,
   focus,
   title,
+  highlightedWord,
   subtitle,
 }: EventTypeHeroProps) {
+  const fullTitle = highlightedWord ? `${title} ${highlightedWord}` : title;
+
   return (
     <section className="relative w-full h-[60vh] sm:h-[70vh] md:h-[80vh] lg:h-[85vh] overflow-hidden">
       <div className="absolute inset-0">
         <Image
           src={image}
-          alt={title}
+          alt={fullTitle}
           fill
           preload
           sizes="100vw"
@@ -46,8 +51,14 @@ export default function EventTypeHero({
       <div className="relative h-full flex items-center justify-center mt-18">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 md:px-12 lg:px-16 w-full text-center">
           <div className="animate-hero-rise">
-            <h1 className="text-balance text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-6 [text-shadow:0_4px_12px_rgb(0_0_0_/80%),0_2px_4px_rgb(0_0_0_/60%)]">
+            <h1 className="text-balance text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-6 hero-title-shadow">
               {title}
+              {highlightedWord && (
+                <>
+                  {" "}
+                  <span className="hero-gradient">{highlightedWord}</span>
+                </>
+              )}
             </h1>
 
             {subtitle && (

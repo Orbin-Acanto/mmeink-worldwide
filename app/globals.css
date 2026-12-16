@@ -291,7 +291,30 @@ body {
 }
 
 .hero-heading {
-  @apply text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold uppercase text-white mb-4 sm:mb-6 tracking-tight drop-shadow-2xl;
+  @apply text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold uppercase text-white mb-4 sm:mb-6 tracking-tight;
+  text-shadow:
+    0 4px 12px rgb(0 0 0 / 80%),
+    0 2px 4px rgb(0 0 0 / 60%);
+}
+
+/*
+ * Hero headlines, used on every page hero so they all match:
+ * white words with a dark shadow, plus the MME gradient words, which carry
+ * their own shadow. A gradient cannot take text-shadow (it paints over the
+ * gradient), so it uses a drop-shadow filter instead.
+ */
+.hero-title-shadow {
+  text-shadow:
+    0 4px 12px rgb(0 0 0 / 80%),
+    0 2px 4px rgb(0 0 0 / 60%);
+}
+
+.hero-gradient {
+  @apply text-transparent bg-clip-text bg-linear-to-r from-purple-light via-cyan to-purple-light;
+  text-shadow: none;
+  /* Same shadow as the white words (hero-title-shadow), so both read alike. */
+  filter: drop-shadow(0 4px 12px rgb(0 0 0 / 80%))
+    drop-shadow(0 2px 4px rgb(0 0 0 / 60%));
 }
 
 .gradient-text {

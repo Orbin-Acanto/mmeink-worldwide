@@ -18,7 +18,8 @@ export default function EventBrandActivationPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/brand-activations/hero/hero.jpg"
-        title="Brand Activations & Experiential Marketing"
+        title="Brand Activations &"
+        highlightedWord="Experiential Marketing"
         subtitle="Immersive experiences that bring your brand to life"
       />
       <WhatWeDoSection
