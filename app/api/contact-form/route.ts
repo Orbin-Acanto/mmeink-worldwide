@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { checkBotId } from "botid/server";
 import { ratelimit } from "@/lib/rate-limit";
 import { n8nLeadsEnabled, sendToCrm } from "@/lib/fidi-crm";
+import { rfpHeadline, rfpSummary } from "@/lib/rfp-summary";
 
 const HONEYPOT_FIELD = "website";
 
@@ -133,26 +134,32 @@ export async function POST(request: NextRequest) {
 
     const formType = (formData.get("formType") as string) || "contact";
 
+    const field = (name: string) =>
+      ((formData.get(name) as string | null) ?? "").trim();
+    const hour = field("eventStartHour");
+
     const submissionData: Record<string, string> = {
       formType,
       fullName,
-      company: formData.get("company") as string,
-      phone: formData.get("phone") as string,
+      company: field("company"),
+      phone: field("phone"),
       email,
-      eventStartDate: formData.get("eventStartDate") as string,
-      eventStartHour: formData.get("eventStartHour") as string,
-      eventStartMinute: formData.get("eventStartMinute") as string,
-      eventStartPeriod: formData.get("eventStartPeriod") as string,
-      eventType: formData.get("eventType") as string,
-      numberOfGuests: formData.get("numberOfGuests") as string,
-      howDidYouHear: formData.get("howDidYouHear") as string,
-      message: formData.get("message") as string,
-      eventStartTime: `${formData.get("eventStartHour")}:${formData.get(
-        "eventStartMinute"
-      )} ${formData.get("eventStartPeriod")}`,
+      // The contact page sends eventDate, older forms send eventStartDate.
+      eventStartDate: field("eventStartDate") || field("eventDate"),
+      eventStartHour: hour,
+      eventStartMinute: field("eventStartMinute"),
+      eventStartPeriod: field("eventStartPeriod"),
+      eventType: field("eventType"),
+      numberOfGuests: field("numberOfGuests"),
+      howDidYouHear: field("howDidYouHear"),
+      message: field("message"),
+      eventStartTime: hour
+        ? `${hour}:${field("eventStartMinute") || "00"} ${field("eventStartPeriod")}`.trim()
+        : "",
       submittedAt: new Date().toISOString(),
-      page: (formData.get("page") as string) || "/",
+      page: field("page") || "/",
     };
+    let rfpData: Record<string, unknown> | null = null;
 
     // RFP submissions carry a structured payload of every selection made in
     // the multi-step builder. Validate it here so malformed JSON never
@@ -171,7 +178,18 @@ export async function POST(request: NextRequest) {
       }
 
       try {
-        submissionData.rfp = JSON.stringify(JSON.parse(rawRfp));
+        const parsed: unknown = JSON.parse(rawRfp);
+        if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+          throw new Error("RFP is not an object");
+        }
+        rfpData = parsed as Record<string, unknown>;
+        submissionData.rfp = JSON.stringify(rfpData);
+        // Lift the answers Zoho and the CRM have fields for, and give staff a readable summary.
+        const top = rfpHeadline(rfpData);
+        submissionData.eventStartDate ||= top.eventDate;
+        submissionData.eventStartTime ||= top.eventTime;
+        submissionData.numberOfGuests ||= top.guests;
+        submissionData.message = rfpSummary(rfpData);
       } catch {
         return NextResponse.json(
           {
@@ -196,38 +214,67 @@ export async function POST(request: NextRequest) {
       });
     }
 
+    // Plain names the CRM intake maps on its own; the raw answers stay alongside.
+    const crmFields: Record<string, string> = { ...submissionData };
+    delete crmFields.rfp;
     const crm = sendToCrm(
       "FIDI_CRM_CONTACT_KEY",
-      { ...submissionData, attachments: files.map((f) => f.name).join(", ") },
+      {
+        ...crmFields,
+        event_date: submissionData.eventStartDate,
+        guest_count: submissionData.numberOfGuests,
+        how_heard: submissionData.howDidYouHear,
+        ...(rfpData
+          ? {
+              budget: rfpHeadline(rfpData).budget,
+              event_name: rfpHeadline(rfpData).eventName,
+              preferred_venue: rfpHeadline(rfpData).venue,
+              rfp: rfpData,
+            }
+          : {}),
+        attachments: files.map((f) => f.name).join(", "),
+        ...(field("_test") === "1" ? { _test: "1" } : {}),
+      },
       request
     );
 
     let n8nData: unknown = {};
+    let n8nStored = false;
+    // Tests stay out of Zoho, whose new lead rule emails staff.
+    const isTest = field("_test") === "1";
     // n8n also runs as the fallback when it is switched off and the CRM failed.
-    if (n8nLeadsEnabled() || !(await crm)) {
-      const username = process.env.N8N_USERNAME!;
-      const password = process.env.N8N_PASSWORD!;
-      const credentials = Buffer.from(`${username}:${password}`).toString(
-        "base64"
-      );
+    if (!isTest && (n8nLeadsEnabled() || !(await crm))) {
+      try {
+        const username = process.env.N8N_USERNAME!;
+        const password = process.env.N8N_PASSWORD!;
+        const credentials = Buffer.from(`${username}:${password}`).toString(
+          "base64"
+        );
 
-      const n8nResponse = await fetch(process.env.N8N_LEAD_WEBHOOK_URL!, {
-        method: "POST",
-        headers: {
-          Authorization: `Basic ${credentials}`,
-        },
-        body: n8nFormData,
-      });
+        const n8nResponse = await fetch(process.env.N8N_LEAD_WEBHOOK_URL!, {
+          method: "POST",
+          headers: {
+            Authorization: `Basic ${credentials}`,
+          },
+          body: n8nFormData,
+          signal: AbortSignal.timeout(15000),
+        });
 
-      if (!n8nResponse.ok) {
-        const errorText = await n8nResponse.text();
-        console.error("n8n webhook error:", errorText);
-        throw new Error("Failed to send data to n8n");
+        if (n8nResponse.ok) {
+          n8nStored = true;
+          n8nData = await n8nResponse.json().catch(() => ({}));
+        } else {
+          console.error("n8n webhook error:", await n8nResponse.text());
+        }
+      } catch (error) {
+        console.error("n8n webhook unreachable:", error);
       }
-
-      n8nData = await n8nResponse.json();
     }
-    await crm;
+
+    // The visitor only sees an error when neither the CRM nor n8n kept the lead.
+    if (!(await crm) && !n8nStored) {
+      throw new Error("Neither FiDi CRM nor n8n stored the submission");
+    }
 
     return NextResponse.json(
       {

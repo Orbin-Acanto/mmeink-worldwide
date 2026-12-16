@@ -3,22 +3,58 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { track } from "@vercel/analytics";
 import { Facebook, Instagram, Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [honeypot, setHoneypot] = useState("");
+  const [notice, setNotice] = useState<{ ok: boolean; text: string } | null>(
+    null
+  );
+  const pathname = usePathname();
 
   const handleSubscribe = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    setTimeout(() => {
+    setNotice(null);
+    try {
+      const response = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email,
+          website: honeypot,
+          page: pathname,
+          test:
+            new URLSearchParams(window.location.search).get("fidi_test") ===
+            "1",
+        }),
+      });
+      const result = await response.json().catch(() => null);
+      if (response.ok && result?.success) {
+        track("newsletter_subscribed");
+        setSubmitted(true);
+        setEmail("");
+        setNotice({ ok: true, text: result.message });
+        setTimeout(() => setSubmitted(false), 4000);
+      } else {
+        setNotice({
+          ok: false,
+          text: result?.message || "We couldn't sign you up. Please try again.",
+        });
+      }
+    } catch {
+      setNotice({
+        ok: false,
+        text: "We couldn't reach the server. Please check your connection.",
+      });
+    } finally {
       setIsSubmitting(false);
-      setSubmitted(true);
-      setEmail("");
-      setTimeout(() => setSubmitted(false), 3000);
-    }, 1000);
+    }
   };
 
   const eventTypes = [
@@ -76,9 +112,25 @@ export default function Footer() {
               className="flex flex-col sm:flex-row gap-3"
             >
               <input
+                type="text"
+                name="website"
+                value={honeypot}
+                onChange={(e) => setHoneypot(e.target.value)}
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                className="hidden"
+              />
+              <input
                 type="email"
+                name="email"
+                aria-label="Email address"
+                autoComplete="email"
                 value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                onChange={(e) => {
+                  setEmail(e.target.value);
+                  setNotice(null);
+                }}
                 placeholder="ENTER YOUR EMAIL"
                 required
                 className="flex-1 px-6 py-3 bg-transparent border-2 border-white/20 text-white placeholder:text-gray-500 focus:border-purple focus:outline-none transition-colors uppercase text-sm tracking-wider"
@@ -95,6 +147,13 @@ export default function Footer() {
                     : "SUBSCRIBE"}
               </button>
             </form>
+            <p
+              role="status"
+              aria-live="polite"
+              className={`min-h-5 text-sm ${notice?.ok ? "text-cyan" : "text-red-400"}`}
+            >
+              {notice?.text}
+            </p>
           </div>
 
           <div className="flex flex-col justify-center items-start lg:items-end text-left lg:text-right">

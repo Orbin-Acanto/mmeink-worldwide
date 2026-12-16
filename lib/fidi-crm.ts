@@ -1,22 +1,28 @@
-const ENDPOINT = "https://api.crm.fidihospitality.com/api/public/v1/inquiries/";
+const CRM_BASE = "https://api.crm.fidihospitality.com/api/public/v1";
+
+export const CRM_INQUIRIES = `${CRM_BASE}/inquiries/`;
+export const CRM_SUBSCRIBE = `${CRM_BASE}/subscribe/`;
 
 // Cutover switch: set N8N_LEADS_ENABLED=false in Vercel to stop the old n8n to Zoho path.
 export const n8nLeadsEnabled = () => process.env.N8N_LEADS_ENABLED !== "false";
 
-// Copies a website lead to FiDi CRM. Never throws, returns false when the CRM did not store it.
-export async function sendToCrm(
+export type CrmResult = { ok: boolean; status: number; body: unknown };
+
+// Posts to a FiDi CRM public endpoint. Never throws; status 0 means it was never reached.
+export async function postToCrm(
+  endpoint: string,
   keyEnv: string,
   payload: Record<string, unknown>,
   request: Request
-): Promise<boolean> {
+): Promise<CrmResult> {
   const key = process.env[keyEnv];
   if (!key) {
-    console.error(`FiDi CRM intake skipped: ${keyEnv} is not set`);
-    return false;
+    console.error(`FiDi CRM call skipped: ${keyEnv} is not set`);
+    return { ok: false, status: 0, body: null };
   }
 
   try {
-    const response = await fetch(ENDPOINT, {
+    const response = await fetch(endpoint, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -31,10 +37,23 @@ export async function sendToCrm(
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(8000),
     });
-    if (response.status === 201) return true;
-    console.error("FiDi CRM intake error:", response.status, await response.text());
+    const body = await response.json().catch(() => null);
+    if (!response.ok) {
+      console.error("FiDi CRM error:", endpoint, response.status, body);
+    }
+    return { ok: response.ok, status: response.status, body };
   } catch (error) {
-    console.error("FiDi CRM intake unreachable:", error);
+    console.error("FiDi CRM unreachable:", endpoint, error);
+    return { ok: false, status: 0, body: null };
   }
-  return false;
+}
+
+// Copies a website lead to FiDi CRM. True only when the CRM stored it.
+export async function sendToCrm(
+  keyEnv: string,
+  payload: Record<string, unknown>,
+  request: Request
+): Promise<boolean> {
+  const result = await postToCrm(CRM_INQUIRIES, keyEnv, payload, request);
+  return result.status === 201;
 }

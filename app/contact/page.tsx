@@ -153,6 +153,10 @@ export default function ContactPage() {
       });
 
       formDataToSend.set("recaptchaToken", recaptchaToken);
+      // ?fidi_test=1 files a test the CRM keeps apart, with no alert.
+      if (new URLSearchParams(window.location.search).get("fidi_test") === "1") {
+        formDataToSend.set("_test", "1");
+      }
 
       if (formStartTimeRef.current) {
         formDataToSend.set("formStartedAt", String(formStartTimeRef.current));

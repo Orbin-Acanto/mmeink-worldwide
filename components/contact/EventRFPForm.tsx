@@ -573,6 +573,10 @@ export default function EventRFPForm() {
       body.set("website", website);
       body.set("recaptchaToken", recaptchaToken);
       body.set("rfp", JSON.stringify(rfp));
+      // ?fidi_test=1 files a test the CRM keeps apart, with no alert.
+      if (new URLSearchParams(window.location.search).get("fidi_test") === "1") {
+        body.set("_test", "1");
+      }
 
       if (formStartTimeRef.current) {
         body.set("formStartedAt", String(formStartTimeRef.current));
