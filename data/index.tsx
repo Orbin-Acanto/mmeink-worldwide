@@ -6285,6 +6285,11 @@ export const ThemedEventsImageGallery: GalleryImage[] = [
     src: "/events/themed-events/gallery/gallery-04.jpg",
     alt: "Circus marquee letters with a tiger and camel above the city lights",
   },
+  {
+    id: "23",
+    src: "/events/themed-events/gallery/gallery-23.png",
+    alt: "Creepy circus buffet with a ringmaster, clown and skeletons under lit CIRCUS letters",
+  },
 ];
 
 export const ThemedEventsFAQ = [
@@ -6431,6 +6436,46 @@ export const SeasonalEventsImageGallery: GalleryImage[] = [
     id: "12",
     src: "/events/seasonal-events/gallery/gallery-12.jpeg",
     alt: "Warm apple cider stand dressed with ivy, pumpkins and fall flowers",
+  },
+  {
+    id: "13",
+    src: "/events/seasonal-events/gallery/gallery-13.png",
+    alt: "Fall festival walkway with picket fences, corn stalks, mums and pumpkins",
+  },
+  {
+    id: "14",
+    src: "/events/seasonal-events/gallery/gallery-14.png",
+    alt: "NYU alumni party with a glowing crescent moon, stars and a fountain centerpiece",
+  },
+  {
+    id: "15",
+    src: "/events/seasonal-events/gallery/gallery-15.png",
+    alt: "St. Patrick's Day shamrock arch with a rainbow and flower beds",
+  },
+  {
+    id: "16",
+    src: "/events/seasonal-events/gallery/gallery-16.png",
+    alt: "Halloween performers in clown and zombie makeup beside a red lit bar",
+  },
+  {
+    id: "17",
+    src: "/events/seasonal-events/gallery/gallery-17.png",
+    alt: "Spring dinner in a grand ballroom with white rabbits, painted eggs and tulips",
+  },
+  {
+    id: "18",
+    src: "/events/seasonal-events/gallery/gallery-18.png",
+    alt: "Spring cocktail bar with blossom branches, rabbit statues and pastel tables",
+  },
+  {
+    id: "19",
+    src: "/events/seasonal-events/gallery/gallery-19.png",
+    alt: "Autumn lounge with hay bales, barrel tables, pumpkins and an orange tree",
+  },
+  {
+    id: "20",
+    src: "/events/seasonal-events/gallery/gallery-20.png",
+    alt: "Haunted graveyard scene with a lantern holding gravedigger and skeletons",
   },
 ];
 

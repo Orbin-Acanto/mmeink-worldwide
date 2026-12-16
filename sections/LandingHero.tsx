@@ -1,10 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import Button from "@/components/Button";
-import { BRAND } from "@/lib/seo";
 
 interface LandingHeroProps {
   /** Small first line of the H1, above the brand line. */
@@ -42,7 +40,6 @@ export default function LandingHero({
 }: LandingHeroProps) {
   const fullTitle = highlightedWord ? `${title} ${highlightedWord}` : title;
   const [pageLoaded, setPageLoaded] = useState(false);
-  const [instagram, facebook] = BRAND.social;
 
   // The Vimeo player is heavy, so it mounts once the page itself has loaded.
   useEffect(() => {
@@ -117,38 +114,6 @@ export default function LandingHero({
       <div className="absolute inset-0 bg-black/40 z-10" />
 
       <div className="absolute inset-0 bg-linear-to-b from-black/30 via-transparent to-black/70 z-10" />
-
-      {/* Social Icons - Bottom Left */}
-      <div className="absolute bottom-6 left-4 md:bottom-6 md:left-6 z-30 flex flex-col gap-4">
-        <Link
-          href={facebook}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-white/70 hover:bg-white/30 cursor-pointer backdrop-blur-sm transition-all duration-300 group"
-        >
-          <Image
-            src="/shared/icons/facebook.svg"
-            alt="Facebook"
-            width={20}
-            height={20}
-            className="w-5 h-5 md:w-6 md:h-6 opacity-80 group-hover:opacity-100 transition-opacity"
-          />
-        </Link>
-        <Link
-          href={instagram}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-white/70 hover:bg-white/30 cursor-pointer backdrop-blur-sm transition-all duration-300 group"
-        >
-          <Image
-            src="/shared/icons/instagram.svg"
-            alt="Instagram"
-            width={20}
-            height={20}
-            className="w-5 h-5 md:w-6 md:h-6 opacity-80 group-hover:opacity-100 transition-opacity"
-          />
-        </Link>
-      </div>
 
       {/* Content Container */}
       <div className="relative z-20 flex items-center justify-center h-full px-4 sm:px-6 lg:px-8">
