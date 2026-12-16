@@ -281,9 +281,11 @@ function FeaturedWorkCarousel({
               transition={{ duration: 0.6, delay: 0.2 }}
               viewport={{ once: true }}
             >
-              <p className="text-purple-400 text-sm sm:text-base font-semibold uppercase tracking-wider mb-2">
-                {currentImage.client}
-              </p>
+              {currentImage.client && (
+                <p className="text-purple-400 text-sm sm:text-base font-semibold uppercase tracking-wider mb-2">
+                  {currentImage.client}
+                </p>
+              )}
               <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white">
                 {currentImage.title}
               </h3>

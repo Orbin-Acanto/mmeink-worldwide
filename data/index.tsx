@@ -1039,37 +1039,68 @@ export const homeMarqueeProjects = withArtwork([
   "/home/work-marquee/marquee-12.jpg",
 ]);
 
-/** Scrolling band on the events overview page. */
-export const eventsMarqueeProjects = withArtwork([
-  "/events/work-marquee/marquee-01.jpg",
-  "/events/work-marquee/marquee-02.jpg",
-  "/events/work-marquee/marquee-03.jpg",
-  "/events/work-marquee/marquee-04.jpg",
-  "/events/work-marquee/marquee-05.jpg",
-  "/events/work-marquee/marquee-06.jpg",
-  "/events/work-marquee/marquee-07.jpg",
-  "/events/work-marquee/marquee-08.jpg",
-  "/events/work-marquee/marquee-09.jpg",
-  "/events/work-marquee/marquee-10.jpg",
-  "/events/work-marquee/marquee-11.jpg",
-  "/events/work-marquee/marquee-12.jpg",
-]);
+/**
+ * Scrolling band on the events overview page. Unlike the other two bands this
+ * one has its own photography, one frame per client, so each card carries its
+ * own title rather than borrowing one of the twelve projects. The band shows
+ * as many cards as are listed here.
+ */
+const eventsMarquee: [title: string, eventType: string][] = [
+  ["ASICS Gel Runs Deep Launch", "Product Launch"],
+  ["Spotify Fit Check", "Brand Activation"],
+  ["Samsung Smart TV Showcase", "Product Launch"],
+  ["Virtusa Virtuosity 2016", "Conference"],
+  ["Womenterprise Summit", "Conference"],
+  ["S.Pellegrino Beach Sampling", "Brand Activation"],
+  ["adidas Basketball Experience", "Brand Activation"],
+  ["National Foods Trade Show Booth", "Trade Show"],
+  ["Volkswagen ID. Buzz Pop Up", "Brand Activation"],
+  ["The Estée Edit Launch Lounge", "Product Launch"],
+  ["Banana Republic x Magnolia Bakery", "Brand Activation"],
+  ["AMAFFI Holiday Storefront", "Seasonal"],
+  ["Illuminated Gala Dinner", "Gala"],
+  ["Formula E New York City ePrix", "Sporting Event"],
+  ["Financial Analytics Summit", "Conference"],
+];
 
-/** Rotating showcase at the foot of the services overview page. */
-export const servicesFeaturedProjects = withArtwork([
-  "/services/featured-projects/project-01.jpg",
-  "/services/featured-projects/project-02.jpg",
-  "/services/featured-projects/project-03.jpg",
-  "/services/featured-projects/project-04.jpg",
-  "/services/featured-projects/project-05.jpg",
-  "/services/featured-projects/project-06.jpg",
-  "/services/featured-projects/project-07.jpg",
-  "/services/featured-projects/project-08.jpg",
-  "/services/featured-projects/project-09.jpg",
-  "/services/featured-projects/project-10.jpg",
-  "/services/featured-projects/project-11.jpg",
-  "/services/featured-projects/project-12.jpg",
-]);
+export const eventsMarqueeProjects: Project[] = eventsMarquee.map(
+  ([title, eventType], index) => {
+    const number = String(index + 1).padStart(2, "0");
+    return {
+      id: `events-marquee-${number}`,
+      title,
+      venue: "",
+      eventType,
+      category: "",
+      image: `/events/work-marquee/marquee-${number}.jpg`,
+      href: "/work",
+    };
+  }
+);
+
+/**
+ * Rotating showcase at the foot of the services overview page: eleven of the
+ * eleven projects, each paired with its photo by project id. The photo files
+ * run project-01 to project-11.
+ */
+export const servicesFeaturedProjects: Project[] = (
+  [
+    ["1", "/services/featured-projects/project-01.png"],
+    ["2", "/services/featured-projects/project-02.png"],
+    ["3", "/services/featured-projects/project-03.png"],
+    ["4", "/services/featured-projects/project-04.png"],
+    ["5", "/services/featured-projects/project-05.png"],
+    ["6", "/services/featured-projects/project-06.png"],
+    ["7", "/services/featured-projects/project-07.png"],
+    ["8", "/services/featured-projects/project-08.jpg"],
+    ["9", "/services/featured-projects/project-09.jpg"],
+    ["10", "/services/featured-projects/project-10.png"],
+    ["11", "/services/featured-projects/project-11.png"],
+  ] as const
+).map(([id, image]) => ({
+  ...projects.find((project) => project.id === id)!,
+  image,
+}));
 
 export const steps: Step[] = [
   {
@@ -2504,77 +2535,77 @@ export const VirtualHyrbidCaseStudiesData = [
 export const VirtualHyrbidImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/virtual-hybrid-events/gallery/gallery-01.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-01.jpg",
     alt: "DJ booth beside a costumed superhero on a themed studio set",
   },
   {
     id: "2",
-    src: "/events/virtual-hybrid-events/gallery/gallery-02.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-02.jpg",
     alt: "Green screen studio with presenters and a camera crew",
   },
   {
     id: "3",
-    src: "/events/virtual-hybrid-events/gallery/gallery-03.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-03.jpg",
     alt: "Full ballroom watching a keynote on a large screen",
   },
   {
     id: "4",
-    src: "/events/virtual-hybrid-events/gallery/gallery-04.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-04.jpg",
     alt: "Studio camera and monitors in front of a fitness themed backdrop",
   },
   {
     id: "5",
-    src: "/events/virtual-hybrid-events/gallery/gallery-05.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-05.jpg",
     alt: "Operator running a live broadcast from a studio desk",
   },
   {
     id: "6",
-    src: "/events/virtual-hybrid-events/gallery/gallery-06.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-06.jpg",
     alt: "Underwater themed set with a live streaming control table",
   },
   {
     id: "7",
-    src: "/events/virtual-hybrid-events/gallery/gallery-07.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-07.jpg",
     alt: "Keynote speaker on an LED wall in front of a seated audience",
   },
   {
     id: "8",
-    src: "/events/virtual-hybrid-events/gallery/gallery-08.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-08.jpg",
     alt: "Camera crew filming a mermaid performer on an undersea set",
   },
   {
     id: "9",
-    src: "/events/virtual-hybrid-events/gallery/gallery-09.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-09.jpg",
     alt: "Broadcast camera covering a ballroom general session",
   },
   {
     id: "10",
-    src: "/events/virtual-hybrid-events/gallery/gallery-10.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-10.jpg",
     alt: "Small studio with a camera, lights and a whiteboard for remote presenters",
   },
   {
     id: "11",
-    src: "/events/virtual-hybrid-events/gallery/gallery-11.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-11.jpg",
     alt: "Presenter rehearsing on a studio set surrounded by cameras",
   },
   {
     id: "12",
-    src: "/events/virtual-hybrid-events/gallery/gallery-12.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-12.jpg",
     alt: "Technician running live graphics beside a costumed performer",
   },
   {
     id: "13",
-    src: "/events/virtual-hybrid-events/gallery/gallery-13.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-13.jpg",
     alt: "Two camera studio set ready for a live broadcast",
   },
   {
     id: "14",
-    src: "/events/virtual-hybrid-events/gallery/gallery-14.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-14.jpg",
     alt: "Host on set beside a screen for a virtual birthday celebration",
   },
   {
     id: "15",
-    src: "/events/virtual-hybrid-events/gallery/gallery-15.jpeg",
+    src: "/events/virtual-hybrid-events/gallery/gallery-15.jpg",
     alt: "Presenter at a podium while an operator runs the stream",
   },
 ];
@@ -3541,167 +3572,82 @@ export const RentalImageGallery = [
   {
     id: "2",
     src: "/services/rentals/gallery/gallery-02.jpg",
-    alt: "Stage lighting rental with truss and uplighting",
+    alt: "LED video wall rental for corporate events",
   },
   {
     id: "3",
     src: "/services/rentals/gallery/gallery-03.jpg",
-    alt: "LED video wall rental for corporate events",
+    alt: "Wireless microphone rental for conferences and panels",
   },
   {
     id: "4",
     src: "/services/rentals/gallery/gallery-04.jpg",
-    alt: "Projection equipment rental for live presentations",
+    alt: "Truss and rigging rental for event production",
   },
   {
     id: "5",
     src: "/services/rentals/gallery/gallery-05.jpg",
-    alt: "Live event production equipment rental setup",
+    alt: "Event lighting rental with color changing LED fixtures",
   },
   {
     id: "6",
     src: "/services/rentals/gallery/gallery-06.jpg",
-    alt: "Concert sound system rental with speakers and mixing console",
+    alt: "Audio speaker rental for indoor and outdoor events",
   },
   {
     id: "7",
     src: "/services/rentals/gallery/gallery-07.jpg",
-    alt: "Live streaming equipment rental for hybrid events",
+    alt: "Lighting control console rental for event production",
   },
   {
     id: "8",
     src: "/services/rentals/gallery/gallery-08.jpg",
-    alt: "Wireless microphone rental for conferences and panels",
+    alt: "Camera and broadcast equipment rental for live events",
   },
   {
     id: "9",
     src: "/services/rentals/gallery/gallery-09.jpg",
-    alt: "DJ equipment rental including mixers and turntables",
+    alt: "Event power distribution and cabling rental",
   },
   {
     id: "10",
     src: "/services/rentals/gallery/gallery-10.jpg",
-    alt: "Professional video production equipment rental",
+    alt: "Professional microphone and audio accessory rental",
   },
   {
     id: "11",
     src: "/services/rentals/gallery/gallery-11.jpg",
-    alt: "Moving head light rental for dynamic stage lighting",
+    alt: "Event staging and riser rental setup",
   },
   {
     id: "12",
     src: "/services/rentals/gallery/gallery-12.jpg",
-    alt: "Truss and rigging rental for event production",
+    alt: "Event lighting package rental for corporate functions",
   },
   {
     id: "13",
     src: "/services/rentals/gallery/gallery-13.jpg",
-    alt: "Event lighting rental with color changing LED fixtures",
+    alt: "Professional speaker stack rental for concerts",
   },
   {
     id: "14",
     src: "/services/rentals/gallery/gallery-14.jpg",
-    alt: "Audio speaker rental for indoor and outdoor events",
-  },
-  {
-    id: "15",
-    src: "/services/rentals/gallery/gallery-15.jpg",
-    alt: "Stage platform rental for live performances",
-  },
-  {
-    id: "16",
-    src: "/services/rentals/gallery/gallery-16.jpg",
-    alt: "Large scale LED screen rental for event backdrops",
-  },
-  {
-    id: "17",
-    src: "/services/rentals/gallery/gallery-17.jpg",
-    alt: "Lighting control console rental for event production",
-  },
-  {
-    id: "18",
-    src: "/services/rentals/gallery/gallery-18.jpg",
-    alt: "Camera and broadcast equipment rental for live events",
-  },
-  {
-    id: "19",
-    src: "/services/rentals/gallery/gallery-19.jpg",
-    alt: "Event power distribution and cabling rental",
-  },
-  {
-    id: "20",
-    src: "/services/rentals/gallery/gallery-20.jpg",
-    alt: "Professional microphone and audio accessory rental",
-  },
-  {
-    id: "21",
-    src: "/services/rentals/gallery/gallery-21.jpg",
-    alt: "Event staging and riser rental setup",
-  },
-  {
-    id: "22",
-    src: "/services/rentals/gallery/gallery-22.jpg",
-    alt: "Lighting truss rental with suspended fixtures",
-  },
-  {
-    id: "23",
-    src: "/services/rentals/gallery/gallery-23.jpg",
-    alt: "Portable sound system rental for small events",
-  },
-  {
-    id: "24",
-    src: "/services/rentals/gallery/gallery-24.jpg",
-    alt: "Video switcher and control equipment rental",
-  },
-  {
-    id: "25",
-    src: "/services/rentals/gallery/gallery-25.jpg",
-    alt: "Event lighting package rental for corporate functions",
-  },
-  {
-    id: "26",
-    src: "/services/rentals/gallery/gallery-26.jpg",
-    alt: "Professional speaker stack rental for concerts",
-  },
-  {
-    id: "27",
-    src: "/services/rentals/gallery/gallery-27.jpg",
-    alt: "Stage backdrop and scenic rental for events",
-  },
-  {
-    id: "28",
-    src: "/services/rentals/gallery/gallery-28.jpg",
-    alt: "AV equipment rental for conferences and meetings",
-  },
-  {
-    id: "29",
-    src: "/services/rentals/gallery/gallery-29.jpg",
     alt: "Lighting and audio rental setup during event load in",
   },
   {
-    id: "30",
-    src: "/services/rentals/gallery/gallery-30.jpg",
-    alt: "Event production rental equipment in use on site",
-  },
-  {
-    id: "31",
-    src: "/services/rentals/gallery/gallery-31.jpg",
-    alt: "High quality event rental equipment prepared for setup",
-  },
-  {
-    id: "32",
-    src: "/services/rentals/gallery/gallery-32.jpg",
-    alt: "Complete AV rental solution for large scale events",
-  },
-  {
-    id: "33",
-    src: "/services/rentals/gallery/gallery-33.jpg",
+    id: "15",
+    src: "/services/rentals/gallery/gallery-16.jpg",
     alt: "Professional lighting and staging rental configuration",
   },
   {
-    id: "34",
-    src: "/services/rentals/gallery/gallery-34.jpg",
-    alt: "Reliable event rental equipment supporting live production",
+    id: "16",
+    src: "/services/rentals/gallery/gallery-17.png",
+    alt: "Clawfoot bathtub filled with mini champagne bottles beside a bar cart",
+  },
+  {
+    id: "17",
+    src: "/services/rentals/gallery/gallery-18.png",
+    alt: "Tufted black leather sofas and gold side tables in a wood paneled room",
   },
 ];
 
@@ -3858,172 +3804,87 @@ export const DesignDecorImageGallery = [
   {
     id: "1",
     src: "/services/design-decor/gallery/gallery-01.jpg",
-    alt: "Elegant crystal candle centerpieces on modern event dining tables",
+    alt: "Themed event tablescape with custom signage and warm ambient lighting",
   },
   {
     id: "2",
     src: "/services/design-decor/gallery/gallery-02.jpg",
-    alt: "Modern lounge furniture setup with illuminated cocktail tables",
+    alt: "Cathedral style event space with dramatic blue uplighting and banquet seating",
   },
   {
     id: "3",
     src: "/services/design-decor/gallery/gallery-03.jpg",
-    alt: "Themed event tablescape with custom signage and warm ambient lighting",
+    alt: "Romantic wedding reception decor with floral centerpieces and soft draping",
   },
   {
     id: "4",
     src: "/services/design-decor/gallery/gallery-04.jpg",
-    alt: "Cathedral style event space with dramatic blue uplighting and banquet seating",
+    alt: "Indoor garden inspired event decor with floral installations and lighting",
   },
   {
     id: "5",
     src: "/services/design-decor/gallery/gallery-05.jpg",
-    alt: "Romantic wedding reception decor with floral centerpieces and soft draping",
+    alt: "Upscale indoor cafe style seating with umbrellas and bistro tables",
   },
   {
     id: "6",
     src: "/services/design-decor/gallery/gallery-06.jpg",
-    alt: "Winter themed lounge decor with illuminated tables and seasonal accents",
+    alt: "Modern lounge vignette with white seating and ambient accent lighting",
   },
   {
     id: "7",
     src: "/services/design-decor/gallery/gallery-07.jpg",
-    alt: "Green hedge wall backdrop with event branding and styled seating",
+    alt: "Contemporary event space with magenta lighting and modular lounge seating",
   },
   {
     id: "8",
     src: "/services/design-decor/gallery/gallery-08.jpg",
-    alt: "Indoor garden inspired event decor with floral installations and lighting",
+    alt: "Floral garden entrance installation with greenery and decorative archways",
   },
   {
     id: "9",
     src: "/services/design-decor/gallery/gallery-09.jpg",
-    alt: "Upscale indoor cafe style seating with umbrellas and bistro tables",
+    alt: "Grand ballroom reception with warm uplighting and elegant table settings",
   },
   {
     id: "10",
     src: "/services/design-decor/gallery/gallery-10.jpg",
-    alt: "Luxury banquet setup with tall floral arrangements and chandeliers",
+    alt: "Tent style event decor with chandeliers, cocktail tables, and greenery",
   },
   {
     id: "11",
     src: "/services/design-decor/gallery/gallery-11.jpg",
-    alt: "Modern lounge vignette with white seating and ambient accent lighting",
+    alt: "Long banquet table with floral runner and gold accented place settings",
   },
   {
     id: "12",
     src: "/services/design-decor/gallery/gallery-12.jpg",
-    alt: "Contemporary event space with magenta lighting and modular lounge seating",
+    alt: "Custom designed event lounge with soft seating and accent lighting",
   },
   {
     id: "13",
     src: "/services/design-decor/gallery/gallery-13.jpg",
-    alt: "Floral garden entrance installation with greenery and decorative archways",
+    alt: "Luxury event decor featuring layered lighting and modern furniture",
   },
   {
     id: "14",
     src: "/services/design-decor/gallery/gallery-14.jpg",
-    alt: "Grand ballroom reception with warm uplighting and elegant table settings",
+    alt: "Romantic event tablescape with candles, florals, and refined linens",
   },
   {
     id: "15",
     src: "/services/design-decor/gallery/gallery-15.jpg",
-    alt: "Modern mirrored wall installation with ambient purple event lighting",
+    alt: "Stylish social event environment with coordinated decor and lighting design",
   },
   {
     id: "16",
     src: "/services/design-decor/gallery/gallery-16.jpg",
-    alt: "Stylish bar and lounge setup with hanging decor and mood lighting",
+    alt: "Premium event space styling with dramatic lighting and curated furniture",
   },
   {
     id: "17",
     src: "/services/design-decor/gallery/gallery-17.jpg",
-    alt: "Branded dessert display with floral accents and curated table styling",
-  },
-  {
-    id: "18",
-    src: "/services/design-decor/gallery/gallery-18.jpg",
-    alt: "Tent style event decor with chandeliers, cocktail tables, and greenery",
-  },
-  {
-    id: "19",
-    src: "/services/design-decor/gallery/gallery-19.jpg",
-    alt: "Long banquet table with floral runner and gold accented place settings",
-  },
-  {
-    id: "20",
-    src: "/services/design-decor/gallery/gallery-20.jpg",
-    alt: "Colorful candy wall display as part of playful event decor installation",
-  },
-  {
-    id: "21",
-    src: "/services/design-decor/gallery/gallery-21.jpg",
-    alt: "Custom designed event lounge with soft seating and accent lighting",
-  },
-  {
-    id: "22",
-    src: "/services/design-decor/gallery/gallery-22.jpg",
-    alt: "Luxury event decor featuring layered lighting and modern furniture",
-  },
-  {
-    id: "23",
-    src: "/services/design-decor/gallery/gallery-23.jpg",
-    alt: "Elegant corporate event setup with neutral tones and floral accents",
-  },
-  {
-    id: "24",
-    src: "/services/design-decor/gallery/gallery-24.jpg",
-    alt: "Chic cocktail reception decor with illuminated furniture and bar styling",
-  },
-  {
-    id: "25",
-    src: "/services/design-decor/gallery/gallery-25.jpg",
-    alt: "Romantic event tablescape with candles, florals, and refined linens",
-  },
-  {
-    id: "26",
-    src: "/services/design-decor/gallery/gallery-26.jpg",
-    alt: "Modern event design with clean lines, ambient lighting, and lounge seating",
-  },
-  {
-    id: "27",
-    src: "/services/design-decor/gallery/gallery-27.jpg",
-    alt: "Upscale indoor event decor with custom lighting and contemporary furnishings",
-  },
-  {
-    id: "28",
-    src: "/services/design-decor/gallery/gallery-28.jpg",
-    alt: "Stylish social event environment with coordinated decor and lighting design",
-  },
-  {
-    id: "29",
-    src: "/services/design-decor/gallery/gallery-29.jpg",
-    alt: "Premium event space styling with dramatic lighting and curated furniture",
-  },
-  {
-    id: "30",
-    src: "/services/design-decor/gallery/gallery-30.jpg",
     alt: "Sophisticated event lounge area designed for guest comfort and flow",
-  },
-  {
-    id: "31",
-    src: "/services/design-decor/gallery/gallery-31.jpg",
-    alt: "Elegant evening event decor with warm lighting and refined finishes",
-  },
-  {
-    id: "32",
-    src: "/services/design-decor/gallery/gallery-32.jpg",
-    alt: "Contemporary event atmosphere created through lighting and decor styling",
-  },
-  {
-    id: "33",
-    src: "/services/design-decor/gallery/gallery-33.jpg",
-    alt: "High end event design featuring layered textures and ambient illumination",
-  },
-  {
-    id: "34",
-    src: "/services/design-decor/gallery/gallery-34.jpg",
-    alt: "Timeless event decor setup blending modern elements with classic elegance",
   },
 ];
 
@@ -4452,68 +4313,88 @@ export const PrintingCaseStudiesData = [
 export const PrintingImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/services/printing/gallery/gallery-01.jpg",
-    alt: "Rhum Barbancourt branded booth with printed tropical wall graphics and hedge display",
+    src: "/services/printing/gallery/gallery-01.png",
+    alt: "YSL Beauté red brand wall with product display plinths",
   },
   {
     id: "2",
-    src: "/services/printing/gallery/gallery-02.jpg",
-    alt: "Printed vertical event banners in a marble rotunda with green uplighting",
+    src: "/services/printing/gallery/gallery-02.png",
+    alt: "Sponsor wall with printed logos set in a columned frame",
   },
   {
     id: "3",
-    src: "/services/printing/gallery/gallery-03.jpg",
-    alt: "Step and repeat backdrop with red carpet and stanchions for a premiere event",
+    src: "/services/printing/gallery/gallery-03.png",
+    alt: "Backlit KX step and repeat backdrop",
   },
   {
     id: "4",
-    src: "/services/printing/gallery/gallery-04.jpg",
-    alt: "Printed window graphics for IBM Watson Financial Services at a conference",
+    src: "/services/printing/gallery/gallery-04.png",
+    alt: "Lit Next Big Thing beauty counters with painted bar stools",
   },
   {
     id: "5",
-    src: "/services/printing/gallery/gallery-05.jpg",
-    alt: "White Walker by Johnnie Walker window graphics with Game of Thrones artwork",
+    src: "/services/printing/gallery/gallery-05.png",
+    alt: "Rolling Rock wrapped column at a fan event",
   },
   {
     id: "6",
-    src: "/services/printing/gallery/gallery-06.jpg",
-    alt: "Market Movers Investor Summit registration desk with printed panels and banners",
+    src: "/services/printing/gallery/gallery-06.png",
+    alt: "Philadelphia Youth Basketball mural wall with a brick edge",
   },
   {
     id: "7",
-    src: "/services/printing/gallery/gallery-07.jpg",
-    alt: "OpenText Summit registration desk with printed facade panels and pull up banners",
+    src: "/services/printing/gallery/gallery-07.png",
+    alt: "OpenText Summit registration booth and pull up banner",
   },
   {
     id: "8",
-    src: "/services/printing/gallery/gallery-08.jpg",
-    alt: "Large format printed mural wall for a Philadelphia youth basketball program",
+    src: "/services/printing/gallery/gallery-08.png",
+    alt: "Market Movers Investor Summit registration desks and banners",
   },
   {
     id: "9",
-    src: "/services/printing/gallery/gallery-09.jpg",
-    alt: "Rolling Rock printed column wrap at a stadium concourse activation",
+    src: "/services/printing/gallery/gallery-09.png",
+    alt: "White Walker by Johnnie Walker window graphics",
   },
   {
     id: "10",
-    src: "/services/printing/gallery/gallery-10.jpg",
-    alt: "Sephora Next Big Thing retail display with printed counter graphics",
+    src: "/services/printing/gallery/gallery-10.png",
+    alt: "IBM Watson Financial Services window graphics above a panel stage",
   },
   {
     id: "11",
-    src: "/services/printing/gallery/gallery-11.jpg",
-    alt: "KX branded step and repeat backdrop for a corporate press event",
+    src: "/services/printing/gallery/gallery-11.png",
+    alt: "Gossip Girl step and repeat with a red carpet and stanchions",
   },
   {
     id: "12",
-    src: "/services/printing/gallery/gallery-12.jpg",
-    alt: "Illuminated sponsor wall with printed logos in a custom architectural frame",
+    src: "/services/printing/gallery/gallery-12.png",
+    alt: "Printed banners under a grand staircase with green uplighting",
   },
   {
     id: "13",
-    src: "/services/printing/gallery/gallery-13.jpg",
-    alt: "YSL Beauté printed brand wall with product display plinths",
+    src: "/services/printing/gallery/gallery-13.png",
+    alt: "Rhum Barbancourt booth with printed walls and a white porch swing",
+  },
+  {
+    id: "14",
+    src: "/services/printing/gallery/gallery-14.gif",
+    alt: "Sponsor step and repeat for the Politecnico di Milano alumni event",
+  },
+  {
+    id: "15",
+    src: "/services/printing/gallery/gallery-15.png",
+    alt: "Maëlys liquid collagen counter and prize wheel in a beauty store",
+  },
+  {
+    id: "16",
+    src: "/services/printing/gallery/gallery-16.png",
+    alt: "Clase Azul Taste the Sunset backdrop overlooking the river",
+  },
+  {
+    id: "17",
+    src: "/services/printing/gallery/gallery-17.png",
+    alt: "Nike LeBron Fit for a King counters and Forever King wall",
   },
 ];
 
@@ -4995,63 +4876,38 @@ export const ThemesCaseStudiesData = [
 export const ThemesImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/services/themes/gallery/gallery-01.jpg",
-    alt: "Walk through tunnel lined with LED tubes for a rock and roll theme",
+    src: "/services/themes/gallery/gallery-01.png",
+    alt: "Pirate theme with a skull flag, treasure chest, gold coins and a life size pirate",
   },
   {
     id: "2",
-    src: "/services/themes/gallery/gallery-02.jpg",
-    alt: "Oversized masquerade mask mounted on a black marble wall",
+    src: "/services/themes/gallery/gallery-02.png",
+    alt: "Central Park winter scene with snow, a stone fountain, park bench and lamp posts",
   },
   {
     id: "3",
-    src: "/services/themes/gallery/gallery-03.jpg",
-    alt: "Vintage ice cream cart with sundae toppings",
+    src: "/services/themes/gallery/gallery-03.png",
+    alt: "Halloween dinner with giant skeletons, cobwebbed tables and amber uplighting",
   },
   {
     id: "4",
-    src: "/services/themes/gallery/gallery-04.jpg",
-    alt: "Rustic lemonade stand with fresh lemons and pink flowers",
+    src: "/services/themes/gallery/gallery-04.png",
+    alt: "Havana display with Panama hats, cigar boxes, a pineapple and tropical flowers",
   },
   {
     id: "5",
-    src: "/services/themes/gallery/gallery-05.jpg",
-    alt: "Wood paneled mansion styled for a 1920s party",
+    src: "/services/themes/gallery/gallery-05.png",
+    alt: "Speakeasy corner with feather centerpieces, a champagne bathtub and brick walls",
   },
   {
     id: "6",
-    src: "/services/themes/gallery/gallery-06.jpg",
-    alt: "Flapper hostess with a bathtub full of champagne",
+    src: "/services/themes/gallery/gallery-06.png",
+    alt: "Havana Nights walkway with Cuban flags, painted buoys and tropical greenery",
   },
   {
     id: "7",
-    src: "/services/themes/gallery/gallery-07.jpg",
-    alt: "Pirate themed table with skulls, black candles and a Jolly Roger flag",
-  },
-  {
-    id: "8",
-    src: "/services/themes/gallery/gallery-08.jpg",
-    alt: "New York hot dog cart at a corporate holiday party",
-  },
-  {
-    id: "9",
-    src: "/services/themes/gallery/gallery-09.jpg",
-    alt: "Havana Nights welcome scene with palms, lanterns and a guitar",
-  },
-  {
-    id: "10",
-    src: "/services/themes/gallery/gallery-10.jpg",
-    alt: "Cuban market cart stocked with straw hats",
-  },
-  {
-    id: "11",
-    src: "/services/themes/gallery/gallery-11.jpg",
-    alt: "Speakeasy street scene with brick walls, barrels and a crystal chandelier",
-  },
-  {
-    id: "12",
-    src: "/services/themes/gallery/gallery-12.jpg",
-    alt: "Bank vault backdrop with an open door and shelves of cash",
+    src: "/services/themes/gallery/gallery-07.png",
+    alt: "Flapper performer in pearls, sequins and a feathered headpiece",
   },
 ];
 
@@ -5209,18 +5065,33 @@ export const PropsImageGallery: GalleryImage[] = [
   },
   {
     id: "10",
-    src: "/services/props/gallery/gallery-10.jpg",
-    alt: "Lit winter arch with a ski chair bench, snow and frosted trees",
+    src: "/services/props/gallery/gallery-10.png",
+    alt: "Ski lift chair photo moment with lit birch trees, gnomes and snow",
   },
   {
     id: "11",
-    src: "/services/props/gallery/gallery-11.jpg",
-    alt: "Vintage circus set with a cannon, barrels, wagon wheels and a giant mallet",
+    src: "/services/props/gallery/gallery-11.png",
+    alt: "Carnival props with a circus cannon, wagon wheels, barrels and a giant mallet",
   },
   {
     id: "12",
-    src: "/services/props/gallery/gallery-12.jpg",
-    alt: "Bronze style figure reading on a park bench beside potted palms",
+    src: "/services/props/gallery/gallery-12.png",
+    alt: "Living statue on a park bench beside potted palms",
+  },
+  {
+    id: "13",
+    src: "/services/props/gallery/gallery-13.png",
+    alt: "Hot cocoa display with a plush snowman, frosted tree and gift box",
+  },
+  {
+    id: "14",
+    src: "/services/props/gallery/gallery-14.png",
+    alt: "Vintage doll prop in a white dress under colored party lights",
+  },
+  {
+    id: "15",
+    src: "/services/props/gallery/gallery-15.png",
+    alt: "Haunted wagon with glowing skeletons, tombstones and candles",
   },
 ];
 
@@ -6306,112 +6177,112 @@ export const ThemedEventsCaseStudiesData = [
 export const ThemedEventsImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/themed-events/gallery/gallery-13.jpg",
+    src: "/events/themed-events/gallery/gallery-01.jpg",
     alt: "Speakeasy corner with a champagne bathtub, feather centerpieces and brick walls",
   },
   {
     id: "2",
-    src: "/events/themed-events/gallery/gallery-14.jpg",
+    src: "/events/themed-events/gallery/gallery-02.jpg",
     alt: "Enchanted garden entrance with giant mushrooms, sunflowers and painted birds",
   },
   {
     id: "3",
-    src: "/events/themed-events/gallery/gallery-15.jpg",
+    src: "/events/themed-events/gallery/gallery-03.jpg",
     alt: "Pirate themed table with treasure chests, skulls and black candles",
   },
   {
     id: "4",
-    src: "/events/themed-events/gallery/gallery-33.jpg",
+    src: "/events/themed-events/gallery/gallery-20.jpg",
     alt: "Retro arcade machines against a brick wall lit in purple",
   },
   {
     id: "5",
-    src: "/events/themed-events/gallery/gallery-17.jpg",
-    alt: "Havana Nights entrance at night with palms, warm light and a thatched arch",
+    src: "/events/themed-events/gallery/gallery-05.png",
+    alt: "Havana Nights entrance with Cuba posters, glowing palms and a thatched archway",
   },
   {
     id: "6",
-    src: "/events/themed-events/gallery/gallery-18.jpg",
+    src: "/events/themed-events/gallery/gallery-06.jpg",
     alt: "Venetian masquerade performers in masks, wigs and period costume",
   },
   {
     id: "7",
-    src: "/events/themed-events/gallery/gallery-19.jpg",
+    src: "/events/themed-events/gallery/gallery-07.jpg",
     alt: "Winter Central Park scene with a fountain, iron gates and street lamps",
   },
   {
     id: "8",
-    src: "/events/themed-events/gallery/gallery-20.jpg",
+    src: "/events/themed-events/gallery/gallery-08.jpg",
     alt: "Cigar bar sign on a chalkboard beside humidors and fedoras",
   },
   {
     id: "9",
-    src: "/events/themed-events/gallery/gallery-21.jpg",
+    src: "/events/themed-events/gallery/gallery-09.jpg",
     alt: "Garden gate entrance with oversized flowers and polka dot mushrooms",
   },
   {
     id: "10",
-    src: "/events/themed-events/gallery/gallery-22.jpg",
+    src: "/events/themed-events/gallery/gallery-10.jpg",
     alt: "Dark speakeasy lounge with barrel tables and a checkered dance floor",
   },
   {
     id: "11",
-    src: "/events/themed-events/gallery/gallery-23.jpg",
+    src: "/events/themed-events/gallery/gallery-11.jpg",
     alt: "Hand painted signpost pointing to the Havana casino, dance hall and rum bar",
   },
   {
     id: "12",
-    src: "/events/themed-events/gallery/gallery-24.jpg",
+    src: "/events/themed-events/gallery/gallery-12.jpg",
     alt: "Vintage circus wagon with a tiger beside an elephant holding balloons",
   },
   {
     id: "13",
-    src: "/events/themed-events/gallery/gallery-25.jpg",
+    src: "/events/themed-events/gallery/gallery-13.jpg",
     alt: "Cuban themed table with straw fedoras, tropical flowers and cigar boxes",
   },
   {
     id: "14",
-    src: "/events/themed-events/gallery/gallery-26.jpg",
+    src: "/events/themed-events/gallery/gallery-14.jpg",
     alt: "Day of the Dead performers in painted makeup and floral headpieces",
   },
   {
     id: "15",
-    src: "/events/themed-events/gallery/gallery-27.jpg",
+    src: "/events/themed-events/gallery/gallery-15.jpg",
     alt: "Rustic wood rum bar with marquee letters, palms and lanterns",
   },
   {
     id: "16",
-    src: "/events/themed-events/gallery/gallery-28.jpg",
+    src: "/events/themed-events/gallery/gallery-16.jpg",
     alt: "Floral garden archway leading down a stone path",
   },
   {
     id: "17",
-    src: "/events/themed-events/gallery/gallery-29.jpg",
+    src: "/events/themed-events/gallery/gallery-17.jpg",
     alt: "Circus tiger leaping toward a feathered hoop",
   },
   {
     id: "18",
-    src: "/events/themed-events/gallery/gallery-30.jpg",
+    src: "/events/themed-events/gallery/gallery-18.jpg",
     alt: "Havana Nights entrance with Cuban flags, netting and painted buoys",
   },
   {
     id: "19",
-    src: "/events/themed-events/gallery/gallery-31.jpg",
+    src: "/events/themed-events/gallery/gallery-19.jpg",
     alt: "Tropical drink station with fresh fruit, rum and citrus",
   },
   {
     id: "20",
-    src: "/events/themed-events/gallery/gallery-34.jpg",
+    src: "/events/themed-events/gallery/gallery-21.jpg",
     alt: "90s lounge with a poster wall, inflatable sofas and game consoles",
   },
   {
     id: "21",
-    src: "/events/themed-events/gallery/gallery-35.jpg",
+    src: "/events/themed-events/gallery/gallery-22.jpg",
     alt: "Havana themed ballroom with a checkered dance floor and barrel tables",
   },
   {
     id: "22",
-    src: "/events/themed-events/gallery/gallery-16.jpg",
+    src: "/events/themed-events/gallery/gallery-04.jpg",
     alt: "Circus marquee letters with a tiger and camel above the city lights",
   },
 ];
