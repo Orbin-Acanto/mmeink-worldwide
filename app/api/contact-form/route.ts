@@ -233,6 +233,8 @@ export async function POST(request: NextRequest) {
             }
           : {}),
         attachments: files.map((f) => f.name).join(", "),
+        // Email opt in from the form's checkbox; older clients send nothing.
+        ...(field("subscribe") ? { subscribe: field("subscribe") === "true" } : {}),
         ...(field("_test") === "1" ? { _test: "1" } : {}),
       },
       request

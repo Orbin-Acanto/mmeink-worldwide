@@ -48,6 +48,7 @@ export default function ContactPage() {
   });
 
   const [recaptchaToken, setRecaptchaToken] = useState<string | null>(null);
+  const [subscribe, setSubscribe] = useState(true);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<{
     type: "success" | "error";
@@ -153,6 +154,7 @@ export default function ContactPage() {
       });
 
       formDataToSend.set("recaptchaToken", recaptchaToken);
+      formDataToSend.set("subscribe", subscribe ? "true" : "false");
       // ?fidi_test=1 files a test the CRM keeps apart, with no alert.
       if (new URLSearchParams(window.location.search).get("fidi_test") === "1") {
         formDataToSend.set("_test", "1");
@@ -205,6 +207,7 @@ export default function ContactPage() {
 
         recaptchaRef.current?.reset();
         setRecaptchaToken(null);
+        setSubscribe(true);
       } else {
         setSubmitStatus({
           type: "error",
@@ -565,6 +568,20 @@ export default function ContactPage() {
                     </ul>
                   )}
                 </div>
+
+                <label className="flex items-start gap-3 text-sm text-gray-700 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    name="subscribe"
+                    checked={subscribe}
+                    onChange={(e) => setSubscribe(e.target.checked)}
+                    className="mt-0.5 h-4 w-4 accent-purple cursor-pointer"
+                  />
+                  <span>
+                    Send me news and special offers from MME Worldwide. You can
+                    unsubscribe at any time.
+                  </span>
+                </label>
 
                 <div className="flex justify-center py-4">
                   <ReCAPTCHA

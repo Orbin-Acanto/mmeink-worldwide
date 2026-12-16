@@ -354,6 +354,7 @@ export default function EventRFPForm() {
   const recaptchaRef = useRef<ReCAPTCHA>(null);
   const formStartTimeRef = useRef<number | null>(null);
   const [recaptchaToken, setRecaptchaToken] = useState<string | null>(null);
+  const [subscribe, setSubscribe] = useState(true);
 
   // Honeypot
   const [website, setWebsite] = useState("");
@@ -488,6 +489,7 @@ export default function EventRFPForm() {
     setBranding([]);
     setStaffing([]);
     setAttachments([]);
+    setSubscribe(true);
     recaptchaRef.current?.reset();
     setRecaptchaToken(null);
     formStartTimeRef.current = Date.now();
@@ -573,6 +575,7 @@ export default function EventRFPForm() {
       body.set("website", website);
       body.set("recaptchaToken", recaptchaToken);
       body.set("rfp", JSON.stringify(rfp));
+      body.set("subscribe", subscribe ? "true" : "false");
       // ?fidi_test=1 files a test the CRM keeps apart, with no alert.
       if (new URLSearchParams(window.location.search).get("fidi_test") === "1") {
         body.set("_test", "1");
@@ -1558,7 +1561,23 @@ export default function EventRFPForm() {
                   </div>
                 </div>
 
-                <div className="flex justify-center border-t border-gray-200 pt-12">
+                <div className="border-t border-gray-200 pt-12">
+                  <label className="mx-auto flex max-w-xl cursor-pointer items-start gap-3 text-sm text-gray-700">
+                    <input
+                      type="checkbox"
+                      name="subscribe"
+                      checked={subscribe}
+                      onChange={(e) => setSubscribe(e.target.checked)}
+                      className="mt-0.5 h-4 w-4 cursor-pointer accent-purple"
+                    />
+                    <span>
+                      Send me news and special offers from MME Worldwide. You
+                      can unsubscribe at any time.
+                    </span>
+                  </label>
+                </div>
+
+                <div className="mt-8 flex justify-center">
                   <ReCAPTCHA
                     ref={recaptchaRef}
                     sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY!}
