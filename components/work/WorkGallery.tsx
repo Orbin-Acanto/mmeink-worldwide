@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import { useRouter, useSearchParams } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
@@ -32,6 +32,26 @@ const TABS: { id: string; name: string; photos: Photo[] }[] = [
   { id: "projects", name: "Featured Projects", photos: projects.map((p) => ({ src: p.image, alt: p.title })) },
 ];
 
+// Columns per screen width, matching the old columns-1 sm:2 lg:3 xl:4 layout.
+const COLUMN_QUERIES: [string, number][] = [
+  ["(min-width: 1280px)", 4],
+  ["(min-width: 1024px)", 3],
+  ["(min-width: 640px)", 2],
+];
+
+const subscribeToWidth = (onChange: () => void) => {
+  window.addEventListener("resize", onChange);
+  return () => window.removeEventListener("resize", onChange);
+};
+
+const columnsForWidth = () =>
+  COLUMN_QUERIES.find(([query]) => window.matchMedia(query).matches)?.[1] ?? 1;
+
+/** How many gallery columns fit the screen. The server assumes four. */
+function useColumnCount() {
+  return useSyncExternalStore(subscribeToWidth, columnsForWidth, () => 4);
+}
+
 export default function WorkGallery() {
   return <WorkGalleryView tabFromUrl={useSearchParams().get("tab")} />;
 }
@@ -42,6 +62,18 @@ export function WorkGalleryView({ tabFromUrl }: { tabFromUrl: string | null }) {
   const active = TABS.find((tab) => tab.id === tabFromUrl) ?? TABS[0];
   const photos = active.photos;
   const [selected, setSelected] = useState<number | null>(null);
+
+  // Deal the photos out across the columns like cards (1st to column 1, 2nd to
+  // column 2, ...), so photos from the same project read across a row rather
+  // than stacking down one column. Each keeps its index for the viewer.
+  const columnCount = useColumnCount();
+  const columns: { photo: Photo; index: number }[][] = Array.from(
+    { length: columnCount },
+    () => []
+  );
+  photos.forEach((photo, index) => {
+    columns[index % columnCount].push({ photo, index });
+  });
 
   const open = (index: number) => {
     setSelected(index);
@@ -117,29 +149,33 @@ export function WorkGalleryView({ tabFromUrl }: { tabFromUrl: string | null }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.4 }}
-            className="columns-1 gap-4 sm:columns-2 lg:columns-3 xl:columns-4"
+            className="flex items-start gap-4"
           >
-            {photos.map((photo, index) => (
-              <button
-                key={photo.src}
-                type="button"
-                onClick={() => open(index)}
-                aria-label={`View ${photo.alt}`}
-                className="group relative mb-4 block w-full break-inside-avoid overflow-hidden bg-neutral-200 shadow-lg"
-              >
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  width={1200}
-                  height={900}
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-                  className="h-auto w-full transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
-                <p className="absolute inset-x-4 bottom-4 text-left text-sm font-medium text-white drop-shadow-lg opacity-0 translate-y-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
-                  {photo.alt}
-                </p>
-              </button>
+            {columns.map((column, columnIndex) => (
+              <div key={columnIndex} className="flex min-w-0 flex-1 flex-col gap-4">
+                {column.map(({ photo, index }) => (
+                  <button
+                    key={photo.src}
+                    type="button"
+                    onClick={() => open(index)}
+                    aria-label={`View ${photo.alt}`}
+                    className="group relative block w-full overflow-hidden bg-neutral-200 shadow-lg"
+                  >
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      width={1200}
+                      height={900}
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                      className="h-auto w-full transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+                    <p className="absolute inset-x-4 bottom-4 text-left text-sm font-medium text-white drop-shadow-lg opacity-0 translate-y-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
+                      {photo.alt}
+                    </p>
+                  </button>
+                ))}
+              </div>
             ))}
           </motion.div>
         </AnimatePresence>

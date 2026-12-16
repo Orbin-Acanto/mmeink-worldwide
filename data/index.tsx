@@ -1899,16 +1899,7 @@ export const BrandActivationCaseStudiesData = [
 ];
 
 export const BrandActivationImageGallery: GalleryImage[] = [
-  {
-    id: "1",
-    src: "/events/brand-activations/gallery/gallery-01.jpg",
-    alt: "Immersive brand activation event experience",
-  },
-  {
-    id: "2",
-    src: "/events/brand-activations/gallery/gallery-02.jpg",
-    alt: "Custom branded event environment",
-  },
+  
   {
     id: "3",
     src: "/events/brand-activations/gallery/gallery-03.jpg",
@@ -1925,11 +1916,6 @@ export const BrandActivationImageGallery: GalleryImage[] = [
     alt: "Experiential marketing event setup",
   },
   {
-    id: "6",
-    src: "/events/brand-activations/gallery/gallery-06.jpg",
-    alt: "Audience interaction at brand activation",
-  },
-  {
     id: "7",
     src: "/events/brand-activations/gallery/gallery-07.jpg",
     alt: "Creative branded pop up environment",
@@ -1943,11 +1929,6 @@ export const BrandActivationImageGallery: GalleryImage[] = [
     id: "9",
     src: "/events/brand-activations/gallery/gallery-09.jpg",
     alt: "High impact experiential brand moment",
-  },
-  {
-    id: "10",
-    src: "/events/brand-activations/gallery/gallery-10.jpg",
-    alt: "Custom event branding and lighting",
   },
 
   {
