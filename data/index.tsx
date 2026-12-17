@@ -4914,6 +4914,36 @@ export const ThemesImageGallery: GalleryImage[] = [
     src: "/services/themes/gallery/gallery-07.png",
     alt: "Flapper performer in pearls, sequins and a feathered headpiece",
   },
+  {
+    id: "8",
+    src: "/services/themes/gallery/gallery-08.jpg",
+    alt: "Venetian masquerade performers in masks and period costumes before a Venice backdrop",
+  },
+  {
+    id: "9",
+    src: "/services/themes/gallery/gallery-09.jpg",
+    alt: "Circus wagon with a toy tiger beside an elephant holding striped balloons",
+  },
+  {
+    id: "10",
+    src: "/services/themes/gallery/gallery-10.jpg",
+    alt: "Tropical rum bar with Bacardí, Malibu and Captain Morgan beside bowls of fresh fruit",
+  },
+  {
+    id: "11",
+    src: "/services/themes/gallery/gallery-11.jpg",
+    alt: "90s lounge with a poster wall, Mario Kart screens and inflatable green sofas",
+  },
+  {
+    id: "12",
+    src: "/services/themes/gallery/gallery-12.png",
+    alt: "Creepy circus buffet with a ringmaster, clown and skeletons under lit CIRCUS letters",
+  },
+  {
+    id: "13",
+    src: "/services/themes/gallery/gallery-13.png",
+    alt: "Wall Street themed dinner with street sign centerpieces and gingham tablecloths",
+  },
 ];
 
 export const ThemesFAQ = [
@@ -6294,6 +6324,11 @@ export const ThemedEventsImageGallery: GalleryImage[] = [
     id: "23",
     src: "/events/themed-events/gallery/gallery-23.png",
     alt: "Creepy circus buffet with a ringmaster, clown and skeletons under lit CIRCUS letters",
+  },
+  {
+    id: "24",
+    src: "/events/themed-events/gallery/gallery-24.png",
+    alt: "Wall Street themed dinner with street sign centerpieces and gingham tablecloths",
   },
 ];
 
