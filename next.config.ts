@@ -32,7 +32,9 @@ const launchRedirects: [string, string][] = [
   ["/holiday-event-brochure.html",                        "/events/seasonal-events"],
   ["/holiday-events.html",                                "/events/seasonal-events"],
   ["/holiday-experiences.html",                           "/events/seasonal-events"],
-  ["/hospitality/our-properties.html",                    "/about/venues"],
+  // Temporarily sent to fidihospitality.com instead, see redirects() below.
+  // To switch back to the venues page: uncomment this line and delete that entry.
+  // ["/hospitality/our-properties.html",                 "/about/venues"],
   ["/index.html",                                         "/"],
   ["/meetings-and-events.html",                           "/events/corporate-events"],
   ["/meetings-and-events/av-staging.html",                "/services/audio-visual"],
@@ -69,6 +71,10 @@ const nextConfig: NextConfig = {
       { source: "/events/conferences-meetings", destination: "/events/corporate-events", permanent: true },
       { source: "/events/award-dinners", destination: "/events/galas", permanent: true },
       ...launchRedirects.map(([source, destination]) => ({ source, destination, permanent: true })),
+      // Temporary (not permanent) so browsers don't remember it once it is switched back.
+      // To send old venue links to /about/venues again, delete this entry and
+      // uncomment the /hospitality/our-properties.html line in launchRedirects above.
+      { source: "/hospitality/our-properties.html", destination: "https://www.fidihospitality.com/", permanent: false },
     ];
   },
   async headers() {

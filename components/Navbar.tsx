@@ -86,6 +86,10 @@ export default function Navbar() {
                               <Link
                                 key={subItem.name}
                                 href={subItem.href}
+                                {...(subItem.href.startsWith("http") && {
+                                  target: "_blank",
+                                  rel: "noopener noreferrer",
+                                })}
                                 className={`block px-6 py-4 text-sm text-white hover:bg-purple/60 hover:text-white transition-all duration-200 ${
                                   index !== 0 ? "" : ""
                                 }`}
@@ -246,6 +250,10 @@ export default function Navbar() {
                           <Link
                             key={subItem.name}
                             href={subItem.href}
+                            {...(subItem.href.startsWith("http") && {
+                              target: "_blank",
+                              rel: "noopener noreferrer",
+                            })}
                             className="relative flex items-center px-4 py-3 text-sm text-gray-light hover:text-white hover:bg-white/5 rounded-r-lg transition-all duration-200 group"
                             onClick={() => {
                               setIsMobileMenuOpen(false);

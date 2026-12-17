@@ -39,7 +39,8 @@ export default function Home() {
               your vision and exceed expectations."
         title="Crafting unforgettable"
         titleHighlight="event experiences"
-        graphic="/home/about/anniversary-30-years.png"
+        graphic="/home/about/intro.mp4"
+        graphicAlt="Crowd at a Samsung Smart TV concert with a live band and big screens"
       />
       <OurWorkMarqueSection items={homeMarqueeProjects} />
       <ServicesOverviewSection

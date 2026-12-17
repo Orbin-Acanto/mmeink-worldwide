@@ -87,7 +87,7 @@ export default function Footer() {
   const company = [
     { name: "Our Work", href: "/work" },
     { name: "About Us", href: "/about" },
-    { name: "Venues", href: "/about/venues" },
+    { name: "Our Hospitality Partners", href: "https://www.fidihospitality.com/" },
     { name: "Sizzle Reel", href: "/about/sizzle-reel" },
     { name: "Brochure", href: "/about/brochure" },
     { name: "Contact", href: "/contact" },
@@ -213,6 +213,10 @@ export default function Footer() {
                 <li key={item.name}>
                   <Link
                     href={item.href}
+                    {...(item.href.startsWith("http") && {
+                      target: "_blank",
+                      rel: "noopener noreferrer",
+                    })}
                     className="text-gray-400 hover:text-white transition-colors text-sm"
                   >
                     {item.name}
