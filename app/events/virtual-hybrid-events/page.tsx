@@ -19,8 +19,8 @@ export default function EventVirtualHybridPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/virtual-hybrid-events/hero/hero.jpg"
-        title="Hybrid &"
-        highlightedWord="Virtual Events"
+        title="Virtual &"
+        highlightedWord="Hybrid Events"
         subtitle="Create lasting connections through memorable virtual experiences"
       />
       <WhatWeDoSection

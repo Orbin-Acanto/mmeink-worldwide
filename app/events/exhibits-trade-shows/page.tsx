@@ -19,8 +19,8 @@ export default function EventExhibitsTradeShowsPage() {
     <div className="min-h-screen bg-white">
       <EventTypeHero
         image="/events/exhibits-trade-shows/hero/hero.jpg"
-        title="Trade Show Booths &"
-        highlightedWord="Exhibitions"
+        title="Exhibitions &"
+        highlightedWord="Trade Shows"
         subtitle="Custom booths, brand exhibitions, and showrooms engineered, shipped, and installed by one team"
       />
       <WhatWeDoSection

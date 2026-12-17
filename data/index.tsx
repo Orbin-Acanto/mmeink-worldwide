@@ -40,7 +40,7 @@ import {
   Piano,
   Guitar,
   Heart,
-  UtensilsCrossed,
+  // UtensilsCrossed,
 } from "lucide-react";
 
 export const navItems = [
@@ -1673,169 +1673,153 @@ export const ExhibitsTradeShowsCaseStudiesData = [
 export const ExhibitsTradeShowsImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/exhibits-trade-shows/gallery/gallery-01.jpg",
-    alt: "Custom trade show exhibit with branded booth design",
+    src: "/events/exhibits-trade-shows/gallery/gallery-02.jpg",
+    alt: "Michelob ULTRA party in a Gothic hall with a stage and a packed crowd",
   },
   {
     id: "2",
-    src: "/events/exhibits-trade-shows/gallery/gallery-02.jpg",
-    alt: "Modern exhibition booth with integrated lighting and graphics",
+    src: "/events/exhibits-trade-shows/gallery/gallery-04.jpg",
+    alt: "Michelob ULTRA branded bar topped with bottles",
   },
   {
     id: "3",
-    src: "/events/exhibits-trade-shows/gallery/gallery-03.jpg",
-    alt: "Trade show floor with large scale branded exhibits",
+    src: "/events/exhibits-trade-shows/gallery/gallery-13.jpg",
+    alt: "Michelob ULTRA bar with a bartender in a blue lit Gothic hall",
   },
   {
     id: "4",
-    src: "/events/exhibits-trade-shows/gallery/gallery-04.jpg",
-    alt: "Custom exhibit fabrication for corporate trade show",
+    src: "/events/exhibits-trade-shows/gallery/gallery-22.jpg",
+    alt: "Lit Michelob ULTRA sign set into a carved stone doorway",
   },
   {
     id: "5",
-    src: "/events/exhibits-trade-shows/gallery/gallery-05.jpg",
-    alt: "Interactive trade show booth attracting attendees",
+    src: "/events/exhibits-trade-shows/gallery/gallery-30.jpg",
+    alt: "Bartender serving guests at a Michelob ULTRA bar",
+  },
+  {
+    id: "6",
+    src: "/events/exhibits-trade-shows/gallery/gallery-01.jpg",
+    alt: "Guests trying products at The Estée Edit booth by Estée Lauder",
   },
   {
     id: "7",
-    src: "/events/exhibits-trade-shows/gallery/gallery-06.jpg",
-    alt: "Branded trade show display with clean architectural design",
+    src: "/events/exhibits-trade-shows/gallery/gallery-14.jpg",
+    alt: "The Estée Edit lounge with blue polka dot columns and seating",
   },
   {
     id: "8",
-    src: "/events/exhibits-trade-shows/gallery/gallery-07.jpg",
-    alt: "Trade show exhibit showcasing product demonstrations",
+    src: "/events/exhibits-trade-shows/gallery/gallery-15.jpg",
+    alt: "Crowd at The Estée Edit booth with photo screens and branded walls",
   },
   {
     id: "9",
-    src: "/events/exhibits-trade-shows/gallery/gallery-08.jpg",
-    alt: "Exhibition hall with multiple custom built booths",
+    src: "/events/exhibits-trade-shows/gallery/gallery-17.jpg",
+    alt: "The Estée Edit product bar with mirrors and lit shelves",
   },
   {
     id: "10",
-    src: "/events/exhibits-trade-shows/gallery/gallery-09.jpg",
-    alt: "High impact trade show booth with bold brand graphics",
+    src: "/events/exhibits-trade-shows/gallery/gallery-18.jpg",
+    alt: "Long white product counter inside The Estée Edit booth",
   },
   {
     id: "11",
-    src: "/events/exhibits-trade-shows/gallery/gallery-10.jpg",
-    alt: "Corporate exhibit featuring interactive brand elements",
+    src: "/events/exhibits-trade-shows/gallery/gallery-24.jpg",
+    alt: "The Estée Edit booth with display plinths and a video screen",
   },
   {
     id: "12",
-    src: "/events/exhibits-trade-shows/gallery/gallery-11.jpg",
-    alt: "Trade show booth with custom counters and signage",
+    src: "/events/exhibits-trade-shows/gallery/gallery-31.jpg",
+    alt: "Lit acrylic product shelves on a polka dot wall at The Estée Edit",
   },
   {
     id: "13",
-    src: "/events/exhibits-trade-shows/gallery/gallery-12.jpg",
-    alt: "Exhibit space designed for attendee engagement",
+    src: "/events/exhibits-trade-shows/gallery/gallery-32.jpg",
+    alt: "The Estée Edit booth with a tall photo tower and product shelves",
   },
   {
     id: "14",
-    src: "/events/exhibits-trade-shows/gallery/gallery-13.jpg",
-    alt: "Large scale trade show installation with lighting design",
+    src: "/events/exhibits-trade-shows/gallery/gallery-06.jpg",
+    alt: "Formula E cars racing past packed grandstands at the New York City ePrix",
   },
   {
     id: "15",
-    src: "/events/exhibits-trade-shows/gallery/gallery-14.jpg",
-    alt: "Minimalist exhibition booth with premium finishes",
+    src: "/events/exhibits-trade-shows/gallery/gallery-07.jpg",
+    alt: "Formula E show car on display with the Lower Manhattan skyline behind",
   },
   {
     id: "16",
-    src: "/events/exhibits-trade-shows/gallery/gallery-15.jpg",
-    alt: "Trade show display highlighting product branding",
+    src: "/events/exhibits-trade-shows/gallery/gallery-08.jpg",
+    alt: "Grandstands and branded fencing along the Formula E track in Brooklyn",
   },
   {
     id: "17",
-    src: "/events/exhibits-trade-shows/gallery/gallery-16.jpg",
-    alt: "Custom trade show booth designed for networking",
+    src: "/events/exhibits-trade-shows/gallery/gallery-19.jpg",
+    alt: "Formula E car cornering past Visa barriers with Manhattan across the water",
   },
   {
     id: "18",
-    src: "/events/exhibits-trade-shows/gallery/gallery-17.jpg",
-    alt: "Exhibit booth with immersive brand experience elements",
+    src: "/events/exhibits-trade-shows/gallery/gallery-21.jpg",
+    alt: "Formula E podium celebration with fireboats spraying in the harbor",
   },
   {
     id: "19",
-    src: "/events/exhibits-trade-shows/gallery/gallery-18.jpg",
-    alt: "Trade show environment with coordinated booth layout",
+    src: "/events/exhibits-trade-shows/gallery/gallery-26.jpg",
+    alt: "Formula E cars on the grid beneath a TAG Heuer bridge",
   },
   {
     id: "20",
-    src: "/events/exhibits-trade-shows/gallery/gallery-19.jpg",
-    alt: "Exhibition booth featuring branded lighting and displays",
+    src: "/events/exhibits-trade-shows/gallery/gallery-05.jpg",
+    alt: "National Foods Share Food Share Love trade show booth with a seating area",
   },
   {
     id: "21",
-    src: "/events/exhibits-trade-shows/gallery/gallery-20.jpg",
-    alt: "Corporate trade show exhibit with custom fabrication",
+    src: "/events/exhibits-trade-shows/gallery/gallery-23.jpg",
+    alt: "National Foods booth counter with patterned purple wraps",
   },
   {
     id: "22",
-    src: "/events/exhibits-trade-shows/gallery/gallery-21.jpg",
-    alt: "Trade show booth setup prior to event opening",
+    src: "/events/exhibits-trade-shows/gallery/gallery-09.jpg",
+    alt: "Cyclist celebrating at the finish line of a night race in Brooklyn",
   },
   {
     id: "23",
-    src: "/events/exhibits-trade-shows/gallery/gallery-22.jpg",
-    alt: "Exhibit hall showcasing premium brand activations",
+    src: "/events/exhibits-trade-shows/gallery/gallery-28.jpg",
+    alt: "Race packet pickup counters with queue lines at an expo",
+  },
+  {
+    id: "24",
+    src: "/events/exhibits-trade-shows/gallery/gallery-33.jpg",
+    alt: "Busy cycling expo floor with vendor booths and street signs",
   },
   {
     id: "25",
-    src: "/events/exhibits-trade-shows/gallery/gallery-23.jpg",
-    alt: "Custom built exhibition booth with strong brand presence",
+    src: "/events/exhibits-trade-shows/gallery/gallery-20.jpg",
+    alt: "Dancers performing in front of a huge projected portrait on a green screen",
   },
   {
     id: "26",
-    src: "/events/exhibits-trade-shows/gallery/gallery-24.jpg",
-    alt: "Exhibition backwall combining scenic build, graphics, and integrated lighting",
+    src: "/events/exhibits-trade-shows/gallery/gallery-29.jpg",
+    alt: "Dancers in painted bodysuits leaping before a projected face",
   },
-
   {
     id: "27",
-    src: "/events/exhibits-trade-shows/gallery/gallery-25.jpg",
-    alt: "Showroom environment with custom casework and product plinths",
+    src: "/events/exhibits-trade-shows/gallery/gallery-03.jpg",
+    alt: "Banana Republic cupcake and pudding cart with a green awning",
   },
   {
     id: "28",
-    src: "/events/exhibits-trade-shows/gallery/gallery-26.jpg",
-    alt: "Immersive exhibition room built around a single brand story",
+    src: "/events/exhibits-trade-shows/gallery/gallery-16.jpg",
+    alt: "Warehouse exhibition space with a giant moon face and framed artwork",
   },
   {
     id: "29",
-    src: "/events/exhibits-trade-shows/gallery/gallery-27.jpg",
-    alt: "Visitor route laid out through a branded exhibition space",
+    src: "/events/exhibits-trade-shows/gallery/gallery-25.jpg",
+    alt: "Sponsor wall with Allianz, Daimler, Estée Lauder and Morgan Stanley logos",
   },
   {
     id: "30",
-    src: "/events/exhibits-trade-shows/gallery/gallery-28.jpg",
-    alt: "Interactive station built into an exhibition wall",
-  },
-  {
-    id: "31",
-    src: "/events/exhibits-trade-shows/gallery/gallery-29.jpg",
-    alt: "Exhibition graphics printed and installed by the MME print floor",
-  },
-  {
-    id: "32",
-    src: "/events/exhibits-trade-shows/gallery/gallery-30.jpg",
-    alt: "Touring exhibition components crated for the next city",
-  },
-  {
-    id: "33",
-    src: "/events/exhibits-trade-shows/gallery/gallery-31.jpg",
-    alt: "Exhibition lighting picking out product displays after dark",
-  },
-  {
-    id: "34",
-    src: "/events/exhibits-trade-shows/gallery/gallery-32.jpg",
-    alt: "Public brand installation built for a long run in a busy venue",
-  },
-  {
-    id: "35",
-    src: "/events/exhibits-trade-shows/gallery/gallery-33.jpg",
-    alt: "Finished exhibition space photographed before opening",
+    src: "/events/exhibits-trade-shows/gallery/gallery-27.jpg",
+    alt: "Spotify Fit Check mirror booth with lit frames",
   },
 ];
 
@@ -2296,16 +2280,6 @@ export const GalasImageGallery: GalleryImage[] = [
     alt: "Black tie gala event with dramatic lighting and décor",
   },
   {
-    id: "3",
-    src: "/events/galas/gallery/gallery-03.jpg",
-    alt: "Luxury gala dinner setup with candlelit tables",
-  },
-  {
-    id: "4",
-    src: "/events/galas/gallery/gallery-04.jpg",
-    alt: "Formal gala reception with sophisticated floral arrangements",
-  },
-  {
     id: "5",
     src: "/events/galas/gallery/gallery-05.jpg",
     alt: "Upscale gala event featuring elegant stage and lighting design",
@@ -2314,11 +2288,6 @@ export const GalasImageGallery: GalleryImage[] = [
     id: "6",
     src: "/events/galas/gallery/gallery-06.jpg",
     alt: "Grand ballroom gala with chandeliers and refined décor",
-  },
-  {
-    id: "7",
-    src: "/events/galas/gallery/gallery-07.jpg",
-    alt: "Private gala celebration with immersive lighting ambiance",
   },
   {
     id: "8",
@@ -2336,16 +2305,6 @@ export const GalasImageGallery: GalleryImage[] = [
     alt: "Evening gala event with elegant uplighting and décor accents",
   },
   {
-    id: "11",
-    src: "/events/galas/gallery/gallery-11.jpg",
-    alt: "High end gala reception with refined event styling",
-  },
-  {
-    id: "12",
-    src: "/events/galas/gallery/gallery-12.jpg",
-    alt: "Black tie gala featuring luxurious event design",
-  },
-  {
     id: "13",
     src: "/events/galas/gallery/gallery-13.jpg",
     alt: "Formal gala environment with dramatic lighting effects",
@@ -2359,11 +2318,6 @@ export const GalasImageGallery: GalleryImage[] = [
     id: "15",
     src: "/events/galas/gallery/gallery-15.jpg",
     alt: "Private gala event with polished table décor and lighting",
-  },
-  {
-    id: "16",
-    src: "/events/galas/gallery/gallery-16.jpg",
-    alt: "Sophisticated gala setting designed for formal celebrations",
   },
   {
     id: "17",
@@ -2399,16 +2353,6 @@ export const GalasImageGallery: GalleryImage[] = [
     id: "23",
     src: "/events/galas/gallery/gallery-23.jpg",
     alt: "Sophisticated gala setup with coordinated lighting and décor",
-  },
-  {
-    id: "24",
-    src: "/events/galas/gallery/gallery-24.jpg",
-    alt: "Formal gala evening with elegant event production",
-  },
-  {
-    id: "25",
-    src: "/events/galas/gallery/gallery-25.jpg",
-    alt: "Private gala celebration showcasing refined design details",
   },
   {
     id: "26",
@@ -7367,14 +7311,14 @@ export const SocialEventTypeOfferings = [
       "The right entertainment brings an event to life. From live musical performances and professional DJs to specialty acts and high-profile talent, MME offers entertainment options designed to engage your guests and create lasting memories. Our team works with you to develop an entertainment experience that complements your celebration and keeps guests talking long after the event ends.",
     image: "/events/social-events/what-we-do/offering-04.png",
   },
-  {
-    id: "5",
-    icon: UtensilsCrossed,
-    headline: "Catering & Hospitality",
-    description:
-      "Exceptional food and hospitality are an essential part of every memorable celebration. Through our catering and hospitality resources, we offer a variety of options to complement your event, from elegant seated dinners to sophisticated cocktail receptions. Our team works with you to create a dining experience that suits your style, guest list, and budget.",
-    image: "/events/social-events/what-we-do/offering-05.jpg",
-  },
+  // {
+    // id: "5",
+    // icon: UtensilsCrossed,
+    // headline: "Catering & Hospitality",
+    // description:
+      // "Exceptional food and hospitality are an essential part of every memorable celebration. Through our catering and hospitality resources, we offer a variety of options to complement your event, from elegant seated dinners to sophisticated cocktail receptions. Our team works with you to create a dining experience that suits your style, guest list, and budget.",
+    // image: "/events/social-events/what-we-do/offering-05.jpg",
+  // },
 ];
 
 export const socialEventCelebrations = {
