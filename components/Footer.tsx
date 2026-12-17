@@ -65,6 +65,7 @@ export default function Footer() {
     { name: "Galas", href: "/events/galas" },
     { name: "Themed Events", href: "/events/themed-events" },
     { name: "Seasonal Events", href: "/events/seasonal-events" },
+    { name: "Social Events", href: "/events/social-events" },
     { name: "Virtual & Hybrid Events", href: "/events/virtual-hybrid-events" },
   ];
 

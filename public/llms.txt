@@ -41,6 +41,7 @@ execution, and strike. Clients can engage a single service or the full stack.
 - [Corporate Events and Conferences](https://www.mmeink.com/events/corporate-events): Conferences, meetings, summits, and company parties, planned and produced.
 - [Themed Events](https://www.mmeink.com/events/themed-events): Themed and immersive events with custom scenery, props, and lighting.
 - [Seasonal Events](https://www.mmeink.com/events/seasonal-events): Corporate holiday parties, winter installations, and seasonal activations.
+- [Social Events](https://www.mmeink.com/events/social-events): Weddings, Bar and Bat Mitzvahs, Sweet 16s, milestone celebrations, and private parties.
 - [Virtual and Hybrid Events](https://www.mmeink.com/events/virtual-hybrid-events): Live streaming, virtual conferences, and hybrid events.
 
 ## Event venue partners

@@ -93,6 +93,7 @@ export const navItems = [
       { name: "Galas", href: "/events/galas" },
       { name: "Themed Events", href: "/events/themed-events" },
       { name: "Seasonal Events", href: "/events/seasonal-events" },
+      { name: "Social Events", href: "/events/social-events" },
       {
         name: "Virtual & Hybrid Events",
         href: "/events/virtual-hybrid-events",
@@ -235,6 +236,12 @@ export const events = [
     name: "Seasonal Events",
     image: "/events/index/cards/card-09.jpg",
     href: "/events/seasonal-events",
+  },
+  {
+    id: "social-events",
+    name: "Social Events",
+    image: "/events/index/cards/card-11.png",
+    href: "/events/social-events",
   },
   {
     id: "virtual-hybrid-events",
@@ -2080,11 +2087,6 @@ export const BrandActivationImageGallery: GalleryImage[] = [
     id: "34",
     src: "/events/brand-activations/gallery/gallery-33.jpg",
     alt: "Engaging experiential brand moment",
-  },
-  {
-    id: "35",
-    src: "/events/brand-activations/gallery/gallery-34.jpg",
-    alt: "Brand activation with immersive design",
   },
   {
     id: "36",
@@ -7297,8 +7299,6 @@ export const venues: Venue[] = [
   
 ];
 
-// Social Events is a private page shared with clients on request, so it is
-// kept out of the `events` list above and never appears in the nav or sitemap.
 export const SocialEventTypeOfferings = [
   {
     id: "1",
@@ -7338,7 +7338,7 @@ export const SocialEventTypeOfferings = [
     headline: "Catering & Hospitality",
     description:
       "Exceptional food and hospitality are an essential part of every memorable celebration. Through our catering and hospitality resources, we offer a variety of options to complement your event, from elegant seated dinners to sophisticated cocktail receptions. Our team works with you to create a dining experience that suits your style, guest list, and budget.",
-    image: "/events/social-events/what-we-do/offering-05.png",
+    image: "/events/social-events/what-we-do/offering-05.jpg",
   },
 ];
 
@@ -7382,17 +7382,34 @@ export const socialEventCelebrations = {
   ],
 };
 
-export const SocialImageGallery: GalleryImage[] = Array.from(
-  { length: 10 },
-  (_, index) => {
-    const number = String(index + 1).padStart(2, "0");
-    return {
-      id: String(index + 1),
-      src: `/events/social-events/gallery/gallery-${number}.png`,
-      alt: `Social event produced by MME, photo ${index + 1}`,
-    };
-  }
-);
+export const SocialImageGallery: GalleryImage[] = [
+  "Lounge with white sofas and glowing cube tables under blue lighting",
+  "Cherry blossom trees and a floral garland framing a grand staircase",
+  "Just Married DJ stage with warm uplighting and moving lights",
+  "Wedding dinner place settings with plated salads and monogrammed menus",
+  "Escort card table with pink flowers, candles and family photos",
+  "Pink hyacinth and rose centerpieces with floating candles and place cards",
+  "Bride and guests celebrating with sparklers at a wedding reception",
+  "Long banquet table with gold chargers, crystal glassware and white roses",
+  "Dessert lounge with a wedding cake, hedge wall and white arches",
+  "Wall Street themed ballroom with a checkered floor and warm lighting",
+  "Lit dance floor and DJ booth under pink and purple lighting",
+  "Bat Mitzvah dance party with performers leading the guests",
+  "Bar Mitzvah celebration with dancers and the guest of honor in a white tuxedo",
+  "Bride and groom in a vintage carriage on a city street",
+  "Bride and groom holding hands outside a historic downtown building",
+  "Rainbow flower arch framing a grand marble staircase",
+  "Couple kissing beneath a rainbow flower arch at the foot of the stairs",
+  "Groom leading the bride up a flower lined staircase",
+  "Black and white photo of a first dance surrounded by guests",
+  "Bride reclining on a red velvet chaise lounge",
+  "Reception with an infinity sign projection, greenery and pink uplighting",
+  "Ceremony aisle with a gold floral arch and a checkered floor",
+].map((alt, index) => ({
+  id: String(index + 1),
+  src: `/events/social-events/gallery/gallery-${String(index + 1).padStart(2, "0")}.png`,
+  alt,
+}));
 
 export const SocialEventFAQ = [
   {
