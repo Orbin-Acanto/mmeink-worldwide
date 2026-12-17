@@ -378,7 +378,7 @@ This is the only backend endpoint in the project. It handles the contact page fo
 1. Parse multipart form data
 2. Reject if honeypot field is non-empty (spam bot)
 3. Reject if form was submitted in under 5 seconds (too fast = bot)
-4. Check rate limit via Upstash Redis (2 submissions per day per IP)
+4. Check rate limit via Upstash Redis (10 submissions per day per IP)
 5. Verify reCAPTCHA token with Google
 6. POST form data + attachments to the configured N8N webhook using Basic Auth
 7. Return success or error JSON
