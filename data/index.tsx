@@ -1244,7 +1244,7 @@ export const aboutFaqs = [
   {
     question: "Where is MME Worldwide located?",
     answer:
-      "MME Worldwide is headquartered in Farmingdale, NY on LI, and works across New York City, South Florida, and other markets.",
+      "MME Worldwide is headquartered in Farmingdale, NY on Long Island, and works across New York City, South Florida, and other markets.",
   },
 ];
 
