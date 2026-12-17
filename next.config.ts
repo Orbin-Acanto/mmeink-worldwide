@@ -11,6 +11,8 @@ const launchRedirects: [string, string][] = [
   ["/blog/our-clients",                                   "/work"],
   ["/clients.html",                                       "/work"],
   ["/contact-us.html",                                    "/contact"],
+  ["/contact.html",                                       "/contact"],
+  ["/home.html",                                          "/"],
   ["/contact_us.html",                                    "/contact"],
   ["/demo-reel.html",                                     "/about/sizzle-reel"],
   ["/demo_reel.html",                                     "/about/sizzle-reel"],
@@ -74,15 +76,21 @@ const launchRedirects: [string, string][] = [
 // The old website stays online here, so old links, email images and the shared lead script keep working.
 const OLD_SITE = "https://old.mmeink.com";
 
-// Old folders whose pages have no .html ending.
+// Redirected, not proxied: the old server sometimes answers Vercel's own servers with a bot check.
 const OLD_FOLDERS = [
+  // Files used by emails, by the lead forms on other company websites and by old pages
+  "email", "fidi-crm", "img", "logos", "images", "css", "js", "fonts", "pdf", "mp3", "flipcss", "flipjs",
+  // Old pages
   "blog", "invision", "websites", "brochure", "forms", "links", "schedules", "requestoff", "midwest", "west",
-  "broadstreet", "superbowl", "foodtrucks", "FOODTRUCKS", "autolycus", "moaf", "moafredux", "opencart",
-  "propcart", "interactiverentals", "lafine_dev", "web",
+  "broadstreet", "superbowl", "foodtrucks", "FOODTRUCKS", "autolycus", "south", "rentals", "moaf", "moafredux",
+  "lafine_dev", "web", "gallery", "meetings-and-events",
+  "entertainment", "hospitality", "engagement", "private-events", "summer-events", "faqs",
 ].join("|");
 
-const OLD_FILES =
-  "png|PNG|jpg|JPG|jpeg|JPEG|gif|GIF|webp|svg|ico|css|js|woff|woff2|ttf|otf|eot|pdf|PDF|mp3|mp4|mov|swf|zip|ics|vcf";
+const OLD_ROOT_FILES = [
+  "fidi_logo.png", "48screen-gal-sm.jpg", "drive-in.v3.pdf", "close-icon.png", "swc.css", "swc.js",
+  "favicon.svg", "favicon-96x96.png", "apple-touch-icon.png",
+];
 
 const nextConfig: NextConfig = {
   images: {
@@ -105,22 +113,14 @@ const nextConfig: NextConfig = {
       // To send old venue links to /about/venues again, delete this entry and
       // uncomment the /hospitality/our-properties.html line in launchRedirects above.
       { source: "/hospitality/our-properties.html", destination: "https://www.fidihospitality.com/", permanent: false },
+      { source: "/propcart/:path*", destination: "https://www.eventproprentals.com/:path*", permanent: true },
+      { source: "/opencart/:path*", destination: "https://www.eventdecorrentals.com/:path*", permanent: true },
+      { source: "/interactiverentals/:path*", destination: "https://www.interactiveeventrentals.com/:path*", permanent: true },
       // Old pages without a match here open on the old site. Temporary, so each one can still get a new home.
       { source: `/:folder(${OLD_FOLDERS})/:path*`, destination: `${OLD_SITE}/:folder/:path*`, permanent: false },
+      ...OLD_ROOT_FILES.map((f) => ({ source: `/${f}`, destination: `${OLD_SITE}/${f}`, permanent: false })),
       { source: "/:path*/:page([^/]+\\.html)", destination: `${OLD_SITE}/:path*/:page`, permanent: false },
     ];
-  },
-  async rewrites() {
-    return {
-      beforeFiles: [],
-      afterFiles: [],
-      // Only for files the new site does not have itself.
-      fallback: [
-        // Lead form script loaded by the other company websites.
-        { source: "/fidi-crm/:path*", destination: `${OLD_SITE}/fidi-crm/:path*` },
-        { source: `/:path((?!_next/|api/).+\\.(?:${OLD_FILES}))`, destination: `${OLD_SITE}/:path` },
-      ],
-    };
   },
   async headers() {
     return [
