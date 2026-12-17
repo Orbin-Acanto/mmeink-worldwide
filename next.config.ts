@@ -52,7 +52,37 @@ const launchRedirects: [string, string][] = [
   ["/meetings_and_events.html",                           "/events/corporate-events"],
   ["/mmeink-brochure.html",                               "/about/brochure"],
   ["/rentals.html",                                       "/services/rentals"],
+  ["/gallery/gallery-bar-bat-mitzvah.html",               "/events/social-events"],
+  ["/gallery/gallery-milestone-celebrations.html",        "/events/social-events"],
+  ["/gallery/gallery-private-events.html",                "/events/social-events"],
+  ["/gallery/gallery-sweet-16.html",                      "/events/social-events"],
+  ["/gallery/gallery-wedding.html",                       "/events/social-events"],
+  ["/mitzvah-brochure.html",                              "/events/social-events"],
+  ["/pdf/MitvahCandle.pdf",                               "/events/social-events"],
+  ["/pdf/MitvahFormality.pdf",                            "/events/social-events"],
+  ["/pdf/MitvahMontage.pdf",                              "/events/social-events"],
+  ["/private-events.html",                                "/events/social-events"],
+  ["/private-events/bar-and-bat-mitzvahs.html",           "/events/social-events"],
+  ["/private-events/milestone-celebrations.html",         "/events/social-events"],
+  ["/private-events/sweet-16s.html",                      "/events/social-events"],
+  ["/private-events/weddings.html",                       "/events/social-events"],
+  ["/private_events.html",                                "/events/social-events"],
+  ["/wedding-brochure.html",                              "/events/social-events"],
+  ["/weddings.html",                                      "/events/social-events"],
 ];
+
+// The old website stays online here, so old links, email images and the shared lead script keep working.
+const OLD_SITE = "https://old.mmeink.com";
+
+// Old folders whose pages have no .html ending.
+const OLD_FOLDERS = [
+  "blog", "invision", "websites", "brochure", "forms", "links", "schedules", "requestoff", "midwest", "west",
+  "broadstreet", "superbowl", "foodtrucks", "FOODTRUCKS", "autolycus", "moaf", "moafredux", "opencart",
+  "propcart", "interactiverentals", "lafine_dev", "web",
+].join("|");
+
+const OLD_FILES =
+  "png|PNG|jpg|JPG|jpeg|JPEG|gif|GIF|webp|svg|ico|css|js|woff|woff2|ttf|otf|eot|pdf|PDF|mp3|mp4|mov|swf|zip|ics|vcf";
 
 const nextConfig: NextConfig = {
   images: {
@@ -75,7 +105,22 @@ const nextConfig: NextConfig = {
       // To send old venue links to /about/venues again, delete this entry and
       // uncomment the /hospitality/our-properties.html line in launchRedirects above.
       { source: "/hospitality/our-properties.html", destination: "https://www.fidihospitality.com/", permanent: false },
+      // Old pages without a match here open on the old site. Temporary, so each one can still get a new home.
+      { source: `/:folder(${OLD_FOLDERS})/:path*`, destination: `${OLD_SITE}/:folder/:path*`, permanent: false },
+      { source: "/:path*/:page([^/]+\\.html)", destination: `${OLD_SITE}/:path*/:page`, permanent: false },
     ];
+  },
+  async rewrites() {
+    return {
+      beforeFiles: [],
+      afterFiles: [],
+      // Only for files the new site does not have itself.
+      fallback: [
+        // Lead form script loaded by the other company websites.
+        { source: "/fidi-crm/:path*", destination: `${OLD_SITE}/fidi-crm/:path*` },
+        { source: `/:path((?!_next/|api/).+\\.(?:${OLD_FILES}))`, destination: `${OLD_SITE}/:path` },
+      ],
+    };
   },
   async headers() {
     return [
@@ -93,7 +138,7 @@ const nextConfig: NextConfig = {
         source: "/:path*.mp4",
         headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
       },
-      // Keep the development copy out of search until the site launches on www.mmeink.com.
+      // Keep the development copy out of search; the real site is www.mmeink.com.
       {
         source: "/:path*",
         has: [{ type: "host", value: "development.mmeink.com" }],
