@@ -1382,7 +1382,7 @@ export const ProductLaunchesEventTypeOfferings = [
     headline: "Product Reveal Events",
     description:
       "Create anticipation and excitement with impactful product reveal experiences. We design immersive environments, stage moments, and visual storytelling that highlight your product’s features and value.",
-    image: "/events/product-launches/what-we-do/offering-01.jpg",
+    image: "/events/product-launches/what-we-do/offering-01.jpeg",
   },
   {
     id: "2",
@@ -1390,7 +1390,7 @@ export const ProductLaunchesEventTypeOfferings = [
     headline: "Media & Influencer Launches",
     description:
       "Engage media and influencers with visually compelling launch events designed for coverage, content creation, and social sharing. Every detail is crafted to maximize exposure and brand reach.",
-    image: "/events/product-launches/what-we-do/offering-02.jpg",
+    image: "/events/product-launches/what-we-do/offering-02.jpeg",
   },
   {
     id: "3",
@@ -1398,7 +1398,7 @@ export const ProductLaunchesEventTypeOfferings = [
     headline: "Corporate Product Announcements",
     description:
       "Deliver polished, professional product announcements for internal teams, partners, or clients. We manage staging, AV, and production to ensure your message is clear, confident, and impactful.",
-    image: "/events/product-launches/what-we-do/offering-03.jpg",
+    image: "/events/product-launches/what-we-do/offering-03.jpeg",
   },
   {
     id: "4",
@@ -1406,7 +1406,7 @@ export const ProductLaunchesEventTypeOfferings = [
     headline: "Experiential Launch Activations",
     description:
       "Transform your launch into an interactive experience. From hands on demos to immersive brand environments, we create activations that drive engagement and lasting impressions.",
-    image: "/events/product-launches/what-we-do/offering-04.jpg",
+    image: "/events/product-launches/what-we-do/offering-04.jpeg",
   },
 ];
 
@@ -1435,138 +1435,73 @@ export const ProductLaunchesCaseStudiesData = [
 export const ProductLaunchesImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/product-launches/gallery/gallery-01.jpg",
-    alt: "Immersive product launch event experience",
+    src: "/events/product-launches/gallery/gallery-01.jpeg",
+    alt: "Michelob Ultra bar lined with beer bottles under blue light",
   },
   {
     id: "2",
-    src: "/events/product-launches/gallery/gallery-02.jpg",
-    alt: "Branded product reveal with stage lighting",
+    src: "/events/product-launches/gallery/gallery-02.jpeg",
+    alt: "Michelob Ultra bar in a historic hall with a pipe organ behind it",
   },
   {
     id: "3",
-    src: "/events/product-launches/gallery/gallery-03.jpg",
-    alt: "Corporate product launch presentation stage",
+    src: "/events/product-launches/gallery/gallery-03.jpeg",
+    alt: "S.Pellegrino three wheel drinks truck parked on a lawn",
   },
   {
     id: "4",
-    src: "/events/product-launches/gallery/gallery-04.jpg",
-    alt: "Luxury product unveiling event setup",
+    src: "/events/product-launches/gallery/gallery-04.jpeg",
+    alt: "S.Pellegrino truck opened up with a stocked cooler",
   },
   {
     id: "5",
-    src: "/events/product-launches/gallery/gallery-05.jpg",
-    alt: "Interactive product demonstration area",
+    src: "/events/product-launches/gallery/gallery-05.jpeg",
+    alt: "Stocked fridge and shelves inside the S.Pellegrino truck",
   },
   {
     id: "6",
-    src: "/events/product-launches/gallery/gallery-06.jpg",
-    alt: "Large scale product launch with LED screens",
+    src: "/events/product-launches/gallery/gallery-06.jpeg",
+    alt: "Acqua Panna bottles lined up on the truck's steel counter",
   },
   {
     id: "7",
-    src: "/events/product-launches/gallery/gallery-07.jpg",
-    alt: "Modern product launch stage design",
+    src: "/events/product-launches/gallery/gallery-07.jpeg",
+    alt: "YSL Beauté red wall with a director's chair and display plinths",
   },
   {
     id: "8",
-    src: "/events/product-launches/gallery/gallery-08.jpg",
-    alt: "Product launch event with audience engagement",
+    src: "/events/product-launches/gallery/gallery-08.jpeg",
+    alt: "The Estée Edit counter with brushes and a video screen",
   },
   {
     id: "9",
-    src: "/events/product-launches/gallery/gallery-09.jpg",
-    alt: "High impact brand reveal at product launch",
+    src: "/events/product-launches/gallery/gallery-09.jpeg",
+    alt: "The Estée Edit booth with a lit photo column",
   },
   {
     id: "10",
-    src: "/events/product-launches/gallery/gallery-10.jpg",
-    alt: "Product launch lighting and scenic design",
+    src: "/events/product-launches/gallery/gallery-10.jpeg",
+    alt: "Wood bar with a bottle display on a red carpet",
   },
   {
     id: "11",
-    src: "/events/product-launches/gallery/gallery-11.jpg",
-    alt: "Executive product announcement event",
+    src: "/events/product-launches/gallery/gallery-11.jpeg",
+    alt: "Wood bar and glass shelves set up on a sunny terrace",
   },
   {
     id: "12",
-    src: "/events/product-launches/gallery/gallery-12.jpg",
-    alt: "Product launch event with custom branding",
+    src: "/events/product-launches/gallery/gallery-12.jpeg",
+    alt: "Casa Club palm crest on a lawn court",
   },
   {
     id: "13",
-    src: "/events/product-launches/gallery/gallery-13.jpg",
-    alt: "Immersive brand storytelling at product launch",
+    src: "/events/product-launches/gallery/gallery-13.jpeg",
+    alt: "Bar with dark bottles, orange flowers and a Golden Hour menu",
   },
   {
     id: "14",
-    src: "/events/product-launches/gallery/gallery-14.jpg",
-    alt: "Product launch experience with multimedia displays",
-  },
-  {
-    id: "15",
-    src: "/events/product-launches/gallery/gallery-15.jpg",
-    alt: "Premium product launch environment design",
-  },
-  {
-    id: "16",
-    src: "/events/product-launches/gallery/gallery-16.jpg",
-    alt: "Technology focused product launch presentation",
-  },
-  {
-    id: "17",
-    src: "/events/product-launches/gallery/gallery-17.jpg",
-    alt: "Product launch event with keynote speaker",
-  },
-  {
-    id: "18",
-    src: "/events/product-launches/gallery/gallery-18.jpg",
-    alt: "Branded product showcase installation",
-  },
-  {
-    id: "19",
-    src: "/events/product-launches/gallery/gallery-19.jpg",
-    alt: "Product launch stage with dramatic lighting",
-  },
-  {
-    id: "20",
-    src: "/events/product-launches/gallery/gallery-20.jpg",
-    alt: "Corporate product launch audience experience",
-  },
-  {
-    id: "21",
-    src: "/events/product-launches/gallery/gallery-21.jpg",
-    alt: "Product launch activation with custom visuals",
-  },
-  {
-    id: "22",
-    src: "/events/product-launches/gallery/gallery-22.jpg",
-    alt: "High end product reveal event production",
-  },
-  {
-    id: "23",
-    src: "/events/product-launches/gallery/gallery-23.jpg",
-    alt: "Product launch environment with branded elements",
-  },
-  {
-    id: "24",
-    src: "/events/product-launches/gallery/gallery-24.jpg",
-    alt: "Immersive launch event with experiential design",
-  },
-  {
-    id: "25",
-    src: "/events/product-launches/gallery/gallery-25.jpg",
-    alt: "Product launch experience with lighting and staging",
-  },
-  {
-    id: "26",
-    src: "/events/product-launches/gallery/gallery-26.jpg",
-    alt: "Corporate brand product launch event setup",
-  },
-  {
-    id: "27",
-    src: "/events/product-launches/gallery/gallery-27.jpg",
-    alt: "Large scale product launch production and staging",
+    src: "/events/product-launches/gallery/gallery-14.jpeg",
+    alt: "Lit sneaker wall framed by silver truss",
   },
 ];
 
@@ -1617,7 +1552,7 @@ export const ExhibitsTradeShowsEventTypeOfferings = [
     headline: "Exhibit & Exhibition Design",
     description:
       "Island, peninsula, and inline trade show booths, plus brand exhibitions and showrooms people walk through rather than past. Concept, engineering, scenic build, graphics, and lighting are developed together in our own shop.",
-    image: "/events/exhibits-trade-shows/what-we-do/offering-01.jpg",
+    image: "/events/exhibits-trade-shows/what-we-do/offering-01.jpeg",
   },
   {
     id: "2",
@@ -1625,7 +1560,7 @@ export const ExhibitsTradeShowsEventTypeOfferings = [
     headline: "Show Services & Compliance",
     description:
       "Booth drawings, exhibitor kits, electrical and rigging orders, drayage, and union labour coordination, all handled against the organiser's deadlines rather than yours.",
-    image: "/events/exhibits-trade-shows/what-we-do/offering-02.jpg",
+    image: "/events/exhibits-trade-shows/what-we-do/offering-02.jpeg",
   },
   {
     id: "3",
@@ -1633,7 +1568,7 @@ export const ExhibitsTradeShowsEventTypeOfferings = [
     headline: "Visitor Flow & Engagement",
     description:
       "We plan the route before we build the walls. Entrance moments, demo stations, hospitality bars, and presentation theatres are laid out so visitors move at the pace the story needs and stay long enough to start a conversation.",
-    image: "/events/exhibits-trade-shows/what-we-do/offering-03.jpg",
+    image: "/events/exhibits-trade-shows/what-we-do/offering-03.jpeg",
   },
   {
     id: "4",
@@ -1641,7 +1576,7 @@ export const ExhibitsTradeShowsEventTypeOfferings = [
     headline: "Touring & Long Run Exhibitions",
     description:
       "Exhibitions engineered to travel and to survive months of public traffic. Reusable crating, hard wearing finishes, refreshable graphics, warehousing between cities, and the same install plan in every venue.",
-    image: "/events/exhibits-trade-shows/what-we-do/offering-04.jpg",
+    image: "/events/exhibits-trade-shows/what-we-do/offering-04.jpeg",
   },
 ];
 
@@ -1673,153 +1608,88 @@ export const ExhibitsTradeShowsCaseStudiesData = [
 export const ExhibitsTradeShowsImageGallery: GalleryImage[] = [
   {
     id: "1",
-    src: "/events/exhibits-trade-shows/gallery/gallery-02.jpg",
-    alt: "Michelob ULTRA party in a Gothic hall with a stage and a packed crowd",
+    src: "/events/exhibits-trade-shows/gallery/gallery-01.jpeg",
+    alt: "Music City bar booth with guitars and a hedge wall",
   },
   {
     id: "2",
-    src: "/events/exhibits-trade-shows/gallery/gallery-04.jpg",
-    alt: "Michelob ULTRA branded bar topped with bottles",
+    src: "/events/exhibits-trade-shows/gallery/gallery-02.jpeg",
+    alt: "New York Islanders garage door and fishing net set",
   },
   {
     id: "3",
-    src: "/events/exhibits-trade-shows/gallery/gallery-13.jpg",
-    alt: "Michelob ULTRA bar with a bartender in a blue lit Gothic hall",
+    src: "/events/exhibits-trade-shows/gallery/gallery-03.jpeg",
+    alt: "Marvel Zombies and Disney Villains booth on a convention floor",
   },
   {
     id: "4",
-    src: "/events/exhibits-trade-shows/gallery/gallery-22.jpg",
-    alt: "Lit Michelob ULTRA sign set into a carved stone doorway",
+    src: "/events/exhibits-trade-shows/gallery/gallery-04.jpeg",
+    alt: "Convention booth with a green alien statue, ruins and roses",
   },
   {
     id: "5",
-    src: "/events/exhibits-trade-shows/gallery/gallery-30.jpg",
-    alt: "Bartender serving guests at a Michelob ULTRA bar",
+    src: "/events/exhibits-trade-shows/gallery/gallery-05.jpeg",
+    alt: "Gothic ruins booth with stone walls and red roses",
   },
   {
     id: "6",
-    src: "/events/exhibits-trade-shows/gallery/gallery-01.jpg",
-    alt: "Guests trying products at The Estée Edit booth by Estée Lauder",
+    src: "/events/exhibits-trade-shows/gallery/gallery-06.jpeg",
+    alt: "Packed grandstand above a city street race",
   },
   {
     id: "7",
-    src: "/events/exhibits-trade-shows/gallery/gallery-14.jpg",
-    alt: "The Estée Edit lounge with blue polka dot columns and seating",
+    src: "/events/exhibits-trade-shows/gallery/gallery-07.jpeg",
+    alt: "Electric race car in front of the Manhattan skyline",
   },
   {
     id: "8",
-    src: "/events/exhibits-trade-shows/gallery/gallery-15.jpg",
-    alt: "Crowd at The Estée Edit booth with photo screens and branded walls",
+    src: "/events/exhibits-trade-shows/gallery/gallery-08.jpeg",
+    alt: "Crowded grandstands along a street race circuit",
   },
   {
     id: "9",
-    src: "/events/exhibits-trade-shows/gallery/gallery-17.jpg",
-    alt: "The Estée Edit product bar with mirrors and lit shelves",
+    src: "/events/exhibits-trade-shows/gallery/gallery-09.jpeg",
+    alt: "Cyclist crossing a Brooklyn finish line at night",
   },
   {
     id: "10",
-    src: "/events/exhibits-trade-shows/gallery/gallery-18.jpg",
-    alt: "Long white product counter inside The Estée Edit booth",
+    src: "/events/exhibits-trade-shows/gallery/gallery-10.jpeg",
+    alt: "Race podium celebration with fireboats and the Manhattan skyline",
   },
   {
     id: "11",
-    src: "/events/exhibits-trade-shows/gallery/gallery-24.jpg",
-    alt: "The Estée Edit booth with display plinths and a video screen",
+    src: "/events/exhibits-trade-shows/gallery/gallery-11.jpeg",
+    alt: "Race cars on a street circuit with the skyline behind",
   },
   {
     id: "12",
-    src: "/events/exhibits-trade-shows/gallery/gallery-31.jpg",
-    alt: "Lit acrylic product shelves on a polka dot wall at The Estée Edit",
+    src: "/events/exhibits-trade-shows/gallery/gallery-12.jpeg",
+    alt: "The Estée Edit counter with makeup and a video wall",
   },
   {
     id: "13",
-    src: "/events/exhibits-trade-shows/gallery/gallery-32.jpg",
-    alt: "The Estée Edit booth with a tall photo tower and product shelves",
+    src: "/events/exhibits-trade-shows/gallery/gallery-13.jpeg",
+    alt: "The Estée Edit counter with brushes and a polka dot wall",
   },
   {
     id: "14",
-    src: "/events/exhibits-trade-shows/gallery/gallery-06.jpg",
-    alt: "Formula E cars racing past packed grandstands at the New York City ePrix",
+    src: "/events/exhibits-trade-shows/gallery/gallery-14.jpeg",
+    alt: "The Estée Edit booth with a lit photo column",
   },
   {
     id: "15",
-    src: "/events/exhibits-trade-shows/gallery/gallery-07.jpg",
-    alt: "Formula E show car on display with the Lower Manhattan skyline behind",
+    src: "/events/exhibits-trade-shows/gallery/gallery-15.jpeg",
+    alt: "Crowded bike expo floor with vendor booths",
   },
   {
     id: "16",
-    src: "/events/exhibits-trade-shows/gallery/gallery-08.jpg",
-    alt: "Grandstands and branded fencing along the Formula E track in Brooklyn",
+    src: "/events/exhibits-trade-shows/gallery/gallery-16.jpeg",
+    alt: "Spotify Fit Check mirrors with lit frames and mannequins",
   },
   {
     id: "17",
-    src: "/events/exhibits-trade-shows/gallery/gallery-19.jpg",
-    alt: "Formula E car cornering past Visa barriers with Manhattan across the water",
-  },
-  {
-    id: "18",
-    src: "/events/exhibits-trade-shows/gallery/gallery-21.jpg",
-    alt: "Formula E podium celebration with fireboats spraying in the harbor",
-  },
-  {
-    id: "19",
-    src: "/events/exhibits-trade-shows/gallery/gallery-26.jpg",
-    alt: "Formula E cars on the grid beneath a TAG Heuer bridge",
-  },
-  {
-    id: "20",
-    src: "/events/exhibits-trade-shows/gallery/gallery-05.jpg",
-    alt: "National Foods Share Food Share Love trade show booth with a seating area",
-  },
-  {
-    id: "21",
-    src: "/events/exhibits-trade-shows/gallery/gallery-23.jpg",
-    alt: "National Foods booth counter with patterned purple wraps",
-  },
-  {
-    id: "22",
-    src: "/events/exhibits-trade-shows/gallery/gallery-09.jpg",
-    alt: "Cyclist celebrating at the finish line of a night race in Brooklyn",
-  },
-  {
-    id: "23",
-    src: "/events/exhibits-trade-shows/gallery/gallery-28.jpg",
-    alt: "Race packet pickup counters with queue lines at an expo",
-  },
-  {
-    id: "24",
-    src: "/events/exhibits-trade-shows/gallery/gallery-33.jpg",
-    alt: "Busy cycling expo floor with vendor booths and street signs",
-  },
-  {
-    id: "25",
-    src: "/events/exhibits-trade-shows/gallery/gallery-20.jpg",
-    alt: "Dancers performing in front of a huge projected portrait on a green screen",
-  },
-  {
-    id: "26",
-    src: "/events/exhibits-trade-shows/gallery/gallery-29.jpg",
-    alt: "Dancers in painted bodysuits leaping before a projected face",
-  },
-  {
-    id: "27",
-    src: "/events/exhibits-trade-shows/gallery/gallery-03.jpg",
-    alt: "Banana Republic cupcake and pudding cart with a green awning",
-  },
-  {
-    id: "28",
-    src: "/events/exhibits-trade-shows/gallery/gallery-16.jpg",
-    alt: "Warehouse exhibition space with a giant moon face and framed artwork",
-  },
-  {
-    id: "29",
-    src: "/events/exhibits-trade-shows/gallery/gallery-25.jpg",
-    alt: "Sponsor wall with Allianz, Daimler, Estée Lauder and Morgan Stanley logos",
-  },
-  {
-    id: "30",
-    src: "/events/exhibits-trade-shows/gallery/gallery-27.jpg",
-    alt: "Spotify Fit Check mirror booth with lit frames",
+    src: "/events/exhibits-trade-shows/gallery/gallery-17.jpeg",
+    alt: "National Foods counter with a video screen",
   },
 ];
 
@@ -1870,7 +1740,7 @@ export const BrandActivationEventTypeOfferings = [
     headline: "Experiential Brand Activations",
     description:
       "We design immersive brand activations that transform messaging into real world experiences. From pop ups to interactive installations, our team brings your brand story to life through thoughtful design, strategic production, and flawless execution.",
-    image: "/events/brand-activations/what-we-do/offering-01.jpg",
+    image: "/events/brand-activations/what-we-do/offering-01.jpeg",
   },
   {
     id: "2",
@@ -1878,7 +1748,7 @@ export const BrandActivationEventTypeOfferings = [
     headline: "Consumer Engagement Experiences",
     description:
       "Create meaningful connections with your audience through interactive, share worthy experiences. We craft activations that invite participation, encourage social engagement, and leave a lasting impression long after the event ends.",
-    image: "/events/brand-activations/what-we-do/offering-02.jpg",
+    image: "/events/brand-activations/what-we-do/offering-02.jpeg",
   },
   {
     id: "3",
@@ -1886,7 +1756,7 @@ export const BrandActivationEventTypeOfferings = [
     headline: "Product Launch Activations",
     description:
       "Launch your product with impact. We produce visually compelling activations that generate buzz, attract media attention, and showcase your product through immersive environments and curated brand moments.",
-    image: "/events/brand-activations/what-we-do/offering-03.jpg",
+    image: "/events/brand-activations/what-we-do/offering-03.jpeg",
   },
   {
     id: "4",
@@ -1894,7 +1764,7 @@ export const BrandActivationEventTypeOfferings = [
     headline: "Corporate Brand Experiences",
     description:
       "Elevate your brand presence with polished, high impact experiences designed for corporate audiences. From internal brand moments to large scale activations, we deliver experiences that align with your brand values and business goals.",
-    image: "/events/brand-activations/what-we-do/offering-04.jpg",
+    image: "/events/brand-activations/what-we-do/offering-04.jpeg",
   },
 ];
 
@@ -1924,235 +1794,145 @@ export const BrandActivationCaseStudiesData = [
 ];
 
 export const BrandActivationImageGallery: GalleryImage[] = [
-  
+  {
+    id: "1",
+    src: "/events/brand-activations/gallery/gallery-01.jpeg",
+    alt: "Michelob Ultra bar lined with beer bottles under blue light",
+  },
+  {
+    id: "2",
+    src: "/events/brand-activations/gallery/gallery-02.jpeg",
+    alt: "Lit Michelob Ultra bar set in a church event space",
+  },
   {
     id: "3",
-    src: "/events/brand-activations/gallery/gallery-03.jpg",
-    alt: "Interactive brand showcase installation",
+    src: "/events/brand-activations/gallery/gallery-03.jpeg",
+    alt: "Michelob Ultra bar in a historic hall with a pipe organ behind it",
   },
   {
     id: "4",
-    src: "/events/brand-activations/gallery/gallery-04.jpg",
-    alt: "Live brand engagement experience",
+    src: "/events/brand-activations/gallery/gallery-04.jpeg",
+    alt: "Michelob Ultra sign beside glowing red display pedestals",
   },
   {
     id: "5",
-    src: "/events/brand-activations/gallery/gallery-05.jpg",
-    alt: "Experiential marketing event setup",
+    src: "/events/brand-activations/gallery/gallery-05.jpeg",
+    alt: "Round Michelob Ultra bar stocked with bottles",
+  },
+  {
+    id: "6",
+    src: "/events/brand-activations/gallery/gallery-06.jpeg",
+    alt: "Michelob Ultra banner in the stone entrance of the Fourth Universalist Society",
   },
   {
     id: "7",
-    src: "/events/brand-activations/gallery/gallery-07.jpg",
-    alt: "Creative branded pop up environment",
+    src: "/events/brand-activations/gallery/gallery-07.jpeg",
+    alt: "S.Pellegrino and Acqua Panna drinks on a pink beach bench",
   },
   {
     id: "8",
-    src: "/events/brand-activations/gallery/gallery-08.jpg",
-    alt: "Product focused brand activation design",
+    src: "/events/brand-activations/gallery/gallery-08.jpeg",
+    alt: "S.Pellegrino three wheel drinks truck parked on a lawn",
   },
   {
     id: "9",
-    src: "/events/brand-activations/gallery/gallery-09.jpg",
-    alt: "High impact experiential brand moment",
+    src: "/events/brand-activations/gallery/gallery-09.jpeg",
+    alt: "S.Pellegrino truck opened up with a stocked cooler",
   },
-
+  {
+    id: "10",
+    src: "/events/brand-activations/gallery/gallery-10.jpeg",
+    alt: "Stocked fridge and shelves inside the S.Pellegrino truck",
+  },
   {
     id: "11",
-    src: "/events/brand-activations/gallery/gallery-11.jpg",
-    alt: "Interactive brand storytelling experience",
+    src: "/events/brand-activations/gallery/gallery-11.jpeg",
+    alt: "Acqua Panna bottles lined up on the truck's steel counter",
   },
   {
     id: "12",
-    src: "/events/brand-activations/gallery/gallery-12.jpg",
-    alt: "Corporate brand activation setup",
+    src: "/events/brand-activations/gallery/gallery-12.jpeg",
+    alt: "The Estée Edit counter with brushes and a video screen",
   },
   {
     id: "13",
-    src: "/events/brand-activations/gallery/gallery-13.jpg",
-    alt: "Branded experiential marketing space",
+    src: "/events/brand-activations/gallery/gallery-13.jpeg",
+    alt: "The Estée Edit lounge with blue dot columns and curved seating",
   },
   {
     id: "14",
-    src: "/events/brand-activations/gallery/gallery-14.jpg",
-    alt: "Modern brand engagement event",
+    src: "/events/brand-activations/gallery/gallery-14.jpeg",
+    alt: "Navy fluted bar with white flowers and bottles on a garden lawn",
   },
   {
     id: "15",
-    src: "/events/brand-activations/gallery/gallery-15.jpg",
-    alt: "Immersive product launch activation",
+    src: "/events/brand-activations/gallery/gallery-15.jpeg",
+    alt: "Wood bar with a bottle display on a red carpet",
   },
   {
     id: "16",
-    src: "/events/brand-activations/gallery/gallery-16.jpg",
-    alt: "Branded installation with custom decor",
+    src: "/events/brand-activations/gallery/gallery-16.jpeg",
+    alt: "Wood bar and bottle shelves set up on a sunny terrace",
   },
   {
     id: "17",
-    src: "/events/brand-activations/gallery/gallery-17.jpg",
-    alt: "Consumer focused brand experience",
+    src: "/events/brand-activations/gallery/gallery-17.jpeg",
+    alt: "Pink Acne Paper Autoportrait kiosk open on a cobblestone plaza",
   },
   {
     id: "18",
-    src: "/events/brand-activations/gallery/gallery-18.jpg",
-    alt: "Creative brand activation environment",
+    src: "/events/brand-activations/gallery/gallery-18.jpeg",
+    alt: "Closed pink Acne Paper kiosk on a city street",
   },
   {
     id: "19",
-    src: "/events/brand-activations/gallery/gallery-19.jpg",
-    alt: "Engaging brand pop up activation",
+    src: "/events/brand-activations/gallery/gallery-19.jpeg",
+    alt: "Pink Acne Paper kiosk on a cobblestone street at dusk",
   },
   {
     id: "20",
-    src: "/events/brand-activations/gallery/gallery-20.jpg",
-    alt: "Experiential brand marketing display",
+    src: "/events/brand-activations/gallery/gallery-20.jpeg",
+    alt: "Spotify Fit Check mirrors with lit frames and mannequins",
   },
-
   {
     id: "21",
-    src: "/events/brand-activations/gallery/gallery-21.jpg",
-    alt: "Branded event space design",
+    src: "/events/brand-activations/gallery/gallery-21.jpeg",
+    alt: "Macy's tommy girl fitting rooms in red and white",
   },
   {
     id: "22",
-    src: "/events/brand-activations/gallery/gallery-22.jpg",
-    alt: "Interactive brand activation booth",
+    src: "/events/brand-activations/gallery/gallery-22.jpeg",
+    alt: "Adidas sneaker wall beside a blue basketball court",
   },
   {
     id: "23",
-    src: "/events/brand-activations/gallery/gallery-23.jpg",
-    alt: "Live audience engagement experience",
+    src: "/events/brand-activations/gallery/gallery-23.jpeg",
+    alt: "Adidas tent with a basketball court and lit display podiums",
   },
   {
     id: "24",
-    src: "/events/brand-activations/gallery/gallery-24.jpg",
-    alt: "Custom experiential brand setup",
+    src: "/events/brand-activations/gallery/gallery-24.jpeg",
+    alt: "Lit Adidas podiums and basketballs inside the event tent",
   },
   {
     id: "25",
-    src: "/events/brand-activations/gallery/gallery-25.jpg",
-    alt: "Brand driven event activation moment",
+    src: "/events/brand-activations/gallery/gallery-25.jpeg",
+    alt: "Camus cognac bar with copper shakers",
   },
   {
     id: "26",
-    src: "/events/brand-activations/gallery/gallery-26.jpg",
-    alt: "Immersive branded event environment",
+    src: "/events/brand-activations/gallery/gallery-26.jpeg",
+    alt: "Camus bar in front of library bookshelves",
   },
   {
     id: "27",
-    src: "/events/brand-activations/gallery/gallery-27.jpg",
-    alt: "High energy brand activation experience",
+    src: "/events/brand-activations/gallery/gallery-27.jpeg",
+    alt: "Red car on a display platform beside a brick wall with roses",
   },
   {
     id: "28",
-    src: "/events/brand-activations/gallery/gallery-28.jpg",
-    alt: "Creative experiential marketing design",
-  },
-  {
-    id: "29",
-    src: "/events/brand-activations/gallery/gallery-29.jpg",
-    alt: "Custom brand engagement installation",
-  },
-  {
-    id: "30",
-    src: "/events/brand-activations/gallery/gallery-30.jpg",
-    alt: "Branded interactive event experience",
-  },
-  {
-    id: "32",
-    src: "/events/brand-activations/gallery/gallery-31.jpg",
-    alt: "Audience centered brand experience",
-  },
-  {
-    id: "33",
-    src: "/events/brand-activations/gallery/gallery-32.jpg",
-    alt: "Branded environment with custom lighting",
-  },
-  {
-    id: "34",
-    src: "/events/brand-activations/gallery/gallery-33.jpg",
-    alt: "Engaging experiential brand moment",
-  },
-  {
-    id: "36",
-    src: "/events/brand-activations/gallery/gallery-35.jpg",
-    alt: "Creative branded pop up experience",
-  },
-  {
-    id: "37",
-    src: "/events/brand-activations/gallery/gallery-36.jpg",
-    alt: "Experiential event branding execution",
-  },
-  {
-    id: "38",
-    src: "/events/brand-activations/gallery/gallery-37.jpg",
-    alt: "Live brand engagement activation",
-  },
-  {
-    id: "40",
-    src: "/events/brand-activations/gallery/gallery-38.jpg",
-    alt: "Branded marketing activation space",
-  },
-
-  {
-    id: "41",
-    src: "/events/brand-activations/gallery/gallery-39.jpg",
-    alt: "Immersive brand storytelling environment",
-  },
-  {
-    id: "42",
-    src: "/events/brand-activations/gallery/gallery-40.jpg",
-    alt: "Creative brand activation concept",
-  },
-  {
-    id: "44",
-    src: "/events/brand-activations/gallery/gallery-41.jpg",
-    alt: "High impact brand engagement design",
-  },
-  {
-    id: "45",
-    src: "/events/brand-activations/gallery/gallery-42.jpg",
-    alt: "Branded experiential event moment",
-  },
-  {
-    id: "46",
-    src: "/events/brand-activations/gallery/gallery-43.jpg",
-    alt: "Interactive consumer brand activation",
-  },
-  {
-    id: "48",
-    src: "/events/brand-activations/gallery/gallery-44.jpg",
-    alt: "Creative branded environment design",
-  },
-  {
-    id: "49",
-    src: "/events/brand-activations/gallery/gallery-45.jpg",
-    alt: "Live experiential brand interaction",
-  },
-  {
-    id: "50",
-    src: "/events/brand-activations/gallery/gallery-46.jpg",
-    alt: "Custom brand activation experience",
-  },
-
-  {
-    id: "51",
-    src: "/events/brand-activations/gallery/gallery-47.jpg",
-    alt: "Immersive experiential brand display",
-  },
-  {
-    id: "52",
-    src: "/events/brand-activations/gallery/gallery-48.jpg",
-    alt: "Branded event activation execution",
-  },
-  {
-    id: "53",
-    src: "/events/brand-activations/gallery/gallery-49.jpg",
-    alt: "Audience driven brand engagement experience",
-  },
-  {
-    id: "54",
-    src: "/events/brand-activations/gallery/gallery-50.jpg",
-    alt: "Signature experiential brand activation",
+    src: "/events/brand-activations/gallery/gallery-28.jpeg",
+    alt: "White Walker by Johnnie Walker Game of Thrones storefront",
   },
 ];
 
